@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Równania Różniczkowe &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -67,9 +67,7 @@
 <div class="admonition-postac-ogolna-rownania-rozniczkowego-zwyczajnego-i-rzedu admonition">
 <p class="admonition-title">postać ogólna równania różniczkowego zwyczajnego I Rzędu</p>
 <div class="math notranslate nohighlight">
-\[
-F(x,y,y')
-\]</div>
+\[F(x,y,y')\]</div>
 </div>
 <p>Rząd róœnania zależy od najwyższego rzędu pochodnej z tego róœnania.</p>
 <div class="admonition-krzywa-calkowa admonition">
@@ -79,11 +77,9 @@ F(x,y,y')
 <section id="przyklad-1">
 <h2>Przykłąd 1<a class="headerlink" href="#przyklad-1" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y' = x^4 + 2x \\
+\[\begin{split}y' = x^4 + 2x \\
 \int y' dx = \int x^4 + 2x dx \\
-y = \frac{1}{5}x^5 + x^2 + C
-\end{split}\]</div>
+y = \frac{1}{5}x^5 + x^2 + C\end{split}\]</div>
 </section>
 <section id="przyklad-2">
 <h2>Przykład 2<a class="headerlink" href="#przyklad-2" title="Link to this heading">¶</a></h2>
@@ -97,14 +93,12 @@ y = \frac{1}{5}x^5 + x^2 + 1 \\\end{split}\]</div>
 <section id="przyklad-3">
 <h2>Przykłąd 3<a class="headerlink" href="#przyklad-3" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y' = 1+y^2 \\
+\[\begin{split}y' = 1+y^2 \\
 \frac{y'}{1+y^2} = 1 \\
 \int \frac{y'}{1+y^2} dx = \int dx \\
 \int \frac{\frac{dy}{\cancel{dx}}}{1+y^2} \cancel{dx} = \int dx \\
 arctg(y) = x \\
-y = tg(x + C) ~ X \in \left(-\frac{\pi}{2} -C, \frac{\pi}{2}-C)\right)
-\end{split}\]</div>
+y = tg(x + C) ~ X \in \left(-\frac{\pi}{2} -C, \frac{\pi}{2}-C)\right)\end{split}\]</div>
 <div class="admonition-twierdzenie-o-istnieniu-rozwiazan-rownania-rozniczkowego admonition">
 <p class="admonition-title">Twierdzenie o istnieniu rozwiązań równania różniczkowego</p>
 <p>jeżeli prawa strona równania różniczkowego jest funkcją ciągłą w obszarze D,
@@ -118,16 +112,12 @@ to przez każdy punkt tego obszaru musi przechodzić <strong>conajmniej jedna</s
 <section id="przylad-4">
 <h2>Przyład 4<a class="headerlink" href="#przylad-4" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y' = \root{3}\of{y^2} \\
-\end{split}\]</div>
+\[\begin{split}y' = \root{3}\of{y^2} \\\end{split}\]</div>
 <p>Zauważmy, że <span class="math notranslate nohighlight">\(f(x)=0\)</span> jest rozwiązaniem równania</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\frac{y'}{\root{3}\of{y^2}} = 1 \\
+\[\begin{split}\frac{y'}{\root{3}\of{y^2}} = 1 \\
 \int \frac{dy}{\root{3}\of{y^2}} = x \\
-3 \root{3}\of{y} = x + C \\
-\end{split}\]</div>
+3 \root{3}\of{y} = x + C \\\end{split}\]</div>
 </section>
 </section>
 <section id="rownania-rozniczkowe-o-zmiennych-rozdzielonych">
@@ -135,20 +125,16 @@ y' = \root{3}\of{y^2} \\
 <div class="admonition-postac-ogolna-rownania-rozniczkowego-o-zmienych-rozdzielonych admonition">
 <p class="admonition-title">Postać ogólna równania różniczkowego o zmienych rozdzielonych</p>
 <div class="math notranslate nohighlight">
-\[
-y' = \frac{f(x)}{g(x)}
-\]</div>
+\[y' = \frac{f(x)}{g(x)}\]</div>
 </div>
 <div class="admonition-rozwiazanie-problemu-coshiego admonition">
 <p class="admonition-title">Rozwiązanie problemu coshiego</p>
 <p>Jeżeli f jest ciągła w X i g jest ciągła i różna od 0 w Y, to <span class="math notranslate nohighlight">\((x,y) \in X \times Y\)</span> przechodzi jedna krzywa całkowa</p>
 </div>
 <div class="math notranslate nohighlight">
-\[
-\frac{dy}{dx} = \frac{f(x)}{g(y)}
+\[\frac{dy}{dx} = \frac{f(x)}{g(y)}
 dy * g(y) = dx * f(x)
-\int dy * g(y) = \int dx * f(x)
-\]</div>
+\int dy * g(y) = \int dx * f(x)\]</div>
 </section>
 
 
@@ -221,7 +207,7 @@ dy * g(y) = dx * f(x)
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

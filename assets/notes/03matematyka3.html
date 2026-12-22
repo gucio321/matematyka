@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Matematyka 3 &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -138,11 +138,9 @@ jeżeli \)</span>\gamma &gt; 1$ nie jest bezwzględnie zbierzny (jest można naw
 <section id="szereg-funkcyjny-potegowy">
 <h2>Szereg funkcyjny potęgowy<a class="headerlink" href="#szereg-funkcyjny-potegowy" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}
-a_n = a_0(x-x_0)^n\\r = \frac{1}{\lambda}
+\[ \begin{align}\begin{aligned}a_n = a_0(x-x_0)^n\\r = \frac{1}{\lambda}
 \lambda = \root \of{n}{a_n}\\r = \frac{1}{\lambda}
-\lambda = \lim \frac{a_{n+1}}{a_n}
-\end{aligned}\end{align} \]</div>
+\lambda = \lim \frac{a_{n+1}}{a_n}\end{aligned}\end{align} \]</div>
 <section id="rozniczkowanie-i-calkowanie-szeregu-potegowego">
 <h3>Różniczkowanie i całkowanie szeregu potęgowego<a class="headerlink" href="#rozniczkowanie-i-calkowanie-szeregu-potegowego" title="Link to this heading">¶</a></h3>
 <p>szereg potęgowy można różniczkować wyraz po wyrazie.</p>
@@ -150,9 +148,7 @@ a_n = a_0(x-x_0)^n\\r = \frac{1}{\lambda}
 <section id="rozwijanie-fcji-w-szereg-potegowy">
 <h3>Rozwijanie fcji w szereg potęgowy<a class="headerlink" href="#rozwijanie-fcji-w-szereg-potegowy" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[
-Q(x) = \int_{x_0}^{x} f(x) dx
-\]</div>
+\[Q(x) = \int_{x_0}^{x} f(x) dx\]</div>
 <p>Jest funkcją pierwotn, takż, że <span class="math notranslate nohighlight">\(Q(x_0) = 0\)</span></p>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/03matematyka3/matematyka_2024.11.15.md</span></code></em></p>
@@ -189,32 +185,24 @@ Zapraszam do zerknięcia na ref’y na poszczegulnych podstronach.</p>
 </div>
 <p>Definiujemy następujące ciągi:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-a_n = \frac{1}{p} \int_{-p}^{p} f(x) \cos\left(\frac{n\pi x}{p}\right) dx \\
-b_n = \frac{1}{p} \int_{-p}^{p} f(x) \sin\left(\frac{n\pi x}{p}\right) dx
-\end{split}\]</div>
+\[\begin{split}a_n = \frac{1}{p} \int_{-p}^{p} f(x) \cos\left(\frac{n\pi x}{p}\right) dx \\
+b_n = \frac{1}{p} \int_{-p}^{p} f(x) \sin\left(\frac{n\pi x}{p}\right) dx\end{split}\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>w skrajnym przypadku <span class="math notranslate nohighlight">\(a_0\)</span> przyjmuje postać:</p>
 <div class="math notranslate nohighlight">
-\[
-a_0 = \frac{1}{p} \int_{-p}^{p} f(x) dx
-\]</div>
+\[a_0 = \frac{1}{p} \int_{-p}^{p} f(x) dx\]</div>
 </div>
 <p>Szereg Fouriera funkcji <span class="math notranslate nohighlight">\(f(X)\)</span> przyjmuje następującą postać:</p>
 <div class="math notranslate nohighlight">
-\[
-f(x) = \frac{a_0}{2} + \sum_{n=1}^{\infty} \left(a_n \cos\left(\frac{n\pi x}{p}\right) + b_n \sin\left(\frac{n\pi x}{p}\right)\right)
-\]</div>
+\[f(x) = \frac{a_0}{2} + \sum_{n=1}^{\infty} \left(a_n \cos\left(\frac{n\pi x}{p}\right) + b_n \sin\left(\frac{n\pi x}{p}\right)\right)\]</div>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/03matematyka3/matematyka_2025.01.10.md</span></code></em></p>
 </section>
 <section id="rownanie-rozniczkowe-czastkowe-2-rzedu">
 <h2>Równanie Różniczkowe cząstkowe 2 rzędu<a class="headerlink" href="#rownanie-rozniczkowe-czastkowe-2-rzedu" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[
-A(x,y) \frac{\partial^2 u}{\partial x^2} + 2B(x,y) \frac{\partial^2 u}{\partial x \partial y} + C(x,y) \frac{\partial^2 u}{\partial y^2} = D(x,y)
-\]</div>
+\[A(x,y) \frac{\partial^2 u}{\partial x^2} + 2B(x,y) \frac{\partial^2 u}{\partial x \partial y} + C(x,y) \frac{\partial^2 u}{\partial y^2} = D(x,y)\]</div>
 <p>Niech <span class="math notranslate nohighlight">\(\Delta = B^2 - AC\)</span>.</p>
 <p>dla <span class="math notranslate nohighlight">\(\Delta &gt; 0 \)</span> równanie paraboliczne. Ma jedną rodzinę charakterystyk <span class="math notranslate nohighlight">\(F_1(x,y) = C_1\)</span></p>
 <hr class="docutils" />
@@ -366,7 +354,7 @@ A(x,y) \frac{\partial^2 u}{\partial x^2} + 2B(x,y) \frac{\partial^2 u}{\partial 
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

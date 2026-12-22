@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Notatki do egzaminu (break it down) &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -68,25 +68,19 @@
 <h2>Momenty<a class="headerlink" href="#momenty" title="Link to this heading">¶</a></h2>
 <p>ogólnie moment <code class="docutils literal notranslate"><span class="pre">n</span></code>tego rzędu to wartość oczekiwana x podniesionego do <code class="docutils literal notranslate"><span class="pre">n</span></code>:</p>
 <div class="math notranslate nohighlight">
-\[
-m_n = \left\langle x^n \right\rangle
-\]</div>
+\[m_n = \left\langle x^n \right\rangle\]</div>
 <p>Moment pierwszego rzędu jest popularnie zwany średnią.</p>
 <p>Moment centralny, to… Moment zwykły tylko że wokół środka (czyli od każdego x odejmujemy średnie x aka jego wartośc oczekiwaną - serio tu nie ma różnicy chyba).</p>
 <p>Moment centralny oznacza się przez <span class="math notranslate nohighlight">\(\mu\)</span> i definuje jako:</p>
 <div class="math notranslate nohighlight">
-\[
-\mu_n = \left\langle (x - \left\langle x \right\rangle)^n \right\rangle
-\]</div>
+\[\mu_n = \left\langle (x - \left\langle x \right\rangle)^n \right\rangle\]</div>
 <div class="admonition important">
 <p class="admonition-title">Ważne</p>
 <p>moment centralny 1 rzędu byłby równy zero:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\mu_{hipotetycznie 1} = \left\langle (x - \left\langle x \right\rangle)^1 \right\rangle = \\
+\[\begin{split}\mu_{hipotetycznie 1} = \left\langle (x - \left\langle x \right\rangle)^1 \right\rangle = \\
 \left\langle x \right\rangle - \left\langle\left\langle x \right\rangle\right\rangle = 
-\left\langle x \right\rangle - \left\langle x \right\rangle = 0
-\end{split}\]</div>
+\left\langle x \right\rangle - \left\langle x \right\rangle = 0\end{split}\]</div>
 <p>Można to udowodnić (szczególnie cześć z <span class="math notranslate nohighlight">\(\left\langle\left\langle x \right\rangle\right\rangle = \left\langle x \right\rangle\)</span> z faktu, że <span class="math notranslate nohighlight">\(\left\langle x \right\rangle\)</span> jest liczbą więc można
 wyciągnąć przed całkę i mieć całkę z <code class="docutils literal notranslate"><span class="pre">f</span></code> która jest oczywiście <code class="docutils literal notranslate"><span class="pre">1</span></code> (zachęcam do policzenia. ja to mam w zeszycie i mi się nie chce przepisywać).</p>
 <p>Dlatego też moment centralny 1 rzędu to… moment zwykły 1 rzędu czyli po prostu średnia.</p>
@@ -100,9 +94,7 @@ Więc hipootetycznie to te same rzeczy ale no jednak nie.</p>
 </div>
 <p>Moment mieszany <span class="math notranslate nohighlight">\(\mu_{m, n}\)</span> to moment centralny dla 2 rzeczy</p>
 <div class="math notranslate nohighlight">
-\[
-\mu_{m, n} = \left\langle (x - \left\langle x \right\rangle)^m (y - \left\langle y \right\rangle)^n \right\rangle
-\]</div>
+\[\mu_{m, n} = \left\langle (x - \left\langle x \right\rangle)^m (y - \left\langle y \right\rangle)^n \right\rangle\]</div>
 </section>
 <section id="wazne-momenty">
 <h2>ważne momenty<a class="headerlink" href="#wazne-momenty" title="Link to this heading">¶</a></h2>
@@ -115,9 +107,7 @@ Jeżeli zmienne są statystycznie niezależne <span class="math notranslate nohi
 <section id="wspolczynnik-korelacji-pearsona">
 <h2>Współczynnik korelacji (Pearsona)<a class="headerlink" href="#wspolczynnik-korelacji-pearsona" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[
-p = \frac{cov[x,y]}{\sqrt{v[x]v[y]}}
-\]</div>
+\[p = \frac{cov[x,y]}{\sqrt{v[x]v[y]}}\]</div>
 </section>
 </section>
 
@@ -189,7 +179,7 @@ p = \frac{cov[x,y]}{\sqrt{v[x]v[y]}}
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

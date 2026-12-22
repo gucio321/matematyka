@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Całki - Istotne wzory / wyprowadzenia &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -68,13 +68,10 @@
 <li><p>Wzór redukcyjny (na <span class="math notranslate nohighlight">\(sin^nx\)</span>)</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-\int sin^n x = -\frac{sin^{n-1}x * cos~x}{n} + \frac{n-1}{n} \int sin^{n-2}x dx
-\]</div>
+\[\int sin^n x = -\frac{sin^{n-1}x * cos~x}{n} + \frac{n-1}{n} \int sin^{n-2}x dx\]</div>
 <details><summary>Wyprowadzenie</summary>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\int sin^nx = \\
+\[\begin{split}\int sin^nx = \\
 = \int sin^{n-1}x* sin~x = \\
 \left|\begin{matrix}
 u = sin^{n-1}x &amp;&amp; v' = sin~x \\
@@ -85,8 +82,7 @@ u' = (n-1)sin^{n-2}x cos~x &amp;&amp; v = -cos~x \\
 = - sin^{n-1}x * cos~x + (n-1)\int sin^{n-2}x - (n-1) \int sin^nx \\
 \\
 n \int sin^n x dx = - sin^{n-1}x * cos~x + (n-1)\int sin^{n-2}x dx \\
-\int sin^n x dx = -\frac{ sin^{n-1}x * cos~x}{n} + \frac{n-1}{n}\int sin^{n-2}x dx \\
-\end{split}\]</div>
+\int sin^n x dx = -\frac{ sin^{n-1}x * cos~x}{n} + \frac{n-1}{n}\int sin^{n-2}x dx \\\end{split}\]</div>
 </details>
 </section>
 
@@ -147,7 +143,7 @@ n \int sin^n x dx = - sin^{n-1}x * cos~x + (n-1)\int sin^{n-2}x dx \\
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

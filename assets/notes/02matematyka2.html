@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Matematyka 2 &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -90,47 +90,35 @@ u,v, \in \Delta
 <div class="admonition-wektor-normalny admonition">
 <p class="admonition-title">wektor normalny</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{V} = det \begin{bmatrix}
+\[\begin{split}\vec{V} = det \begin{bmatrix}
 \vec{i} &amp; \vec{j} &amp; \vec{k} \\
 \frac{\partial x}{\partial u} &amp; \frac{\partial y}{\partial u} &amp; \frac{\partial z}{\partial u} \\
 \frac{\partial x}{\partial v} &amp; \frac{\partial y}{\partial v} &amp; \frac{\partial z}{\partial v} \\
-\end{bmatrix}
-\end{split}\]</div>
+\end{bmatrix}\end{split}\]</div>
 <p>W szczegulnym  przypadku, kiedy obszar jest opisany wykresem funkcji</p>
 <div class="math notranslate nohighlight">
-\[
-u = x
+\[u = x
 v = y
-z = f(x,y)
-\]</div>
+z = f(x,y)\]</div>
 </div>
 <div class="math notranslate nohighlight">
-\[
-\iint_S f(x,y,z) ds = \iint_S f(x(u,v), y(u,v), z(u,v)) \sqrt{A^2 + B^2 + C^2} dudv
-\]</div>
+\[\iint_S f(x,y,z) ds = \iint_S f(x(u,v), y(u,v), z(u,v)) \sqrt{A^2 + B^2 + C^2} dudv\]</div>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/02matematyka2/matematyka2_2024.02.26.md</span></code></em></p>
 </section>
 <section id="calki-dla-przecialow-nieskonczonych">
 <h2>Całki dla przeciałów nieskończonych<a class="headerlink" href="#calki-dla-przecialow-nieskonczonych" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\int_a^\infty f(x) dx = \lim_{b \to \infty} \int_a^b f(x)dx \\
-\end{split}\]</div>
+\[\begin{split}\int_a^\infty f(x) dx = \lim_{b \to \infty} \int_a^b f(x)dx \\\end{split}\]</div>
 <p>Całka jest zbierzna, jeżeli</p>
 <div class="math notranslate nohighlight">
-\[
-\int_a^\infty f(x) dx &lt; \infty
-\]</div>
+\[\int_a^\infty f(x) dx &lt; \infty\]</div>
 <div class="admonition-przyklad admonition">
 <p class="admonition-title">Przykład</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\int_1^\infty \frac{1}{x} dx \\
+\[\begin{split}\int_1^\infty \frac{1}{x} dx \\
 \int_1^b \frac{1}{x} dx = \left|ln(x)\right|_1^b \\
-\lim_{b \to \infty} ln(b) - ln(1) \to \infty
-\end{split}\]</div>
+\lim_{b \to \infty} ln(b) - ln(1) \to \infty\end{split}\]</div>
 <p>Ta całka <strong>nie</strong> jest zbierzna.</p>
 </div>
 </section>
@@ -139,24 +127,18 @@ z = f(x,y)
 <p>Jeżeli <span class="math notranslate nohighlight">\(f(x) \to \infty ~ x \to b\)</span>, to mówimy, że <span class="math notranslate nohighlight">\(\int_a^b f(x) dx\)</span> jest zbierzna, jeśli
 <span class="math notranslate nohighlight">\(\exists \lim_{\psi \to b} \int_a^\psi f(x) dx\)</span>.</p>
 <div class="math notranslate nohighlight">
-\[
-\int_0^1 \frac{1}{x} dx = \lim_{\psi \to \infty} ln(1) - ln(\psi)  = -\infty \Rightarrow \text{Całka jest rozbierzna}
-\]</div>
+\[\int_0^1 \frac{1}{x} dx = \lim_{\psi \to \infty} ln(1) - ln(\psi)  = -\infty \Rightarrow \text{Całka jest rozbierzna}\]</div>
 <section id="szczegolne-przypadki-calek-na-przedzialach-nieograniczonych">
 <h3>Szczególne przypadki całek na przedziałach nieograniczonych<a class="headerlink" href="#szczegolne-przypadki-calek-na-przedzialach-nieograniczonych" title="Link to this heading">¶</a></h3>
 <ul class="simple">
 <li><p>Kiedy całka <span class="math notranslate nohighlight">\(\int_1^\infty \frac{1}{x^\alpha} dx\)</span> jest zbierzna?</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\int_1^\infty \frac{1}{x^\alpha} dx = \left| \frac{x^{1-\alpha}}{1-\alpha} \right |_ 1^\infty = \\
-= \lim_{b \to \infty} \frac{b^{1-\alpha}}{1-\alpha} - \frac{1}{1-\alpha}
-\end{split}\]</div>
+\[\begin{split}\int_1^\infty \frac{1}{x^\alpha} dx = \left| \frac{x^{1-\alpha}}{1-\alpha} \right |_ 1^\infty = \\
+= \lim_{b \to \infty} \frac{b^{1-\alpha}}{1-\alpha} - \frac{1}{1-\alpha}\end{split}\]</div>
 <p>Całka jest zbierzna dla $1-\alpha &lt; 0</p>
 <div class="math notranslate nohighlight">
-\[
-\int_0^1 \frac{1}{x^\alpha} dx = \psi^1 - \frac{x^{1-\alpha}}{1-\alpha} 
-\]</div>
+\[\int_0^1 \frac{1}{x^\alpha} dx = \psi^1 - \frac{x^{1-\alpha}}{1-\alpha} \]</div>
 </section>
 <section id="kryteria-porownawcze">
 <h3>Kryteria porównawcze<a class="headerlink" href="#kryteria-porownawcze" title="Link to this heading">¶</a></h3>
@@ -175,15 +157,11 @@ zbierzne lub rozbierzne.</p></li>
 <p>Szerzej rozważane w MATEMATYKA 3</p>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\sum_{i=1}^\infty a_n = a_1 + a_2 + a_3 + ... + a_\infty \\
-\end{split}\]</div>
+\[\begin{split}\sum_{i=1}^\infty a_n = a_1 + a_2 + a_3 + ... + a_\infty \\\end{split}\]</div>
 <p>Jeżeli ciąg <span class="math notranslate nohighlight">\(a_n\)</span> jest zbierzny, wtedy mówimy, że szereg jest zbierzny.</p>
 <p>Rozważmy tzw. szereg harmoniczny:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\sum_n=1^\infty \frac{1}{n} \\
-\end{split}\]</div>
+\[\begin{split}\sum_n=1^\infty \frac{1}{n} \\\end{split}\]</div>
 <div class="admonition-bezwzgledna-zbierznosc admonition">
 <p class="admonition-title">bezwzględna zbierzność</p>
 <p>jeżeli <span class="math notranslate nohighlight">\(\int_a^b f(x) dx\)</span> jest zbierzna, to t acałka jest bezwzględnie zbierzna jeżeli <span class="math notranslate nohighlight">\(\int_a^b |f(x)| dx\)</span></p>
@@ -199,23 +177,17 @@ zbierzne lub rozbierzne.</p></li>
 <section id="funkcja-gamma-eulera">
 <h2>Funkcja Gamma Eulera<a class="headerlink" href="#funkcja-gamma-eulera" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[
-\Gamma(x) = \int_0^\infty t^{x-1} e^{-t} dt
-\]</div>
+\[\Gamma(x) = \int_0^\infty t^{x-1} e^{-t} dt\]</div>
 <ul class="simple">
 <li><p>W otoczeniu 0</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-\Gamma ~ \int_0^\infty t^{x-1} dt
-\]</div>
+\[\Gamma ~ \int_0^\infty t^{x-1} dt\]</div>
 <p>Funkcja jest zbierzna jeżeli <span class="math notranslate nohighlight">\(1 - x &lt; 1 \Leftrightarrow x &gt; 0\)</span></p>
 <p>W “otoczeniu” <span class="math notranslate nohighlight">\(\infty\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\text{dla } t \to \infty \\
-t^{x-1} \leq e^t \\
-\end{split}\]</div>
+\[\begin{split}\text{dla } t \to \infty \\
+t^{x-1} \leq e^t \\\end{split}\]</div>
 <section id="wlasnosci">
 <h3>Własnośći<a class="headerlink" href="#wlasnosci" title="Link to this heading">¶</a></h3>
 <ul class="simple">
@@ -227,13 +199,11 @@ t^{x-1} \leq e^t \\
 <li><p>Definicja silni</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\Gamma(2) = 1 * \Gamma(1) = 1 \\
+\[\begin{split}\Gamma(2) = 1 * \Gamma(1) = 1 \\
 \Gamma(3) = \Gamma(2 + 1) = 2 * \Gamma(2) = 2 \\
 \Gamma(4) = 3 * \Gamma(3) = 6 \\
 \\
-\Gamma(n+1) = n! \\
-\end{split}\]</div>
+\Gamma(n+1) = n! \\\end{split}\]</div>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(\Gamma(\alpha) * \Gamma(1-\alpha) = \frac{\pi}{sin(\pi \alpha)}\)</span></p></li>
 </ul>
@@ -243,11 +213,9 @@ t^{x-1} \leq e^t \\
 <section id="funkcja-beta">
 <h2>Funkcja <span class="math notranslate nohighlight">\(\beta\)</span><a class="headerlink" href="#funkcja-beta" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\beta(\alpha, \beta) = \frac{\Gamma(\alpha) * \Gamma(\beta) }{\Gamma(\alpha + \beta)} = \int_0^1 x^{\alpha-1}(1-x)^{\beta-1} dx \\
+\[\begin{split}\beta(\alpha, \beta) = \frac{\Gamma(\alpha) * \Gamma(\beta) }{\Gamma(\alpha + \beta)} = \int_0^1 x^{\alpha-1}(1-x)^{\beta-1} dx \\
 \\
-\int_{-\infty}^{\infty} e^{-t^{2}} = \sqrt{\pi}
-\end{split}\]</div>
+\int_{-\infty}^{\infty} e^{-t^{2}} = \sqrt{\pi}\end{split}\]</div>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/02matematyka2/matematyka2_2024.03.05.md</span></code></em></p>
 </section>
@@ -256,9 +224,7 @@ t^{x-1} \leq e^t \\
 <div class="admonition-postac-ogolna-rownania-rozniczkowego-zwyczajnego-i-rzedu admonition">
 <p class="admonition-title">postać ogólna równania różniczkowego zwyczajnego I Rzędu</p>
 <div class="math notranslate nohighlight">
-\[
-F(x,y,y')
-\]</div>
+\[F(x,y,y')\]</div>
 </div>
 <p>Rząd róœnania zależy od najwyższego rzędu pochodnej z tego róœnania.</p>
 <div class="admonition-krzywa-calkowa admonition">
@@ -268,11 +234,9 @@ F(x,y,y')
 <section id="przyklad-1">
 <h3>Przykłąd 1<a class="headerlink" href="#przyklad-1" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y' = x^4 + 2x \\
+\[\begin{split}y' = x^4 + 2x \\
 \int y' dx = \int x^4 + 2x dx \\
-y = \frac{1}{5}x^5 + x^2 + C
-\end{split}\]</div>
+y = \frac{1}{5}x^5 + x^2 + C\end{split}\]</div>
 </section>
 <section id="przyklad-2">
 <h3>Przykład 2<a class="headerlink" href="#przyklad-2" title="Link to this heading">¶</a></h3>
@@ -286,14 +250,12 @@ y = \frac{1}{5}x^5 + x^2 + 1 \\\end{split}\]</div>
 <section id="przyklad-3">
 <h3>Przykłąd 3<a class="headerlink" href="#przyklad-3" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y' = 1+y^2 \\
+\[\begin{split}y' = 1+y^2 \\
 \frac{y'}{1+y^2} = 1 \\
 \int \frac{y'}{1+y^2} dx = \int dx \\
 \int \frac{\frac{dy}{\cancel{dx}}}{1+y^2} \cancel{dx} = \int dx \\
 arctg(y) = x \\
-y = tg(x + C) ~ X \in \left(-\frac{\pi}{2} -C, \frac{\pi}{2}-C)\right)
-\end{split}\]</div>
+y = tg(x + C) ~ X \in \left(-\frac{\pi}{2} -C, \frac{\pi}{2}-C)\right)\end{split}\]</div>
 <div class="admonition-twierdzenie-o-istnieniu-rozwiazan-rownania-rozniczkowego admonition">
 <p class="admonition-title">Twierdzenie o istnieniu rozwiązań równania różniczkowego</p>
 <p>jeżeli prawa strona równania różniczkowego jest funkcją ciągłą w obszarze D,
@@ -307,16 +269,12 @@ to przez każdy punkt tego obszaru musi przechodzić <strong>conajmniej jedna</s
 <section id="przylad-4">
 <h3>Przyład 4<a class="headerlink" href="#przylad-4" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y' = \root{3}\of{y^2} \\
-\end{split}\]</div>
+\[\begin{split}y' = \root{3}\of{y^2} \\\end{split}\]</div>
 <p>Zauważmy, że <span class="math notranslate nohighlight">\(f(x)=0\)</span> jest rozwiązaniem równania</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\frac{y'}{\root{3}\of{y^2}} = 1 \\
+\[\begin{split}\frac{y'}{\root{3}\of{y^2}} = 1 \\
 \int \frac{dy}{\root{3}\of{y^2}} = x \\
-3 \root{3}\of{y} = x + C \\
-\end{split}\]</div>
+3 \root{3}\of{y} = x + C \\\end{split}\]</div>
 </section>
 </section>
 <section id="rownania-rozniczkowe-o-zmiennych-rozdzielonych">
@@ -324,20 +282,16 @@ y' = \root{3}\of{y^2} \\
 <div class="admonition-postac-ogolna-rownania-rozniczkowego-o-zmienych-rozdzielonych admonition">
 <p class="admonition-title">Postać ogólna równania różniczkowego o zmienych rozdzielonych</p>
 <div class="math notranslate nohighlight">
-\[
-y' = \frac{f(x)}{g(x)}
-\]</div>
+\[y' = \frac{f(x)}{g(x)}\]</div>
 </div>
 <div class="admonition-rozwiazanie-problemu-coshiego admonition">
 <p class="admonition-title">Rozwiązanie problemu coshiego</p>
 <p>Jeżeli f jest ciągła w X i g jest ciągła i różna od 0 w Y, to <span class="math notranslate nohighlight">\((x,y) \in X \times Y\)</span> przechodzi jedna krzywa całkowa</p>
 </div>
 <div class="math notranslate nohighlight">
-\[
-\frac{dy}{dx} = \frac{f(x)}{g(y)}
+\[\frac{dy}{dx} = \frac{f(x)}{g(y)}
 dy * g(y) = dx * f(x)
-\int dy * g(y) = \int dx * f(x)
-\]</div>
+\int dy * g(y) = \int dx * f(x)\]</div>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/02matematyka2/matematyka2_2024.03.11.md</span></code></em></p>
 </section>
@@ -346,13 +300,11 @@ dy * g(y) = dx * f(x)
 <section id="rownania-liniowe-1-rzedu">
 <h3>Równania liniowe 1 rzędu<a class="headerlink" href="#rownania-liniowe-1-rzedu" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y' + p(x) * y = f(x) \\
+\[\begin{split}y' + p(x) * y = f(x) \\
 niech~
 L(y) = y' + p(x) * y  \\
 L(y_1 + y_2) = L(y_1) + L(y_2) \\
-L(\alpha y) = \alpha L(y) \\
-\end{split}\]</div>
+L(\alpha y) = \alpha L(y) \\\end{split}\]</div>
 <p>Mówi się, że równanie jest liniowe, jeżeli <em>lewa strona</em> jest liniowa
 ze względu na <code class="docutils literal notranslate"><span class="pre">y</span></code>.</p>
 <div class="admonition note">
@@ -363,18 +315,14 @@ ze względu na <code class="docutils literal notranslate"><span class="pre">y</s
 <p class="admonition-title">Wskazówka</p>
 <p>niech <span class="math notranslate nohighlight">\(y^{*}\)</span> i <span class="math notranslate nohighlight">\(y\)</span> będą rozwiązaniami równania liniowego niejednorodnego, wtedy</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-L(y^{*}) - L(y) = f(x) - f(x) = 0 \\
-L(y^{*} - y) = 0
-\end{split}\]</div>
+\[\begin{split}L(y^{*}) - L(y) = f(x) - f(x) = 0 \\
+L(y^{*} - y) = 0\end{split}\]</div>
 <p>Z tego wynika, że różnica <span class="math notranslate nohighlight">\(y^{*} - y\)</span> jest rozwiązaniem równania jednorodnego</p>
 </div>
 <div class="admonition-tw-kukurydzy admonition">
 <p class="admonition-title">tw. kukurydzy</p>
 <div class="math notranslate nohighlight">
-\[
-CORN = CSRN + CORJ
-\]</div>
+\[CORN = CSRN + CORJ\]</div>
 <ul class="simple">
 <li><p>CORN = całka ogólna równania niejednorodnego</p></li>
 <li><p>CSRN = Całka szczególna równania jednorodnego</p></li>
@@ -382,37 +330,30 @@ CORN = CSRN + CORJ
 </ul>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y' + p(x) y = 0 \\
+\[\begin{split}y' + p(x) y = 0 \\
 \frac{dy}{y} = -p(x) dx \\
 \int \frac{dy}{y} = \int -p(x) dx \\
 ln(y) = \int p(x) dx + C \\
 |y| = e^{\int p(x) dx} + C \\
-CORJ: \quad y = Ce^{\int p(x) dx} \\
-\end{split}\]</div>
+CORJ: \quad y = Ce^{\int p(x) dx} \\\end{split}\]</div>
 <section id="metoda-uzmienniania-stalej">
 <h4>Metoda Uzmienniania stałej:<a class="headerlink" href="#metoda-uzmienniania-stalej" title="Link to this heading">¶</a></h4>
 <p>Szuikamy CSRN W postaci <span class="math notranslate nohighlight">\(y(x) = C(x) * e^{-\int p(x) dx}\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-C'(x) * e^{-\int p(x) dx} + \cancel{C(x) * (-p(x)) e^{-\int p(x) dx}} + \cancel{p(x)* C(x)e^{-\int p(x) dx}} = f(x) \\
+\[\begin{split}C'(x) * e^{-\int p(x) dx} + \cancel{C(x) * (-p(x)) e^{-\int p(x) dx}} + \cancel{p(x)* C(x)e^{-\int p(x) dx}} = f(x) \\
 C'(x) * e^{-\int p(x) dx} = f(x) \\
 C'(x) = f(x) e^{\int p(x) dx}
-C(x) = \int f(x) e^{\int p(x) dx}
-\end{split}\]</div>
+C(x) = \int f(x) e^{\int p(x) dx}\end{split}\]</div>
 </section>
 <section id="metoda-przewidywania">
 <h4>Metoda Przewidywania<a class="headerlink" href="#metoda-przewidywania" title="Link to this heading">¶</a></h4>
 <p>Jeżeli <span class="math notranslate nohighlight">\(p(x) = const\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\frac{dy}{dx} + 3y = x^2 \\
-\end{split}\]</div>
+\[\begin{split}\frac{dy}{dx} + 3y = x^2 \\\end{split}\]</div>
 <p>Pomińmy COFJ, CSRN:
 Rozwiązaniem Najprawodopodobniej będzie wielomian stopnia 2</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y=Ax^2 + Bx + C \\
+\[\begin{split}y=Ax^2 + Bx + C \\
 y' = 2Ax + b \\
 2Ax + B + 3Ax^2 + 3Bx + 3C = x^2 \\
 \left\{\begin{matrix}
@@ -424,8 +365,7 @@ B + 3C = 0 \\
 A = \frac{1}{3} \\
 B = \frac{-2}{9} \\
 3C = \frac{2}{27} \\
-\end{matrix}\right.
-\end{split}\]</div>
+\end{matrix}\right.\end{split}\]</div>
 <p>Jeżeli f(x) jest w postaci funkcji trygonometrycznych, zakładamy
 rozwiązanie w postaci <span class="math notranslate nohighlight">\(Asin(x) + Bcos(x)\)</span></p>
 <hr class="docutils" />
@@ -436,19 +376,15 @@ rozwiązanie w postaci <span class="math notranslate nohighlight">\(Asin(x) + Bc
 <section id="rownania-ii-liniowe-rzedu">
 <h3>Równania II liniowe rzędu<a class="headerlink" href="#rownania-ii-liniowe-rzedu" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y'' = x^2 \\
+\[\begin{split}y'' = x^2 \\
 y' = \frac{x^3}{3} + C \\
-y = \frac{x^4}{12} + C x + C_1 \\
-\end{split}\]</div>
+y = \frac{x^4}{12} + C x + C_1 \\\end{split}\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>rodzina funkcji wyjściowych zeleży od 2 parametrów</p>
 </div>
 <div class="math notranslate nohighlight">
-\[
-y'' + p(x) y' + q(x) y = f(x)
-\]</div>
+\[y'' + p(x) y' + q(x) y = f(x)\]</div>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <p>liniowe, ponieważ <span class="math notranslate nohighlight">\(L(y_1 + y_2) = L(y_1) + L(y_2) \land L(\alpha y) = \alpha L(y)\)</span></p>
@@ -459,9 +395,7 @@ y'' + p(x) y' + q(x) y = f(x)
 </div>
 <p>Rozważmy nastęþujące równanie:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y'' + py' + qy = 0 \\
-\end{split}\]</div>
+\[\begin{split}y'' + py' + qy = 0 \\\end{split}\]</div>
 <div class="admonition-macierz-wronskiego admonition">
 <p class="admonition-title">Macierz Wrońskiego</p>
 <p>Dwa rzowiażania rówania jednordnego stanowią tzw. <strong>układ fundamentalny</strong>
@@ -474,38 +408,30 @@ jedno rozwiązanie.</p>
 <p>ROzwiązania szukamy w postaci <span class="math notranslate nohighlight">\(y = e^{r * x}\)</span>. Udowadniamy z dowodu nie-wprost.</p>
 <!--Muszę trochę energiczniej pisać, bo nie uda mi się rozwalic tej tablicy do końca semestru i znowu będę się z n nią musiał...-->
 <div class="math notranslate nohighlight">
-\[
-r^2 + pr + q = 0
-\]</div>
+\[r^2 + pr + q = 0\]</div>
 <ul class="simple">
 <li><p>jeżeli <span class="math notranslate nohighlight">\(\Delta &gt; 0\)</span>
 istnieją 2 pierwiastki.</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-y = e^{r_1 x} + e^{r_2 x}
-\]</div>
+\[y = e^{r_1 x} + e^{r_2 x}\]</div>
 <!---skoro już jestem przy ogłoszeniach, to jutro mamy.... wykład. i jeśli się okaże, że to jest dobre rozwiązanie, to w przyszłym tygodniu też tak zrobimy.-->
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(\Delta = 0\)</span></p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-r = \frac{-p}{2} \\
+\[\begin{split}r = \frac{-p}{2} \\
 \\
 y_1 = e^{rx} \\
-y_2 = x * e^{rx} 
-\end{split}\]</div>
+y_2 = x * e^{rx} \end{split}\]</div>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(\Delta &lt; 0\)</span></p></li>
 </ul>
 <p>załóżmy, że rozważamy róœnanie w dziedzinie <span class="math notranslate nohighlight">\(\mathbb{C}\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-r_1 = \alpha + \beta i \\
+\[\begin{split}r_1 = \alpha + \beta i \\
 y_1 = e^{\alpha x} cos \beta x \\
-y_2 = e^{\alpha x} sin \beta x
-\end{split}\]</div>
+y_2 = e^{\alpha x} sin \beta x\end{split}\]</div>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/02matematyka2/matematyka2_2024.03.19.md</span></code></em></p>
 </section>
@@ -515,25 +441,19 @@ y_2 = e^{\alpha x} sin \beta x
 <section id="i-to-mathbb-r-n">
 <h3><span class="math notranslate nohighlight">\(I \to \mathbb{R}^n\)</span><a class="headerlink" href="#i-to-mathbb-r-n" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[
-\vec{f} : I \to \mathbb{R}^N
-\]</div>
+\[\vec{f} : I \to \mathbb{R}^N\]</div>
 <ul class="simple">
 <li><p>Pochodna;</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}\begin{split}
-\frac{d\vec{f}}{dt} = \lim_{h \to 0} \frac{\vec{f}(t_0 + h) - \vec{f}(t_0)}{h} \\
-... \\\end{split}\\\frac{d}{dt}(f \times g) = \frac{df}{dt} \times g + \frac{dg}{dt} \times f
-\end{aligned}\end{align} \]</div>
+\[ \begin{align}\begin{aligned}\begin{split}\frac{d\vec{f}}{dt} = \lim_{h \to 0} \frac{\vec{f}(t_0 + h) - \vec{f}(t_0)}{h} \\
+... \\\end{split}\\\frac{d}{dt}(f \times g) = \frac{df}{dt} \times g + \frac{dg}{dt} \times f\end{aligned}\end{align} \]</div>
 </section>
 <section id="f-mathbb-r-n-to-mathbb-r">
 <h3><span class="math notranslate nohighlight">\(f : \mathbb{R}^N \to \mathbb{R}\)</span><a class="headerlink" href="#f-mathbb-r-n-to-mathbb-r" title="Link to this heading">¶</a></h3>
 <p>Przykład:</p>
 <div class="math notranslate nohighlight">
-\[
-f(x, y) = x^2 + y^2
-\]</div>
+\[f(x, y) = x^2 + y^2\]</div>
 <div class="admonition-granice-wielu-zmiennych admonition">
 <p class="admonition-title">granice wielu zmiennych</p>
 <p>jeżeli chcemy liczyć granice kilku zmiennych to tak nie można.</p>
@@ -566,9 +486,7 @@ względem zmiennej <span class="math notranslate nohighlight">\(x\)</span> i ozn
 <section id="pojecie-rozniczkowalnosci">
 <h3>Pojęcie różniczkowalności<a class="headerlink" href="#pojecie-rozniczkowalnosci" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[
-f(\vec{x}-\vec{h}) - f(\vec{x}) = L_{\vec{x}}(\vec{h}) + o(||h||)
-\]</div>
+\[f(\vec{x}-\vec{h}) - f(\vec{x}) = L_{\vec{x}}(\vec{h}) + o(||h||)\]</div>
 <!--ja nie wiem czy oni nie sprowadzają tej kredy z wydziału fizyki. Taka jest... nienajlepsza-->
 </section>
 <section id="pochodna-funkcji-zlozonych">
@@ -581,9 +499,7 @@ f(\vec{x}-\vec{h}) - f(\vec{x}) = L_{\vec{x}}(\vec{h}) + o(||h||)
 <p>Niech <span class="math notranslate nohighlight">\(\omega=(cos \alpha, cos \beta, cos \gamma)\)</span> będzie wektorem jednostkowym.</p>
 <p>Granica</p>
 <div class="math notranslate nohighlight">
-\[
-\lim_{t \to 0} \frac{f(x+t cos\alpha, y+t*cos \beta, z+t*cos \gamma)}{t}
-\]</div>
+\[\lim_{t \to 0} \frac{f(x+t cos\alpha, y+t*cos \beta, z+t*cos \gamma)}{t}\]</div>
 <p>o ile istnieje nazywana jest pochodną <span class="math notranslate nohighlight">\(f\)</span> w kierunku <span class="math notranslate nohighlight">\(\omega\)</span> i oznaczamy <span class="math notranslate nohighlight">\(\frac{\partial f}{\partial \omega}\)</span></p>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/02matematyka2/matematyka2_2024.03.26.md</span></code></em></p>
@@ -697,36 +613,28 @@ twierdzeniem:</p>
 <section id="obliczanie-calki-podwojnej">
 <h3>obliczanie całki podwójnej<a class="headerlink" href="#obliczanie-calki-podwojnej" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[
-\iint_P f(x,y)dxdy = \int_a^b \left[\int_c^d f dy\right]dx
-\]</div>
+\[\iint_P f(x,y)dxdy = \int_a^b \left[\int_c^d f dy\right]dx\]</div>
 <div class="admonition-obszar-normalny admonition">
 <p class="admonition-title">Obszar normalny</p>
 <p>D jest <strong>obszarem normalnym</strong> względem osi <span class="math notranslate nohighlight">\(X\)</span> jeżeli jet opisany w następujący
 sposób:</p>
 <div class="math notranslate nohighlight">
-\[
-x \in \left&lt;a,b\right&gt;
-y \int \left&lt;\phi_1, \phi_2\right&gt;
-\]</div>
+\[x \in \left&lt;a,b\right&gt;
+y \int \left&lt;\phi_1, \phi_2\right&gt;\]</div>
 <p>gdzie <span class="math notranslate nohighlight">\(\phi_1, \phi_2\)</span> są są klasy <span class="math notranslate nohighlight">\(C^1\)</span>.</p>
 </div>
 <p>zmiana zmiennych:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\iint_D f(x,y)dxdy \\
+\[\begin{split}\iint_D f(x,y)dxdy \\
 x = x(u,v) \\
 y = y(u,v) \\
-\iint_\Delta f(x(u,v),y(u,v)) j(u,v)dudv
-\end{split}\]</div>
+\iint_\Delta f(x(u,v),y(u,v)) j(u,v)dudv\end{split}\]</div>
 <p>gdzie <span class="math notranslate nohighlight">\(j(u,v)\)</span> to jakobian przekształcenia.</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-j(u,v) = \begin{vmatrix}
+\[\begin{split}j(u,v) = \begin{vmatrix}
 \frac{\partial x}{\partial u} &amp; \frac{\partial x}{\partial v} \\
 \frac{\partial y}{\partial u} &amp; \frac{\partial y}{\partial v}
-\end{vmatrix}
-\end{split}\]</div>
+\end{vmatrix}\end{split}\]</div>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/02matematyka2/matematyka2_2024.04.22.md</span></code></em></p>
 </section>
@@ -736,17 +644,13 @@ j(u,v) = \begin{vmatrix}
 <p class="admonition-title">Obszar</p>
 <p>obszar jest normalny do płąszczyzny jeżeli</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-(x,y) \in D
-z \in \left&lt;\phi_1 (x,y), \phi_2(x,y)\right&gt; \\
-\end{split}\]</div>
+\[\begin{split}(x,y) \in D
+z \in \left&lt;\phi_1 (x,y), \phi_2(x,y)\right&gt; \\\end{split}\]</div>
 </div>
 <div class="admonition-calka-potrojna admonition">
 <p class="admonition-title">całka potrójna</p>
 <div class="math notranslate nohighlight">
-\[
-\iiint f(x,y,z) dx dy dz = \iint_D dx dy \int_{\phi_1}^{\phi_2} f(x,y,z) dz
-\]</div>
+\[\iiint f(x,y,z) dx dy dz = \iint_D dx dy \int_{\phi_1}^{\phi_2} f(x,y,z) dz\]</div>
 </div>
 </section>
 <section id="zastosowania-calek">
@@ -755,12 +659,10 @@ z \in \left&lt;\phi_1 (x,y), \phi_2(x,y)\right&gt; \\
 <p>Objętość bryły <span class="math notranslate nohighlight">\(\iiint 1 dx dy dz\)</span></p>
 <p>Pole powierzchni</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-P_{ij} = r_{ij} * cos (\phi_{ij}) \\
+\[\begin{split}P_{ij} = r_{ij} * cos (\phi_{ij}) \\
 cos (\phi_{ij}) = (f_x'^2 + f_y'^2 + 1)^{-\frac{1}{2}} \\
 P = \iint_D \sqrt{1 + f_x'^2 + f_y'^2+1} dx dy \\
-P = \iint_D ||\vec{N}|| dx dy
-\end{split}\]</div>
+P = \iint_D ||\vec{N}|| dx dy\end{split}\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>krzywą <span class="math notranslate nohighlight">\(f(x)\)</span> obracamy wogół osi <span class="math notranslate nohighlight">\(OX\)</span>.</p>
@@ -768,10 +670,8 @@ P = \iint_D ||\vec{N}|| dx dy
 <p>środek Ciężkości:</p>
 <p>Jeżeli środek ciężkości ma współżędne <span class="math notranslate nohighlight">\(\xi, \eta\)</span>, to</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\xi = \frac{1}{|D|} \iint_D x dx dy \\
-\eta = \frac{1}{|D|} \iint_D y dx dy \\
-\end{split}\]</div>
+\[\begin{split}\xi = \frac{1}{|D|} \iint_D x dx dy \\
+\eta = \frac{1}{|D|} \iint_D y dx dy \\\end{split}\]</div>
 <!-- po co jest nam środek ciężkoći? Żeby dawać zadania, bo tak to wygląda jak zwykłę liczenie całki a jak się powie "Oblicz środek ciężkości" to brzmi to bliżej zastosowania czyli bardziej Górniczo-Hutniczo-->
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
@@ -780,24 +680,20 @@ P = \iint_D ||\vec{N}|| dx dy
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/02matematyka2/matematyka2_2024.04.29.md</span></code></em></p>
 <div class="math notranslate nohighlight">
-\[
-\psi = \frac{1}{|D|} \iint_D x dx dy
-\]</div>
+\[\psi = \frac{1}{|D|} \iint_D x dx dy\]</div>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <p>Przykłąd:</p>
 <p>rozważmy pókole (fragment łuku)</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x = r cos \phi \\
+\[\begin{split}x = r cos \phi \\
 y = r sin \phi \\
 \phi \in [0, \pi] \\
 {x'}^2 = r^2 sin^2 \phi \\
 {y'}^2 = r^2 cos^2 \phi \\
 \sqrt{{x'}^2 + {y'}^2} = r \\
 \psi = \frac{1}{\pi r} \int_0^\pi r cos \phi r^2 d\phi = 0 
-\eta = \frac{2r}{\pi}
-\end{split}\]</div>
+\eta = \frac{2r}{\pi}\end{split}\]</div>
 </div>
 <div class="admonition important">
 <p class="admonition-title">Ważne</p>
@@ -814,11 +710,9 @@ przebyta przez środek ciężkości łuku.</p>
 </div>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-4 \pi r^2 = 2 \pi \eta  \pi r \\
+\[\begin{split}4 \pi r^2 = 2 \pi \eta  \pi r \\
 2 r = \eta  \pi \\
-\eta = \frac{2r}{\pi} \\
-\end{split}\]</div>
+\eta = \frac{2r}{\pi} \\\end{split}\]</div>
 </div>
 <!--wyszło tak samo, oczywiście wyszło tak samo, dlatego że się nie pomyliłem, albo pomyliłem się dwa razy-->
 </section>
@@ -836,10 +730,8 @@ oznaczamy <span class="math notranslate nohighlight">\(\int_k f(s) ds\)</span></
 </div>
 <p>niech</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x = x(s) \\
-y = y(s)
-\end{split}\]</div>
+\[\begin{split}x = x(s) \\
+y = y(s)\end{split}\]</div>
 <p>gdzie <span class="math notranslate nohighlight">\(s\)</span> to długość ktrzywej liczona od punktu a</p>
 </section>
 <section id="calka-krzywoliniowa-skierowana">
@@ -849,16 +741,12 @@ y = y(s)
 <p class="admonition-title">def</p>
 <p>jeżeli … granicę tę nazywamy całką krzywoliniową skierowaną z pola <span class="math notranslate nohighlight">\(\vec{R}\)</span> wzdłuż krzywej <code class="docutils literal notranslate"><span class="pre">k</span></code> i oznaczamy <span class="math notranslate nohighlight">\(\int_k \vec{R} \cdot d\vec{s}\)</span></p>
 <div class="math notranslate nohighlight">
-\[
-\int p(x(t))\frac{dx}{dt} + q(y(t)) \frac{dy}{dt}
-\]</div>
+\[\int p(x(t))\frac{dx}{dt} + q(y(t)) \frac{dy}{dt}\]</div>
 </div>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/02matematyka2/matematyka2_2024.04.30.md</span></code></em></p>
 <div class="math notranslate nohighlight">
-\[
-\int_{k (a\to b)} \vec{F} \cdot d\vec{r} = - \int_{k (b\to a)} \vec{F} \cdot d\vec{r}
-\]</div>
+\[\int_{k (a\to b)} \vec{F} \cdot d\vec{r} = - \int_{k (b\to a)} \vec{F} \cdot d\vec{r}\]</div>
 <!--statujemy NAJNOWSZE techniki audio-wizualne, tzw. Animację Multichromatyczną *animacja skłąda się ze dwóch okręgów i strzałki-->
 <div class="admonition-def-obszar-jednospojny admonition">
 <p class="admonition-title">def: Obszar Jednospójny</p>
@@ -870,9 +758,7 @@ brzeg tego obszaru jednego kawałka</p>
 <p><span class="math notranslate nohighlight">\(D\)</span> jest obszarem jednospójnym.
 Krzywa <span class="math notranslate nohighlight">\(k=\partial D\)</span> jest zorientowana dodatnio, wtedy</p>
 <div class="math notranslate nohighlight">
-\[
-\int_{k} \vec{F} \cdot d\vec{r} = \iint_{D} \left( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \right) dxdy
-\]</div>
+\[\int_{k} \vec{F} \cdot d\vec{r} = \iint_{D} \left( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \right) dxdy\]</div>
 </div>
 <p>Można sforumować następująće twierdzenia:
 Pole jest ptencjalne (gradientowe) jeżeli</p>
@@ -892,15 +778,11 @@ Pole jest ptencjalne (gradientowe) jeżeli</p>
 </div>
 <p>Zakłądamy, że powierzchnia jest dwutronna</p>
 <div class="math notranslate nohighlight">
-\[
-\iint_{+s} f dS = \iint_S f \cdot \vec{n} dS
-\]</div>
+\[\iint_{+s} f dS = \iint_S f \cdot \vec{n} dS\]</div>
 <div class="admonition-tw-gaussa-ostrogradzkiego admonition">
 <p class="admonition-title">Tw. Gaussa-Ostrogradzkiego</p>
 <div class="math notranslate nohighlight">
-\[
-\iint _S F \cdot dr = \iiint_V \nabla \cdot F dV
-\]</div>
+\[\iint _S F \cdot dr = \iiint_V \nabla \cdot F dV\]</div>
 </div>
 <!--moglibyśmy zrobić np. $S_A$ i $S_B$, ale państwu już pewnie nie, ale mi sb się źle kojarzy-->
 <p>Współ©zędne sferyczne: przyjhmujemy <span class="math notranslate nohighlight">\(\phi\)</span> od osi <span class="math notranslate nohighlight">\(OX\)</span> i <span class="math notranslate nohighlight">\(\theta\)</span> od osi <span class="math notranslate nohighlight">\(OZ\)</span>.</p>
@@ -935,29 +817,23 @@ $$</p>
 <p>Etap 1
 poszukać punktóœ podejżanych</p>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}\begin{split}
-u'_x = \cos x - \cos(x+y) = 0 \\
+\[ \begin{align}\begin{aligned}\begin{split}u'_x = \cos x - \cos(x+y) = 0 \\
 u'_y = \cos y - \cos(x+y) = 0 \\\end{split}\\\begin{split}P = \left(\frac{2}{3} \pi, \frac{2}{3} \pi \right) \\\end{split}\\\begin{split}u''_{x} = -\sin x + \sin(x+y) \\
 u''_{y} = -\sin y + \sin(x+y) \\
 u''_{xy} = \cos(x+y) - \cos(x+y) = 0 \\\end{split}\\\begin{split}\begin{bmatrix}
 u''_{xx} &amp; u''_{xy} \\
 u''_{yx} &amp; u''_{yy}
-\end{bmatrix}
-\end{split}\end{aligned}\end{align} \]</div>
+\end{bmatrix}\end{split}\end{aligned}\end{align} \]</div>
 <p>ogólnie wychodzi na to że jest maksimum lokalne ponieważ <span class="math notranslate nohighlight">\(W_1\)</span> i <span class="math notranslate nohighlight">\(W_2\)</span> są ujemne.</p>
 <p>etap 2
 sprawdzić co się dzieje na brzegu</p>
 <p><span class="math notranslate nohighlight">\(y = 0, x \in (0, 2 \pi)\)</span></p>
 <p><span class="math notranslate nohighlight">\(u(x) = sin(x) - sin(x) = 0\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x = 0, y \in (0, 2 \pi) \\
-u(y) = 0 + sin(y) - sin(y) = 0
-\end{split}\]</div>
+\[\begin{split}x = 0, y \in (0, 2 \pi) \\
+u(y) = 0 + sin(y) - sin(y) = 0\end{split}\]</div>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}\begin{split}
-x \in \left(0, 2\pi\right) \land x + y = 2 \pi \Rightarrow y = 2\pi - x \\\end{split}\\u(x,y) = sin(x) + sin(2 \pi - x) - sin(2 \pi) = sin(x) - sin(x) = 0
-\end{aligned}\end{align} \]</div>
+\[ \begin{align}\begin{aligned}\begin{split}x \in \left(0, 2\pi\right) \land x + y = 2 \pi \Rightarrow y = 2\pi - x \\\end{split}\\u(x,y) = sin(x) + sin(2 \pi - x) - sin(2 \pi) = sin(x) - sin(x) = 0\end{aligned}\end{align} \]</div>
 <p>wnioski: największa wartość jest w punkcie P, natomiast najmniejsza jest na brzegu (0).</p>
 </div>
 </section>
@@ -975,13 +851,10 @@ x \in \left(0, 2\pi\right) \land x + y = 2 \pi \Rightarrow y = 2\pi - x \\\end{s
 <p>niech <span class="math notranslate nohighlight">\(X = \begin{bmatrix} x_1 \\ x_2 \\ x_3 \end{bmatrix}\)</span>,
 <span class="math notranslate nohighlight">\(A = \begin{bmatrix} a_{11} &amp;&amp; a_{12} &amp;&amp; a_{13} \\ a_{21} &amp;&amp; a_{22} &amp;&amp; a_{23} \\ a_{31} &amp;&amp; a_{32} &amp;&amp; a_{33} \end{bmatrix}\)</span></p>
 <div class="math notranslate nohighlight">
-\[
-f(x_1, x_2, x_3) = X^{T} * A * X = a_11 x_1^2 + a_22 x_2^2 + a_33 x_3^2 + 2 a_12 x_1 x_2 + 2 a_13 x_1 x_3 + 2 a_23 x_2 x_3
-\]</div>
+\[f(x_1, x_2, x_3) = X^{T} * A * X = a_11 x_1^2 + a_22 x_2^2 + a_33 x_3^2 + 2 a_12 x_1 x_2 + 2 a_13 x_1 x_3 + 2 a_23 x_2 x_3\]</div>
 <p>szukamy najmniejszej wartośći tej funkcji na sferze jednostkowej <span class="math notranslate nohighlight">\(1-x_1^2 - x_2^2 - x_3^2 = 0\)</span></p>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}
-\Phi(x_1, x_2, x_3) = f(x_1, x_2, x_3) + \lambda * g(x_1, x_2, x_3) = a_11 x_1^2 + a_22 x_2^2 + a_33 x_3^2 + 2 a_12 x_1 x_2 + 2 a_13 x_1 x_3 + 2 a_23 x_2 x_3 + \lambda (x_1, x_2, x_3)\\\begin{split}\left\{ \begin{matrix}
+\[ \begin{align}\begin{aligned}\Phi(x_1, x_2, x_3) = f(x_1, x_2, x_3) + \lambda * g(x_1, x_2, x_3) = a_11 x_1^2 + a_22 x_2^2 + a_33 x_3^2 + 2 a_12 x_1 x_2 + 2 a_13 x_1 x_3 + 2 a_23 x_2 x_3 + \lambda (x_1, x_2, x_3)\\\begin{split}\left\{ \begin{matrix}
 \frac{\partial \Phi}{\partial x_1} = 2 a_11 x_1 + 2 a_12 x_2 + 2 a_13 x_3 - 2 \lambda x_1 = 0 \\
 \frac{\partial \Phi}{\partial x_2} = 2 a_22 x_2 + 2 a_12 x_1 + 2 a_23 x_3 - 2 \lambda x_2 = 0 \\
 \frac{\partial \Phi}{\partial x_3} = 2 a_33 x_3 + 2 a_13 x_1 + 2 a_23 x_2 - 2 \lambda x_3 = 0 \\
@@ -1157,7 +1030,7 @@ punkty podejrzane to wektory własne macierzy <span class="math notranslate nohi
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

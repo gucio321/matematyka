@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Równania II liniowe rzędu &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -66,19 +66,15 @@
 <section id="rownania-ii-liniowe-rzedu">
 <h1>Równania II liniowe rzędu<a class="headerlink" href="#rownania-ii-liniowe-rzedu" title="Link to this heading">¶</a></h1>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y'' = x^2 \\
+\[\begin{split}y'' = x^2 \\
 y' = \frac{x^3}{3} + C \\
-y = \frac{x^4}{12} + C x + C_1 \\
-\end{split}\]</div>
+y = \frac{x^4}{12} + C x + C_1 \\\end{split}\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>rodzina funkcji wyjściowych zeleży od 2 parametrów</p>
 </div>
 <div class="math notranslate nohighlight">
-\[
-y'' + p(x) y' + q(x) y = f(x)
-\]</div>
+\[y'' + p(x) y' + q(x) y = f(x)\]</div>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <p>liniowe, ponieważ <span class="math notranslate nohighlight">\(L(y_1 + y_2) = L(y_1) + L(y_2) \land L(\alpha y) = \alpha L(y)\)</span></p>
@@ -89,9 +85,7 @@ y'' + p(x) y' + q(x) y = f(x)
 </div>
 <p>Rozważmy nastęþujące równanie:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-y'' + py' + qy = 0 \\
-\end{split}\]</div>
+\[\begin{split}y'' + py' + qy = 0 \\\end{split}\]</div>
 <div class="admonition-macierz-wronskiego admonition">
 <p class="admonition-title">Macierz Wrońskiego</p>
 <p>Dwa rzowiażania rówania jednordnego stanowią tzw. <strong>układ fundamentalny</strong>
@@ -104,38 +98,30 @@ jedno rozwiązanie.</p>
 <p>ROzwiązania szukamy w postaci <span class="math notranslate nohighlight">\(y = e^{r * x}\)</span>. Udowadniamy z dowodu nie-wprost.</p>
 <!--Muszę trochę energiczniej pisać, bo nie uda mi się rozwalic tej tablicy do końca semestru i znowu będę się z n nią musiał...-->
 <div class="math notranslate nohighlight">
-\[
-r^2 + pr + q = 0
-\]</div>
+\[r^2 + pr + q = 0\]</div>
 <ul class="simple">
 <li><p>jeżeli <span class="math notranslate nohighlight">\(\Delta &gt; 0\)</span>
 istnieją 2 pierwiastki.</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-y = e^{r_1 x} + e^{r_2 x}
-\]</div>
+\[y = e^{r_1 x} + e^{r_2 x}\]</div>
 <!---skoro już jestem przy ogłoszeniach, to jutro mamy.... wykład. i jeśli się okaże, że to jest dobre rozwiązanie, to w przyszłym tygodniu też tak zrobimy.-->
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(\Delta = 0\)</span></p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-r = \frac{-p}{2} \\
+\[\begin{split}r = \frac{-p}{2} \\
 \\
 y_1 = e^{rx} \\
-y_2 = x * e^{rx} 
-\end{split}\]</div>
+y_2 = x * e^{rx} \end{split}\]</div>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(\Delta &lt; 0\)</span></p></li>
 </ul>
 <p>załóżmy, że rozważamy róœnanie w dziedzinie <span class="math notranslate nohighlight">\(\mathbb{C}\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-r_1 = \alpha + \beta i \\
+\[\begin{split}r_1 = \alpha + \beta i \\
 y_1 = e^{\alpha x} cos \beta x \\
-y_2 = e^{\alpha x} sin \beta x
-\end{split}\]</div>
+y_2 = e^{\alpha x} sin \beta x\end{split}\]</div>
 </section>
 
 
@@ -195,7 +181,7 @@ y_2 = e^{\alpha x} sin \beta x
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

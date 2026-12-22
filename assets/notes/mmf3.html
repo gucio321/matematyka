@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Matematyczne metody fizyki 3 (Adv) &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -104,9 +104,7 @@
 <p><span class="math notranslate nohighlight">\(V\)</span> jest przestrzenią liniową pod ciałem liczbowym <span class="math notranslate nohighlight">\(K\)</span>.
 Wtedy można zdefiniować:</p>
 <div class="math notranslate nohighlight">
-\[
-\left&lt;\cdot | \cdot\right&gt; ~ : ~ V \times V \to K
-\]</div>
+\[\left&lt;\cdot | \cdot\right&gt; ~ : ~ V \times V \to K\]</div>
 </section>
 <section id="przestrzen-unitarna">
 <h3>Przestrzeń unitarna<a class="headerlink" href="#przestrzen-unitarna" title="Link to this heading">¶</a></h3>
@@ -159,17 +157,13 @@ Wtedy można zdefiniować:</p>
 <section id="forma-kwadratowa">
 <h3>Forma kwadratowa<a class="headerlink" href="#forma-kwadratowa" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[
-Q(x) = x^T A x
-\]</div>
+\[Q(x) = x^T A x\]</div>
 <p>gdzie <span class="math notranslate nohighlight">\(A\)</span> jest macierzą symetryczną (<span class="math notranslate nohighlight">\(A^T=A\)</span>).</p>
 </section>
 <section id="transformacja-podobienstwa">
 <h3>Transformacja podobieństwa<a class="headerlink" href="#transformacja-podobienstwa" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[
-B = P^{-1} A P
-\]</div>
+\[B = P^{-1} A P\]</div>
 </section>
 <section id="twierdzenie-sylwestera-o-bezwzladnosci-formy-kwadratowej">
 <h3>Twierdzenie sylwestera o bezwzładności formy kwadratowej<a class="headerlink" href="#twierdzenie-sylwestera-o-bezwzladnosci-formy-kwadratowej" title="Link to this heading">¶</a></h3>
@@ -208,9 +202,7 @@ z iloczynem skalarnym postaci (jak wyżej) jest zupełna ze względu na norme (j
 <h2>Szereg ortonormalny<a class="headerlink" href="#szereg-ortonormalny" title="Link to this heading">¶</a></h2>
 <p>Ortonor<strong>malne</strong> funkcje definiujemy przy pomocy delty kronekera (w sumie czym sie różńi delta diraca od kronekera?).</p>
 <div class="math notranslate nohighlight">
-\[
-\braket{f_i|f_j} = \delta_{ij}
-\]</div>
+\[\braket{f_i|f_j} = \delta_{ij}\]</div>
 <div class="admonition-funkcja-wagowa admonition">
 <p class="admonition-title">funkcja wagowa</p>
 <p>Taka losowa wstawka o funkcji wagowej <span class="math notranslate nohighlight">\(w(x)\)</span> by chatgpt:</p>
@@ -223,15 +215,11 @@ W normalnym przypadku, <span class="math notranslate nohighlight">\(w(x)=1\)</sp
 </div>
 <p>Natomiast można też zrobić warunek na orto<strong>gonalność</strong> wprowadzająć stałą normalizacyjną <span class="math notranslate nohighlight">\(N_i\)</span>:</p>
 <div class="math notranslate nohighlight">
-\[
-\braket{f_i|f_j} = N_i \delta_{ij}
-\]</div>
+\[\braket{f_i|f_j} = N_i \delta_{ij}\]</div>
 <p>Można zdefiniować ciąg ortogonalny. Funkcje <span class="math notranslate nohighlight">\(f_n\)</span> są <strong>liniowo niezależne</strong>, wtedy:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\Phi_1 = f_1 \\
-\Phi_n = f_n - \sum_{k=1}^{n-1} \frac{\braket{f_k|\Phi_k}}{\braket{\Phi_k | \Phi_k}}
-\end{split}\]</div>
+\[\begin{split}\Phi_1 = f_1 \\
+\Phi_n = f_n - \sum_{k=1}^{n-1} \frac{\braket{f_k|\Phi_k}}{\braket{\Phi_k | \Phi_k}}\end{split}\]</div>
 <p>Czyli od każdej funkcji odejmujemy tę jej część która jest zależna od poprzednich wyrazów ciągu</p>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
@@ -245,14 +233,12 @@ W efekcie ułamek to długość rzutu <span class="math notranslate nohighlight"
 <p>Jeżeli chcemy rozwinąć funkcje <span class="math notranslate nohighlight">\(f\)</span> w szereg ortogonalny (zakłądamy że mamy zbiór funkcji ortogonalnych - jak wyżej):</p>
 <p>Zawsze można zrobić: <span class="math notranslate nohighlight">\(f = \sum_k^\infty c_k \phi_k\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-f &amp;= \sum_k^\infty c_k \Phi_k \\
+\[\begin{split}f &amp;= \sum_k^\infty c_k \Phi_k \\
 \braket{f | \Phi_n} &amp;= \braket{\sum_k^\infty c_k \Phi_k | \Phi_n} \\
 \braket{f | \Phi_n} &amp;= \sum_k^\infty c_k \braket{\Phi_k | \Phi_n} \\ 
 \braket{f | \Phi_n} &amp;= \sum_k^\infty c_k N_k \delta_{kn} \\ 
 \braket{f | \Phi_n} &amp;= c_n N_n \\ 
-c_n &amp;= \frac{\braket{f | \Phi_n}}{\braket{\Phi_n | \Phi_n}}
-\end{split}\]</div>
+c_n &amp;= \frac{\braket{f | \Phi_n}}{\braket{\Phi_n | \Phi_n}}\end{split}\]</div>
 <div class="admonition warning">
 <p class="admonition-title">Ostrzeżenie</p>
 <p>to wyprowadzenie jest częściowo niepoprawne: tutaj zakłądamy (chat zakłąda) matematyczną definicje iloczynu skalarnego.
@@ -273,9 +259,7 @@ Chociaż to pewnie nie ma znaczenia bo można obustronnie sprzężyć najpierw.<
 </ul>
 <p>Sprzężenie po hermitowsku: <span class="math notranslate nohighlight">\(\hat L^\dagger\)</span></p>
 <div class="math notranslate nohighlight">
-\[
-\braket{g | \hat L f } = {\hat L^\dagger g | f}
-\]</div>
+\[\braket{g | \hat L f } = {\hat L^\dagger g | f}\]</div>
 <p>Operator hermitowski to taki, który się nie zmienia przy sprzężeniu <span class="math notranslate nohighlight">\(\hat L = \hat L ^ \dagger\)</span>.</p>
 <div class="admonition important">
 <p class="admonition-title">Ważne</p>
@@ -317,9 +301,7 @@ Chat pisze że to po prosatu funkcja tylko zamiast liczby przyjmuje element prze
 <p>Innymi słowy: funkcjonał przyjmujący jako argument funkcje, która jest ciągła z pochodnymi wszystkich rzędów oraz ma zwarty nośnik.</p>
 <p>Definiujemy: <span class="math notranslate nohighlight">\(\Phi\)</span> zbió© funkcji próbnych. <span class="math notranslate nohighlight">\(T\)</span> to funkcjonał (dystrybucja):</p>
 <div class="math notranslate nohighlight">
-\[
-T(\Phi) = \braket{f_T | \Phi}
-\]</div>
+\[T(\Phi) = \braket{f_T | \Phi}\]</div>
 <p><span class="math notranslate nohighlight">\(f_T\)</span> nazywa się <strong>generatorem dystrybucji.</strong></p>
 <p>własności:</p>
 <ul class="simple">
@@ -342,9 +324,7 @@ T(\Phi) = \braket{f_T | \Phi}
 <div class="admonition-funkcja-lokalnie-calkowalna admonition">
 <p class="admonition-title">funkcja lokalnie całkowalna</p>
 <div class="math notranslate nohighlight">
-\[
-\int_\Omega dx |f(x)| &lt; \infty
-\]</div>
+\[\int_\Omega dx |f(x)| &lt; \infty\]</div>
 </div>
 <p>Dystrybucja osobliwa to nieregularna</p>
 <p>No i to chyba było do 2.6 i 2.7.</p>
@@ -353,14 +333,12 @@ T(\Phi) = \braket{f_T | \Phi}
 <h2>Delta diraca<a class="headerlink" href="#delta-diraca" title="Link to this heading">¶</a></h2>
 <p>Bierzemy funkcje słupkową (stałą, whatever).</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-d_\epsilon(x) = \left\{
+\[\begin{split}d_\epsilon(x) = \left\{
     \begin{matrix}
     const, &amp; x \in (x_0 - \epsilon, x_0 + \epsilon) \\
     0, &amp; x \notin (x_0 - \epsilon, x_0 + \epsilon)
     \end{matrix}
-\right.
-\end{split}\]</div>
+\right.\end{split}\]</div>
 <p>Jeżeli ma to być impuls jednostkowy, to <span class="math notranslate nohighlight">\(\int_{-\infty}^\infty d_\epsilon(x) dx = 1\)</span>.</p>
 <p>Z tego mamy, że <span class="math notranslate nohighlight">\(2 \epsilon \text{const} = 1 \Rightarrow \text{const} = \frac{1}{2\epsilon}\)</span>.</p>
 <p>Całka z tej funkcji, dla <span class="math notranslate nohighlight">\(\epsilon \to 0\)</span> wynosi <span class="math notranslate nohighlight">\(1\)</span>.</p>
@@ -369,9 +347,7 @@ d_\epsilon(x) = \left\{
 <p>No i mamy delte diraca.</p>
 <p>Twierdzenie filtracyjne: dla dowolnej funkcji ciąŋłej <span class="math notranslate nohighlight">\(f : \mathbb{R} \to \mathbb{R}\)</span>, zachodzi:</p>
 <div class="math notranslate nohighlight">
-\[
-\int_\Omega dx \delta(x - x_0) f(x) = f(x_0)
-\]</div>
+\[\int_\Omega dx \delta(x - x_0) f(x) = f(x_0)\]</div>
 <p>Tak jakby ktoś nie zauważył, to <span class="math notranslate nohighlight">\(\delta\)</span> to innymi słowy <span class="math notranslate nohighlight">\(\lim_{\epsilon\to 0} d_\epsilon (x)\)</span></p>
 <p>ciekawe zaqleżnośći:</p>
 <ul class="simple">
@@ -396,36 +372,26 @@ d_\epsilon(x) = \left\{
 </ol>
 <p>Jeżeli funkcja spełnia w/w warunki to jest rozwijalna w szereg fouriera.</p>
 <div class="math notranslate nohighlight">
-\[
-f(x) = \frac{a_0}{2} + \sum_{n=1}^\infty a_n cos(k_n x) + \sum_{n=1}^\infty b_n sin(k_n x)
-\]</div>
+\[f(x) = \frac{a_0}{2} + \sum_{n=1}^\infty a_n cos(k_n x) + \sum_{n=1}^\infty b_n sin(k_n x)\]</div>
 <p>Teraz uwaga! będzie mocne.</p>
 <p>Funkcja która nie jest <span class="math notranslate nohighlight">\(\Delta\)</span>-okresowa może być traktowana jak funkcja okresowa z <span class="math notranslate nohighlight">\(\Delta \to \infty\)</span>.</p>
 <p>Mamy transformate dla funkcji 2l-okresowej:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-f(x) = \sum_{n=-\infty}^\infty c_n e^{ik_n x} \\
-c_n = \frac{1}{2l} \int_{-l}^l dx e^{-ik_n x} f(x)
-\end{split}\]</div>
+\[\begin{split}f(x) = \sum_{n=-\infty}^\infty c_n e^{ik_n x} \\
+c_n = \frac{1}{2l} \int_{-l}^l dx e^{-ik_n x} f(x)\end{split}\]</div>
 <p>robimy śmie3szne rzeczy z podstawieniem <span class="math notranslate nohighlight">\(\frac{1}{l} = \frac{\Delta k_n}{\pi}\)</span>. Przy granicy <span class="math notranslate nohighlight">\(l\to\infty\)</span> otrzymujemy:</p>
 <div class="math notranslate nohighlight">
-\[
-f(x) = \frac{1}{2 \pi} \int dk \left(\int dx' e^{-ikx'}f(x')\right) e^{ikx}
-\]</div>
+\[f(x) = \frac{1}{2 \pi} \int dk \left(\int dx' e^{-ikx'}f(x')\right) e^{ikx}\]</div>
 </section>
 <section id="rownania-czastkowe-2-rzedu-czastkowe">
 <h2>Równania cząstkowe 2 rzędu cząstkowe<a class="headerlink" href="#rownania-czastkowe-2-rzedu-czastkowe" title="Link to this heading">¶</a></h2>
 <p>Mamy równanie postaci:</p>
 <div class="math notranslate nohighlight">
-\[
-\sum_i^n \sum_j^n a_{ij}(x) \frac{\partial^2}{\partial x_i \partial x_j} u(x) + \sum_i^n b_i(x) \frac{\partial}{\partial x_i} u(x) + c(x) u(x) = f(x)
-\]</div>
+\[\sum_i^n \sum_j^n a_{ij}(x) \frac{\partial^2}{\partial x_i \partial x_j} u(x) + \sum_i^n b_i(x) \frac{\partial}{\partial x_i} u(x) + c(x) u(x) = f(x)\]</div>
 <p>czyli mamy współczynniki a, b, c, funkcje szukaną <span class="math notranslate nohighlight">\(u\)</span> i niejednorodność <span class="math notranslate nohighlight">\(f(x)\)</span></p>
 <p>Ten cały przód definiujemy jako operator <span class="math notranslate nohighlight">\(\hat L\)</span></p>
 <div class="math notranslate nohighlight">
-\[
-\hat L u(x) = f(x)
-\]</div>
+\[\hat L u(x) = f(x)\]</div>
 <p>Superpozycja: jak znamy jakieś rozwiązania, to ich kombinacja liniowa też jest rozwiązaniem.</p>
 <p>Jeżeli znamy dwa rozwiązania róœnania niejdenorodnego <span class="math notranslate nohighlight">\(u_1\)</span> i <span class="math notranslate nohighlight">\(u_2\)</span>, to <span class="math notranslate nohighlight">\(u = u_1 -u_2\)</span> jest rozwiązaniem równania jednorodnego.</p>
 <p>Można więc zapisać, że <span class="math notranslate nohighlight">\(u(x) = \Phi(x) + \Chi(x)\)</span>, gdzie <span class="math notranslate nohighlight">\(\Chi\)</span> jest rozwiązaniem ogulnym jednorodnego a <span class="math notranslate nohighlight">\(\Phi\)</span> jest rozwiązaniem częściowym niejednorodnego.</p>
@@ -448,34 +414,26 @@ f(x) = \frac{1}{2 \pi} \int dk \left(\int dx' e^{-ikx'}f(x')\right) e^{ikx}
 </ul>
 <p>teraz zmieniamy oznaczenia żeby było bardziej fancy (przy okazji przechodzi do przestrzeni liniowej o <span class="math notranslate nohighlight">\(\infty\)</span> wymiarach, bo czmeu nie)</p>
 <div class="math notranslate nohighlight" id="equation-wyzej">
-<span class="eqno">(1)<a class="headerlink" href="#equation-wyzej" title="Link to this equation">¶</a></span>\[\begin{split}
-\ket y &amp;= \hat L^{-1} \ket f \\
+<span class="eqno">(1)<a class="headerlink" href="#equation-wyzej" title="Link to this equation">¶</a></span>\[\begin{split}\ket y &amp;= \hat L^{-1} \ket f \\
 \braket{x|y} &amp;= \bra{x} \hat L^{-1} \ket f \\
 \int dx \ket x \bra x &amp;= \mathbb{1} \\
 \braket{x|y} &amp;= \int dx' \bra{x} \hat L ^ {-1} \ket{x'} \bra{x'} \ket f \\
-y(x) &amp;= \int dx' G(x, x') f(x')
-\end{split}\]</div>
+y(x) &amp;= \int dx' G(x, x') f(x')\end{split}\]</div>
 <p>Przyjacielu, teraz pewnie zastanawiasz się co tu się stało? Odpowiedź jest trywialna - nie wiem.</p>
 <p>Funkcja greena <span class="math notranslate nohighlight">\(G(x,x') = \bra x \hat L ^{-1} \ket{x'}\)</span> to operator rezolwenty zapisany w bazie x.</p>
 <p>Dobra, teraz sie skupcie. Bierzemy operator róœnania różniczkowego niejednorodnego cząstowego 2 rzędu.</p>
 <div class="math notranslate nohighlight">
-\[
-\Hat L y(x) = -f(x)
-\]</div>
+\[\Hat L y(x) = -f(x)\]</div>
 <p>I robimy magie:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\hat L G(x,x') = - \delta (x - x') \\
+\[\begin{split}\hat L G(x,x') = - \delta (x - x') \\
 \int dx' f(x') \hat L G(x,x') = - \int dx' f(x') \delta (x - x') \\
 \hat L \int dx' f(x') G(x,x') = - \int dx' f(x') \delta (x - x') \\
-\hat L y(x) = f(x)
-\end{split}\]</div>
+\hat L y(x) = f(x)\end{split}\]</div>
 <p>Ostatnie przejście jest z tego co było wyżej. (dobra zrobie wam nawet odnośnik: <a class="reference internal" href="mmf3/mmf3_2026.06.24.html#equation-wyzej">(1)</a> )</p>
 <p>Możńa podstawić jawnie <span class="math notranslate nohighlight">\(\hat L\)</span>, całkujemy w granicy <span class="math notranslate nohighlight">\(|_{x-\epsilon}^{x+\epsilon}\)</span>.</p>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}\begin{split}
-r(x') \lim_{\epsilon \to 0} G(x,x') |_a^b = -1 \\\end{split}\\\begin{split}\lim_{\epsilon \to 0} G(x,x') |_a^b = -\frac{1}{r(x')} \\
-\end{split}\end{aligned}\end{align} \]</div>
+\[ \begin{align}\begin{aligned}\begin{split}r(x') \lim_{\epsilon \to 0} G(x,x') |_a^b = -1 \\\end{split}\\\begin{split}\lim_{\epsilon \to 0} G(x,x') |_a^b = -\frac{1}{r(x')} \\\end{split}\end{aligned}\end{align} \]</div>
 <p>Podssumowanie analizy:</p>
 <ul class="simple">
 <li><p>funkcja Greena spełnia warunki brzegowe równania jednorodego <span class="math notranslate nohighlight">\(\hat L G_{L, P}(x,x') = 0\)</span> w punktach a i b</p></li>
@@ -592,7 +550,7 @@ r(x') \lim_{\epsilon \to 0} G(x,x') |_a^b = -1 \\\end{split}\\\begin{split}\lim_
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

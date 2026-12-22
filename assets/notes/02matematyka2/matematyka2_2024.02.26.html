@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Całki dla przeciałów nieskończonych &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -65,22 +65,16 @@
   <section id="calki-dla-przecialow-nieskonczonych">
 <h1>Całki dla przeciałów nieskończonych<a class="headerlink" href="#calki-dla-przecialow-nieskonczonych" title="Link to this heading">¶</a></h1>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\int_a^\infty f(x) dx = \lim_{b \to \infty} \int_a^b f(x)dx \\
-\end{split}\]</div>
+\[\begin{split}\int_a^\infty f(x) dx = \lim_{b \to \infty} \int_a^b f(x)dx \\\end{split}\]</div>
 <p>Całka jest zbierzna, jeżeli</p>
 <div class="math notranslate nohighlight">
-\[
-\int_a^\infty f(x) dx &lt; \infty
-\]</div>
+\[\int_a^\infty f(x) dx &lt; \infty\]</div>
 <div class="admonition-przyklad admonition">
 <p class="admonition-title">Przykład</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\int_1^\infty \frac{1}{x} dx \\
+\[\begin{split}\int_1^\infty \frac{1}{x} dx \\
 \int_1^b \frac{1}{x} dx = \left|ln(x)\right|_1^b \\
-\lim_{b \to \infty} ln(b) - ln(1) \to \infty
-\end{split}\]</div>
+\lim_{b \to \infty} ln(b) - ln(1) \to \infty\end{split}\]</div>
 <p>Ta całka <strong>nie</strong> jest zbierzna.</p>
 </div>
 </section>
@@ -89,24 +83,18 @@
 <p>Jeżeli <span class="math notranslate nohighlight">\(f(x) \to \infty ~ x \to b\)</span>, to mówimy, że <span class="math notranslate nohighlight">\(\int_a^b f(x) dx\)</span> jest zbierzna, jeśli
 <span class="math notranslate nohighlight">\(\exists \lim_{\psi \to b} \int_a^\psi f(x) dx\)</span>.</p>
 <div class="math notranslate nohighlight">
-\[
-\int_0^1 \frac{1}{x} dx = \lim_{\psi \to \infty} ln(1) - ln(\psi)  = -\infty \Rightarrow \text{Całka jest rozbierzna}
-\]</div>
+\[\int_0^1 \frac{1}{x} dx = \lim_{\psi \to \infty} ln(1) - ln(\psi)  = -\infty \Rightarrow \text{Całka jest rozbierzna}\]</div>
 <section id="szczegolne-przypadki-calek-na-przedzialach-nieograniczonych">
 <h2>Szczególne przypadki całek na przedziałach nieograniczonych<a class="headerlink" href="#szczegolne-przypadki-calek-na-przedzialach-nieograniczonych" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Kiedy całka <span class="math notranslate nohighlight">\(\int_1^\infty \frac{1}{x^\alpha} dx\)</span> jest zbierzna?</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\int_1^\infty \frac{1}{x^\alpha} dx = \left| \frac{x^{1-\alpha}}{1-\alpha} \right |_ 1^\infty = \\
-= \lim_{b \to \infty} \frac{b^{1-\alpha}}{1-\alpha} - \frac{1}{1-\alpha}
-\end{split}\]</div>
+\[\begin{split}\int_1^\infty \frac{1}{x^\alpha} dx = \left| \frac{x^{1-\alpha}}{1-\alpha} \right |_ 1^\infty = \\
+= \lim_{b \to \infty} \frac{b^{1-\alpha}}{1-\alpha} - \frac{1}{1-\alpha}\end{split}\]</div>
 <p>Całka jest zbierzna dla $1-\alpha &lt; 0</p>
 <div class="math notranslate nohighlight">
-\[
-\int_0^1 \frac{1}{x^\alpha} dx = \psi^1 - \frac{x^{1-\alpha}}{1-\alpha} 
-\]</div>
+\[\int_0^1 \frac{1}{x^\alpha} dx = \psi^1 - \frac{x^{1-\alpha}}{1-\alpha} \]</div>
 </section>
 <section id="kryteria-porownawcze">
 <h2>Kryteria porównawcze<a class="headerlink" href="#kryteria-porownawcze" title="Link to this heading">¶</a></h2>
@@ -125,15 +113,11 @@ zbierzne lub rozbierzne.</p></li>
 <p>Szerzej rozważane w MATEMATYKA 3</p>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\sum_{i=1}^\infty a_n = a_1 + a_2 + a_3 + ... + a_\infty \\
-\end{split}\]</div>
+\[\begin{split}\sum_{i=1}^\infty a_n = a_1 + a_2 + a_3 + ... + a_\infty \\\end{split}\]</div>
 <p>Jeżeli ciąg <span class="math notranslate nohighlight">\(a_n\)</span> jest zbierzny, wtedy mówimy, że szereg jest zbierzny.</p>
 <p>Rozważmy tzw. szereg harmoniczny:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\sum_n=1^\infty \frac{1}{n} \\
-\end{split}\]</div>
+\[\begin{split}\sum_n=1^\infty \frac{1}{n} \\\end{split}\]</div>
 <div class="admonition-bezwzgledna-zbierznosc admonition">
 <p class="admonition-title">bezwzględna zbierzność</p>
 <p>jeżeli <span class="math notranslate nohighlight">\(\int_a^b f(x) dx\)</span> jest zbierzna, to t acałka jest bezwzględnie zbierzna jeżeli <span class="math notranslate nohighlight">\(\int_a^b |f(x)| dx\)</span></p>
@@ -214,7 +198,7 @@ zbierzne lub rozbierzne.</p></li>
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

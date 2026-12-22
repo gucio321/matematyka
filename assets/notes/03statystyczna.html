@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Matematyka Statystyczna &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -98,24 +98,18 @@ prawdopodobieńśtwo Sumay ekskluzywnych zdarzeń jest równe sumie prawdopodobi
 <section id="prawa-de-morgana">
 <h3>Prawa De Morgana<a class="headerlink" href="#prawa-de-morgana" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\bar{A \cup B} = \bar{A} \cap \bar{B} \\
-\bar{A \cap B} = \bar{A} \cup \bar{B}
-\end{split}\]</div>
+\[\begin{split}\bar{A \cup B} = \bar{A} \cap \bar{B} \\
+\bar{A \cap B} = \bar{A} \cup \bar{B}\end{split}\]</div>
 </section>
 </section>
 <section id="prawo-rozdzielnosci-dodawania-i-mnozenia">
 <h2>Prawo rozdzielności dodawania i mnożenia<a class="headerlink" href="#prawo-rozdzielnosci-dodawania-i-mnozenia" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-A \cap (B \cup C) = (A \cap B) \cup (A \cap C) \\
-A \cup (B \cap C) = (A \cup B) \cap (A \cup C)
-\end{split}\]</div>
+\[\begin{split}A \cap (B \cup C) = (A \cap B) \cup (A \cap C) \\
+A \cup (B \cap C) = (A \cup B) \cap (A \cup C)\end{split}\]</div>
 <p>Wnioski:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-A \cup B = A \cup (B - A \cap B) \\
-\end{split}\]</div>
+\[\begin{split}A \cup B = A \cup (B - A \cap B) \\\end{split}\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>Prawdopodobieńśtwo zdarzenia przeciwnego jes trówne <span class="math notranslate nohighlight">\(P(\bar{A}) = 1-P(A)\)</span></p>
@@ -124,9 +118,7 @@ A \cup B = A \cup (B - A \cap B) \\
 <section id="wiele-sdarzen">
 <h2>Wiele sdarzeń<a class="headerlink" href="#wiele-sdarzen" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[
-P(U_{i=1}^{n} A_i) = \sum_{i=1}^{n} P(A_i) - \sum_{i=1}^{n} \sum_{j=i+1}^{n} P(A_i \cap A_j) + \sum_{i=1}^{n} \sum_{j=i+1}^{n} \sum_{k=j+1}^{n} P(A_i \cap A_j \cap A_k) - \ldots
-\]</div>
+\[P(U_{i=1}^{n} A_i) = \sum_{i=1}^{n} P(A_i) - \sum_{i=1}^{n} \sum_{j=i+1}^{n} P(A_i \cap A_j) + \sum_{i=1}^{n} \sum_{j=i+1}^{n} \sum_{k=j+1}^{n} P(A_i \cap A_j \cap A_k) - \ldots\]</div>
 <div class="admonition-przyklad admonition">
 <p class="admonition-title">przykłąd</p>
 <p>A_i = i-ta ścianka nie wypadła ani raz
@@ -172,9 +164,7 @@ Istnieje też przypadek, w którym równiez komórki są nierozróżnialne.</p>
 <section id="prawdopodobienstwo-warunkowe">
 <h2>Prawdopodobieńśtwo warunkowe<a class="headerlink" href="#prawdopodobienstwo-warunkowe" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[
-P(A|B) = \frac{P(A\cap B)}{P(B)}
-\]</div>
+\[P(A|B) = \frac{P(A\cap B)}{P(B)}\]</div>
 </section>
 <section id="statystyczna-niezaleznosc-zdarzen">
 <h2>Statystyczna niezależność zdarzeń<a class="headerlink" href="#statystyczna-niezaleznosc-zdarzen" title="Link to this heading">¶</a></h2>
@@ -212,9 +202,7 @@ P(A|B) = \frac{P(A\cap B)}{P(B)}
 <p>Wartość oczekiwana to teoretyczna (bo liczymy prawdopodobieństwo) wartość
 średniej pomiarów/danych.</p>
 <div class="math notranslate nohighlight">
-\[
-E(X) = \sum_{i=1}^{n} x_i * p(x_i)
-\]</div>
+\[E(X) = \sum_{i=1}^{n} x_i * p(x_i)\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>Dlaczeog średnia?</p>
@@ -239,9 +227,7 @@ E(X) = \sum_{i=1}^{n} x_i * p(x_i)
 2 z nich to byłoby 1, 5 - 2 i 3 3.
 Prawdopodobieństwo <span class="math notranslate nohighlight">\(p(x_i) oznacza procentowy udział \)</span>x_i$ w docelowych pomiarach.</p>
 <div class="math notranslate nohighlight">
-\[
-\bar{x} = \frac{1 + 1 + 5 * 2 + 3 * 3}{10} = (1 * 0.2) + (2 * 0.5) + (3 * 0.3) = \sum_{i = 1}^{3} x_i * p(x_i)
-\]</div>
+\[\bar{x} = \frac{1 + 1 + 5 * 2 + 3 * 3}{10} = (1 * 0.2) + (2 * 0.5) + (3 * 0.3) = \sum_{i = 1}^{3} x_i * p(x_i)\]</div>
 <p>hehe, mam nadzieję że to jasne.</p>
 </div>
 <div class="admonition note">
@@ -265,16 +251,12 @@ na wartość oczekiwaną X mamy następujące oznaczenia</p>
 <h2>Metoda momentów<a class="headerlink" href="#metoda-momentow" title="Link to this heading">¶</a></h2>
 <p>K-ty teoretycznyy moment zdefiniowany jest jako:</p>
 <div class="math notranslate nohighlight">
-\[
-\mu_k = E(X^k) = \int_{-\infty}^{\infty} x^k f(x) dx
-\]</div>
+\[\mu_k = E(X^k) = \int_{-\infty}^{\infty} x^k f(x) dx\]</div>
 <p>(Czyli wartość oczekiwana <span class="math notranslate nohighlight">\(X^k\)</span>).</p>
 <p>Można róœnież zdefiniować ten moment dla określonej “średniej” <span class="math notranslate nohighlight">\(\mu_k = E((X - \mu)^k)\)</span>.</p>
 <p>Moment k-tego rzędu próby (odnosi się bezpośrednio do danych, a nie do teoretycznej funkcji gęstości):</p>
 <div class="math notranslate nohighlight">
-\[
-M_k = \frac{1}{n} \sum_{i=1}^{n} x_i^k
-\]</div>
+\[M_k = \frac{1}{n} \sum_{i=1}^{n} x_i^k\]</div>
 <p>Można zauważyć, że dla k=1 powyższe wyrażenie uprości się do <span class="math notranslate nohighlight">\(M_1 = \frac{1}{n} \sum_{i=1}^{n} x_i = \bar{x}\)</span> (średnia próby).</p>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/03statystyczna/statystyczna_2025.01.30.md</span></code></em></p>
@@ -285,25 +267,19 @@ M_k = \frac{1}{n} \sum_{i=1}^{n} x_i^k
 <h3>Momenty<a class="headerlink" href="#momenty" title="Link to this heading">¶</a></h3>
 <p>ogólnie moment <code class="docutils literal notranslate"><span class="pre">n</span></code>tego rzędu to wartość oczekiwana x podniesionego do <code class="docutils literal notranslate"><span class="pre">n</span></code>:</p>
 <div class="math notranslate nohighlight">
-\[
-m_n = \left\langle x^n \right\rangle
-\]</div>
+\[m_n = \left\langle x^n \right\rangle\]</div>
 <p>Moment pierwszego rzędu jest popularnie zwany średnią.</p>
 <p>Moment centralny, to… Moment zwykły tylko że wokół środka (czyli od każdego x odejmujemy średnie x aka jego wartośc oczekiwaną - serio tu nie ma różnicy chyba).</p>
 <p>Moment centralny oznacza się przez <span class="math notranslate nohighlight">\(\mu\)</span> i definuje jako:</p>
 <div class="math notranslate nohighlight">
-\[
-\mu_n = \left\langle (x - \left\langle x \right\rangle)^n \right\rangle
-\]</div>
+\[\mu_n = \left\langle (x - \left\langle x \right\rangle)^n \right\rangle\]</div>
 <div class="admonition important">
 <p class="admonition-title">Ważne</p>
 <p>moment centralny 1 rzędu byłby równy zero:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\mu_{hipotetycznie 1} = \left\langle (x - \left\langle x \right\rangle)^1 \right\rangle = \\
+\[\begin{split}\mu_{hipotetycznie 1} = \left\langle (x - \left\langle x \right\rangle)^1 \right\rangle = \\
 \left\langle x \right\rangle - \left\langle\left\langle x \right\rangle\right\rangle = 
-\left\langle x \right\rangle - \left\langle x \right\rangle = 0
-\end{split}\]</div>
+\left\langle x \right\rangle - \left\langle x \right\rangle = 0\end{split}\]</div>
 <p>Można to udowodnić (szczególnie cześć z <span class="math notranslate nohighlight">\(\left\langle\left\langle x \right\rangle\right\rangle = \left\langle x \right\rangle\)</span> z faktu, że <span class="math notranslate nohighlight">\(\left\langle x \right\rangle\)</span> jest liczbą więc można
 wyciągnąć przed całkę i mieć całkę z <code class="docutils literal notranslate"><span class="pre">f</span></code> która jest oczywiście <code class="docutils literal notranslate"><span class="pre">1</span></code> (zachęcam do policzenia. ja to mam w zeszycie i mi się nie chce przepisywać).</p>
 <p>Dlatego też moment centralny 1 rzędu to… moment zwykły 1 rzędu czyli po prostu średnia.</p>
@@ -317,9 +293,7 @@ Więc hipootetycznie to te same rzeczy ale no jednak nie.</p>
 </div>
 <p>Moment mieszany <span class="math notranslate nohighlight">\(\mu_{m, n}\)</span> to moment centralny dla 2 rzeczy</p>
 <div class="math notranslate nohighlight">
-\[
-\mu_{m, n} = \left\langle (x - \left\langle x \right\rangle)^m (y - \left\langle y \right\rangle)^n \right\rangle
-\]</div>
+\[\mu_{m, n} = \left\langle (x - \left\langle x \right\rangle)^m (y - \left\langle y \right\rangle)^n \right\rangle\]</div>
 </section>
 <section id="wazne-momenty">
 <h3>ważne momenty<a class="headerlink" href="#wazne-momenty" title="Link to this heading">¶</a></h3>
@@ -332,9 +306,7 @@ Jeżeli zmienne są statystycznie niezależne <span class="math notranslate nohi
 <section id="wspolczynnik-korelacji-pearsona">
 <h3>Współczynnik korelacji (Pearsona)<a class="headerlink" href="#wspolczynnik-korelacji-pearsona" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[
-p = \frac{cov[x,y]}{\sqrt{v[x]v[y]}}
-\]</div>
+\[p = \frac{cov[x,y]}{\sqrt{v[x]v[y]}}\]</div>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/03statystyczna/statystyczna_2025.02.01.md</span></code></em></p>
 </section>
@@ -390,15 +362,13 @@ Inny przykład - badamy czy cegły danego producenta są wadliwe. Populacje stan
 <p>Niech: <span class="math notranslate nohighlight">\(S_n = X_1 + X_2 + ... + X_n\)</span> oraz <span class="math notranslate nohighlight">\(\bar{X} = \frac{S_n}{n}\)</span></p>
 <p>wtedy dzieje się fajna rzecz, otóż:</p>
 <div class="math notranslate nohighlight">
-\[
-\lim_{n \to \infty} \frac{S_n - n\mu}{\sigma \sqrt{n}} = \frac{\bar{x} - \mu}{\frac{\sigma}{\sqrt{n}}} = N(0,1)
-\]</div>
+\[\lim_{n \to \infty} \frac{S_n - n\mu}{\sigma \sqrt{n}} = \frac{\bar{x} - \mu}{\frac{\sigma}{\sqrt{n}}} = N(0,1)\]</div>
 </div>
 <p>Polecam poniższy kod:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
-<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
 
-<span class="k">def</span> <span class="nf">central_limit_theorem_demo</span><span class="p">(</span><span class="n">sample_size</span><span class="o">=</span><span class="mi">1000</span><span class="p">,</span> <span class="n">num_samples</span><span class="o">=</span><span class="mi">10000</span><span class="p">):</span> <span class="c1"># ode mnie: można ustawić sample size na 1 i za dużo to nie zmieni - dalej działa</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">central_limit_theorem_demo</span><span class="p">(</span><span class="n">sample_size</span><span class="o">=</span><span class="mi">1000</span><span class="p">,</span> <span class="n">num_samples</span><span class="o">=</span><span class="mi">10000</span><span class="p">):</span> <span class="c1"># ode mnie: można ustawić sample size na 1 i za dużo to nie zmieni - dalej działa</span>
     <span class="n">means</span> <span class="o">=</span> <span class="p">[]</span>
     <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">num_samples</span><span class="p">):</span>
         <span class="n">sample</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">sample_size</span><span class="p">)</span>  <span class="c1"># Losujemy próbkę z rozkładu jednostajnego</span>
@@ -538,7 +508,7 @@ Inny przykład - badamy czy cegły danego producenta są wadliwe. Populacje stan
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

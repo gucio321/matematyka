@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Funkcja Gamma Eulera &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -65,23 +65,17 @@
   <section id="funkcja-gamma-eulera">
 <h1>Funkcja Gamma Eulera<a class="headerlink" href="#funkcja-gamma-eulera" title="Link to this heading">¶</a></h1>
 <div class="math notranslate nohighlight">
-\[
-\Gamma(x) = \int_0^\infty t^{x-1} e^{-t} dt
-\]</div>
+\[\Gamma(x) = \int_0^\infty t^{x-1} e^{-t} dt\]</div>
 <ul class="simple">
 <li><p>W otoczeniu 0</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-\Gamma ~ \int_0^\infty t^{x-1} dt
-\]</div>
+\[\Gamma ~ \int_0^\infty t^{x-1} dt\]</div>
 <p>Funkcja jest zbierzna jeżeli <span class="math notranslate nohighlight">\(1 - x &lt; 1 \Leftrightarrow x &gt; 0\)</span></p>
 <p>W “otoczeniu” <span class="math notranslate nohighlight">\(\infty\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\text{dla } t \to \infty \\
-t^{x-1} \leq e^t \\
-\end{split}\]</div>
+\[\begin{split}\text{dla } t \to \infty \\
+t^{x-1} \leq e^t \\\end{split}\]</div>
 <section id="wlasnosci">
 <h2>Własnośći<a class="headerlink" href="#wlasnosci" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -93,13 +87,11 @@ t^{x-1} \leq e^t \\
 <li><p>Definicja silni</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\Gamma(2) = 1 * \Gamma(1) = 1 \\
+\[\begin{split}\Gamma(2) = 1 * \Gamma(1) = 1 \\
 \Gamma(3) = \Gamma(2 + 1) = 2 * \Gamma(2) = 2 \\
 \Gamma(4) = 3 * \Gamma(3) = 6 \\
 \\
-\Gamma(n+1) = n! \\
-\end{split}\]</div>
+\Gamma(n+1) = n! \\\end{split}\]</div>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(\Gamma(\alpha) * \Gamma(1-\alpha) = \frac{\pi}{sin(\pi \alpha)}\)</span></p></li>
 </ul>
@@ -109,11 +101,9 @@ t^{x-1} \leq e^t \\
 <section id="funkcja-beta">
 <h1>Funkcja <span class="math notranslate nohighlight">\(\beta\)</span><a class="headerlink" href="#funkcja-beta" title="Link to this heading">¶</a></h1>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\beta(\alpha, \beta) = \frac{\Gamma(\alpha) * \Gamma(\beta) }{\Gamma(\alpha + \beta)} = \int_0^1 x^{\alpha-1}(1-x)^{\beta-1} dx \\
+\[\begin{split}\beta(\alpha, \beta) = \frac{\Gamma(\alpha) * \Gamma(\beta) }{\Gamma(\alpha + \beta)} = \int_0^1 x^{\alpha-1}(1-x)^{\beta-1} dx \\
 \\
-\int_{-\infty}^{\infty} e^{-t^{2}} = \sqrt{\pi}
-\end{split}\]</div>
+\int_{-\infty}^{\infty} e^{-t^{2}} = \sqrt{\pi}\end{split}\]</div>
 </section>
 
 
@@ -183,7 +173,7 @@ t^{x-1} \leq e^t \\
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

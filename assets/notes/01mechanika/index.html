@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Mechanika &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -112,18 +112,14 @@ Co do samego wersora, to można powiedzieć że dla <span class="math notranslat
 <li><p>Kartezjański <span class="math notranslate nohighlight">\(\rightarrow\)</span> biegunowy:</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{r} = \sqrt{x^2 + y^2} \\
-\phi = arctg(\frac{x}{y})
-\end{split}\]</div>
+\[\begin{split}\vec{r} = \sqrt{x^2 + y^2} \\
+\phi = arctg(\frac{x}{y})\end{split}\]</div>
 <ul class="simple">
 <li><p>Kartezjański <span class="math notranslate nohighlight">\(\leftarrow\)</span> biegunowy:</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x = r * sin(\phi) \\
-y = r * cos(\phi)
-\end{split}\]</div>
+\[\begin{split}x = r * sin(\phi) \\
+y = r * cos(\phi)\end{split}\]</div>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
@@ -162,22 +158,16 @@ Współrzędne w takim układzie określa następująca trójka uporządkowana:
 </li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{a} \cdot \vec{b} = a * b * cos \alpha = a_x * b_x + a_y * b_y \\
-\end{split}\]</div>
+\[\begin{split}\vec{a} \cdot \vec{b} = a * b * cos \alpha = a_x * b_x + a_y * b_y \\\end{split}\]</div>
 <div class="admonition important">
 <p class="admonition-title">Ważne</p>
 <div class="math notranslate nohighlight">
-\[
-\bf{cos \alpha = \frac{\vec{a} \cdot \vec{b}}{a * b}}
-\]</div>
+\[\bf{cos \alpha = \frac{\vec{a} \cdot \vec{b}}{a * b}}\]</div>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <div class="math notranslate nohighlight">
-\[
-\bf{\vec{a} \perp \vec{b} \Leftrightarrow \vec{a} \cdot \vec{b} = 0}
-\]</div>
+\[\bf{\vec{a} \perp \vec{b} \Leftrightarrow \vec{a} \cdot \vec{b} = 0}\]</div>
 </div>
 <blockquote>
 <div><ul class="simple">
@@ -185,9 +175,7 @@ Współrzędne w takim układzie określa następująca trójka uporządkowana:
 </ul>
 </div></blockquote>
 <div class="math notranslate nohighlight">
-\[
-\vec{a} \times \vec{b} = \vec{c}
-\]</div>
+\[\vec{a} \times \vec{b} = \vec{c}\]</div>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <p>Kierunek wektora <span class="math notranslate nohighlight">\(\vec{c}\)</span> określa się na podstawie zasady śruby prawoskrętnej
@@ -195,21 +183,16 @@ oraz <span class="math notranslate nohighlight">\(\vec{a} \perp \vec{c} \land \v
 </div>
 <p>Z tego powodu <span class="math notranslate nohighlight">\(\vec{a} \times \vec{b} \neq \vec{b} \times \vec{a}\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-niech ~ a, b, \alpha \\
-|\vec{a} \times \vec{b}| = a * b * sin \alpha
-\end{split}\]</div>
+\[\begin{split}niech ~ a, b, \alpha \\
+|\vec{a} \times \vec{b}| = a * b * sin \alpha\end{split}\]</div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-niech ~ \vec{a}, \vec{b} \\
-\vec{a} \times \vec{b} = (a_y * b_z - a_z * b_y, a_z * b_x - a_x * b_z, a_x* b_y - a_y * b_x)
-\end{split}\]</div>
+\[\begin{split}niech ~ \vec{a}, \vec{b} \\
+\vec{a} \times \vec{b} = (a_y * b_z - a_z * b_y, a_z * b_x - a_x * b_z, a_x* b_y - a_y * b_x)\end{split}\]</div>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <p>Powyższy wzór otrzymamy rozważając następującą macierz:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{vmatrix}
+\[\begin{split}\begin{vmatrix}
 \hat{i} &amp; \hat{j} &amp; \hat{k} \\
 a_x &amp; a_y &amp; a_z \\
 b_x &amp; b_y &amp; b_z
@@ -224,15 +207,12 @@ b_x &amp; b_y &amp; b_z \\
 \color{gray}a_x &amp; \color{gray}a_y &amp; \color{gray}a_z \\
 \end{matrix} ~ W = \\
 = \hat{i} * a_y * b_z + a_x * b_y * \hat{k} + b_x * \hat{j} * a_z - \hat{k} * a_y * b_x - a_z * b_y * \hat{i} - b_z * \hat{j} * a_x \\
-= \hat{i} * (a_y * b_z - a_z * b_y) + \hat{j} *( a_z * b_x - a_x * b_z) + \hat{k} * (a_x * b_y - a_y * b_x)  \\
-\end{split}\]</div>
+= \hat{i} * (a_y * b_z - a_z * b_y) + \hat{j} *( a_z * b_x - a_x * b_z) + \hat{k} * (a_x * b_y - a_y * b_x)  \\\end{split}\]</div>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <div class="math notranslate nohighlight">
-\[
-\vec{a} \parallel \vec{b} \Leftrightarrow \vec{a} \times \vec{b}
-\]</div>
+\[\vec{a} \parallel \vec{b} \Leftrightarrow \vec{a} \times \vec{b}\]</div>
 </div>
 </section>
 <section id="rachunek-rozniczkowy">
@@ -246,16 +226,14 @@ b_x &amp; b_y &amp; b_z \\
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-niech f(x) = x^2 wtedy \\
+\[\begin{split}niech f(x) = x^2 wtedy \\
 \frac{dy}{dx} = \\
 = \lim_{\Delta x \to 0} \frac{f(x + \Delta x) - f(x)}{\Delta x} = \\
 = \lim_{\Delta x \to 0} \frac{(x + \Delta x)^2 - x^2}{\Delta x} = \\
 = \lim_{\Delta x \to 0} \frac{x^2 + 2 x \Delta x + \Delta x^2 - x^2}{\Delta x} = \\
 = \lim_{\Delta x \to 0} \frac{2 x \Delta x + \Delta x^2}{\Delta x} = \\
 = \lim_{\Delta x \to 0} 2 x + \Delta x = \\
-= 2x
-\end{split}\]</div>
+= 2x\end{split}\]</div>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
@@ -279,12 +257,10 @@ niech f(x) = x^2 wtedy \\
 </li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-niech F(x) = \int g(x) dx \\
+\[\begin{split}niech F(x) = \int g(x) dx \\
 dS = f(x)dx \\
 S = \int_A^B f(x) dx \\
-\int_A^B f(x) dx = F(B) - F(A)
-\end{split}\]</div>
+\int_A^B f(x) dx = F(B) - F(A)\end{split}\]</div>
 <!-- 10.10.2023 -->
 </section>
 </section>
@@ -307,13 +283,11 @@ S = \int_A^B f(x) dx \\
 <div class="admonition-predkosc-chwilowa admonition">
 <p class="admonition-title">Prędkość chwilowa</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\lim_{\Delta r \to 0} \frac{\Delta \vec{r}}{\Delta t} \\
+\[\begin{split}\lim_{\Delta r \to 0} \frac{\Delta \vec{r}}{\Delta t} \\
 \vec{V} = \frac{d \vec{r}}{d t} = \frac{d}{d t} (x * \hat{n_x} + y * \hat{n_y}) = \\
 = \frac{dx}{dt}*\hat{n_x} + \frac{dy}{dt}*\hat{n_y} = \\
 = v_x * \hat{n_x} + v_y * \hat{n_y} = \\
-\bf{= \vec{v_x} + \vec{v_y}}
-\end{split}\]</div>
+\bf{= \vec{v_x} + \vec{v_y}}\end{split}\]</div>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
@@ -325,8 +299,7 @@ S = \int_A^B f(x) dx \\
 <li><p>dla <span class="math notranslate nohighlight">\(\vec{v} = const\)</span> ruch <strong>jednostajny prostoliniowy</strong> <span class="math notranslate nohighlight">\(\vec{r} = \vec{v} * t\)</span></p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{v} = \frac{d\vec{r}}{dt} \\
+\[\begin{split}\vec{v} = \frac{d\vec{r}}{dt} \\
 d\vec{r} = \vec{v}dt \\
 \int d\vec{r} = \int\vec{v}dt \\
 \\
@@ -338,8 +311,7 @@ dla ~ v = const \\
 \int \vec{v}dt = \vec{v} \int dt \\
 \\
 \vec{r} = \vec{v}\int dt \\
-\vec{r} = \vec{v}t + C \\
-\end{split}\]</div>
+\vec{r} = \vec{v}t + C \\\end{split}\]</div>
 <ul class="simple">
 <li><p>ruch jest <strong>prostoliniowy</strong>, gdy kierunek prędkości jest stały</p></li>
 <li><p>ruch jednostajny krzywoliniowy występuje, gdy <span class="math notranslate nohighlight">\(|\vec{v}| = const\)</span></p></li>
@@ -355,9 +327,7 @@ dla ~ v = const \\
 <p class="admonition-title">Przyspieszenie średnie i chwilowe</p>
 <p>Przyspieszenie średnie definiujemy jako:</p>
 <div class="math notranslate nohighlight">
-\[
-a_{śr} = \frac{\Delta \vec{v}}{\Delta t}
-\]</div>
+\[a_{śr} = \frac{\Delta \vec{v}}{\Delta t}\]</div>
 </div>
 <!--<iframe src="https://www.desmos.com/calculator/oql4j6fhks" width="100%" style="min-height:200px"></iframe>-->
 <!--12.10.2023-->
@@ -366,18 +336,15 @@ a_{śr} = \frac{\Delta \vec{v}}{\Delta t}
 <h4>Rzut ukośny (przykład 1)<a class="headerlink" href="#rzut-ukosny-przyklad-1" title="Link to this heading">¶</a></h4>
 <p>Założenia początkowe</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{r_0} = [0,0] \\
-\vec{v_0} = [\vec{v_0} cos \alpha, \vec{v_0} sin \alpha] 
-\end{split}\]</div>
+\[\begin{split}\vec{r_0} = [0,0] \\
+\vec{v_0} = [\vec{v_0} cos \alpha, \vec{v_0} sin \alpha] \end{split}\]</div>
 <div class="admonition warning">
 <p class="admonition-title">Ostrzeżenie</p>
 <p>Jedyną siłą działającą na ciało w rzucie ukośny jest grawitacja.
 <span class="math notranslate nohighlight">\(a_x = 0 \\ a_y = -g\)</span></p>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\int a_x dt = v_x \\
+\[\begin{split}\int a_x dt = v_x \\
 \int 0 dt = v_x \\
 v_x = C_1 = v_0 cos \alpha \\
 \\
@@ -387,11 +354,9 @@ v_x = C_1 = v_0 cos \alpha \\
 dla~chwili~t_0:\\
 -g * 0 + C_2 = \vec{v} sin \alpha \\
 C_2 = v_0 sin \alpha \\
-v_y = -gt + v_0 sin \alpha \\
-\end{split}\]</div>
+v_y = -gt + v_0 sin \alpha \\\end{split}\]</div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x(t) = \int v_x dt \\
+\[\begin{split}x(t) = \int v_x dt \\
 x(t) = \int v_0 cos \alpha dt \\
 x(t) = v_0 cos \alpha t + C_3 \\
 dla~t_0 ~ x=0 \Rightarrow C_3 = 0 \\
@@ -402,21 +367,16 @@ y(t) = \int (-gt + v_0 sin \alpha) dt \\
 y(t) = \int -gt dt + \int v_0 sin \alpha dt \\
 y(t) = \frac{-gt^2}{2} + v_0 sin \alpha t + C_4 \\
 dla~t_0~y_0 = 0 \Rightarrow C_4 = 0 \\
-y(t) = \frac{-gt^2}{2} + v_0 sin \alpha t \\
-\end{split}\]</div>
+y(t) = \frac{-gt^2}{2} + v_0 sin \alpha t \\\end{split}\]</div>
 <section id="zasieg">
 <h5>Zasięg<a class="headerlink" href="#zasieg" title="Link to this heading">¶</a></h5>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-t = \frac{x}{v_0 cos \alpha}\\
+\[\begin{split}t = \frac{x}{v_0 cos \alpha}\\
 podstawienie~do~równania~y\\
 y = \frac{-gx^2}{2v_0^2cos^2\alpha} + v_0 sin\alpha \frac{x}{v_0cos\alpha} \\
-y = \frac{-gx^2}{2v_0^2cos^2\alpha} + x tg \alpha \\
-\end{split}\]</div>
+y = \frac{-gx^2}{2v_0^2cos^2\alpha} + x tg \alpha \\\end{split}\]</div>
 <div class="math notranslate nohighlight">
-\[
-d = \frac{2v_0 sin\alpha*\cos \alpha}{g} = \frac{v_0 * sin 2 \alpha}{g}
-\]</div>
+\[d = \frac{2v_0 sin\alpha*\cos \alpha}{g} = \frac{v_0 * sin 2 \alpha}{g}\]</div>
 </section>
 </section>
 <section id="ruch-ludki-w-poprzek-rzeki-przyklad-2">
@@ -428,15 +388,12 @@ d = \frac{2v_0 sin\alpha*\cos \alpha}{g} = \frac{v_0 * sin 2 \alpha}{g}
 Profil prędkości sinusoidalny. (<span class="math notranslate nohighlight">\(x = cos(\frac{\pi y}{L})\)</span>)</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{r} = \left[0,0\right] \\
+\[\begin{split}\vec{r} = \left[0,0\right] \\
 v_x = v_0 * sin \alpha~v_0 cos\alpha* t \\
-v_y = v_0 cos \alpha
-\end{split}\]</div>
+v_y = v_0 cos \alpha\end{split}\]</div>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x(t) &amp;= \int v_x dt \\
+\[\begin{split}x(t) &amp;= \int v_x dt \\
 x(t) &amp;= \int v_0 * sin(\alpha) dt \\
 x(t) &amp;= v_0 \frac{L}{\pi~v_1}*cos(\frac{\pi~v_1}{L})*t + C\\
 C &amp;= v_0 \frac{L}{\pi v_1} \\
@@ -446,8 +403,7 @@ x(t) &amp;= v_0 \frac{L}{\pi~v_1} * (-cos(\frac{\pi~v_1}{L})*t +1 )\\
 y(t) &amp;= v_1 t\\
 \\
 x &amp;= \frac{v_0 L}{\pi V_1}*(1-cos\frac{\pi L}{y}) \\
-d &amp;= \frac{2v_0L}{\pi v_1}
-\end{split}\]</div>
+d &amp;= \frac{2v_0L}{\pi v_1}\end{split}\]</div>
 </section>
 </section>
 <section id="ruch-wzgledny-i-transformacja-galileusza">
@@ -461,10 +417,8 @@ d &amp;= \frac{2v_0L}{\pi v_1}
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-S \Leftrightarrow S' \\
-t' = t = t_0
-\end{split}\]</div>
+\[\begin{split}S \Leftrightarrow S' \\
+t' = t = t_0\end{split}\]</div>
 </div>
 <p>Załużmy punkt <span class="math notranslate nohighlight">\(A\)</span>, wtedy jego położenie można określić zrówno jako <span class="math notranslate nohighlight">\(\vec{r}\)</span> względem <span class="math notranslate nohighlight">\(S\)</span>
 oraz <span class="math notranslate nohighlight">\(\vec{r'}\)</span> względem <span class="math notranslate nohighlight">\(S'\)</span></p>
@@ -473,22 +427,16 @@ oraz <span class="math notranslate nohighlight">\(\vec{r'}\)</span> względem <s
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-dla~t_0 \\
+\[\begin{split}dla~t_0 \\
 \vec{R} = 0 \\
-\vec{R} = v_u * t
-\end{split}\]</div>
+\vec{R} = v_u * t\end{split}\]</div>
 <p>niech <span class="math notranslate nohighlight">\(R_x = R \land R_y = 0 \land R_z = 0\)</span></p>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{r'} = \vec{r} - \vec{R} \\
-x' = r_x - v_u t
-\end{split}\]</div>
+\[\begin{split}\vec{r'} = \vec{r} - \vec{R} \\
+x' = r_x - v_u t\end{split}\]</div>
 <div class="math notranslate nohighlight">
-\[
-v_x' = v_x - v_u
-\]</div>
+\[v_x' = v_x - v_u\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>Przyspieszenie w obu układach jest stałe <span class="math notranslate nohighlight">\(\Leftrightarrow\)</span> wykonują one względem
@@ -498,13 +446,9 @@ siebie ruch jednostajny prostoliniowy</p>
 <section id="dynamika-ruchu-po-okregu">
 <h3>Dynamika ruchu po okręgu<a class="headerlink" href="#dynamika-ruchu-po-okregu" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[
-\omega = \frac{d\phi}{dt}
-\]</div>
+\[\omega = \frac{d\phi}{dt}\]</div>
 <div class="math notranslate nohighlight">
-\[
-\vec{v} = \vec{\omega} \times \vec{r}
-\]</div>
+\[\vec{v} = \vec{\omega} \times \vec{r}\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p><span class="math notranslate nohighlight">\(\vec{\omega}\)</span> jest prostopadły do wektora prędkości i promienia wodzącego
@@ -512,13 +456,11 @@ siebie ruch jednostajny prostoliniowy</p>
 </div>
 <p>Przyspieszenie kątowe <span class="math notranslate nohighlight">\(\epsilon = \frac{d \omega}{dt}\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{a} &amp;= \frac{d\vec{v}}{dt} \\
+\[\begin{split}\vec{a} &amp;= \frac{d\vec{v}}{dt} \\
 \vec{a} &amp;= \frac{d(\vec{\omega} \times \vec{r})}{dt} \\
 \times~\text{traktujemy jak zwykłe mnożenie i liczymy pochodną}\\
 \vec{a} &amp;= \frac{d \vec{\omega}}{dt} \times \vec{r} + \frac{d\vec{r}}{dt} \times \vec{\omega} \\
-\vec{a} &amp;= \vec{\epsilon} \times \vec{r} + \vec{\omega} \times \vec{v} \\
-\end{split}\]</div>
+\vec{a} &amp;= \vec{\epsilon} \times \vec{r} + \vec{\omega} \times \vec{v} \\\end{split}\]</div>
 </section>
 <section id="wzglednosc-ruchu-po-okregu">
 <h3>Względność ruchu po okręgu<a class="headerlink" href="#wzglednosc-ruchu-po-okregu" title="Link to this heading">¶</a></h3>
@@ -528,14 +470,11 @@ Niech <span class="math notranslate nohighlight">\(z = z'\)</span> i niech <span
 <section id="bf-vec-v-leftrightarrow-vec-v">
 <h4><span class="math notranslate nohighlight">\(\bf{\vec{v} \leftrightarrow \vec{v'}}\)</span><a class="headerlink" href="#bf-vec-v-leftrightarrow-vec-v" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-dla~\vec{v'} = 0 &amp;\qquad \vec{v} = \vec{\omega}\times \vec{r} \\
-dla~\vec{v'} \neq 0 &amp;\qquad \vec{v} = \vec{\omega}\times \vec{r} + \vec{v'} \\
-\end{split}\]</div>
+\[\begin{split}dla~\vec{v'} = 0 &amp;\qquad \vec{v} = \vec{\omega}\times \vec{r} \\
+dla~\vec{v'} \neq 0 &amp;\qquad \vec{v} = \vec{\omega}\times \vec{r} + \vec{v'} \\\end{split}\]</div>
 <p>dla układu biegunowego</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\hat{n_r} &amp;= cos \phi \hat{n_x} + sin \phi \hat{n_y} \\
+\[\begin{split}\hat{n_r} &amp;= cos \phi \hat{n_x} + sin \phi \hat{n_y} \\
 \hat{n_\phi} &amp;= -sin \phi \hat{n_x} + cos \phi \hat{n_y} \\
 \\
 \vec{v} &amp;= \frac{d}{dt} (r \hat{n_r}) \\
@@ -543,19 +482,15 @@ dla~\vec{v'} \neq 0 &amp;\qquad \vec{v} = \vec{\omega}\times \vec{r} + \vec{v'} 
 \vec{v} &amp;= \frac{dr}{dt} \hat{n_r} + r \frac{d}{dt}\left(cos \phi \hat{n_x} + sin \phi \hat{n_y} \right) \\
 \vec{v} &amp;= \frac{dr}{dt} \hat{n_r} + r \left(\frac{d\phi}{dt} (-sin \phi) \hat{n_x} + \frac{d\phi}{dt} cos \phi \hat{n_y} \right) \\
 \vec{v} &amp;= \frac{dr}{dt} \hat{n_r} + r \frac{d\phi}{dt} \bf{\left(-sin \phi \hat{n_x} + cos \phi \hat{n_y} \right)} \\
-\vec{v} &amp;= \frac{dr}{dt} \hat{n_r} + r \frac{d\phi}{dt} n_\phi \\
-\end{split}\]</div>
+\vec{v} &amp;= \frac{dr}{dt} \hat{n_r} + r \frac{d\phi}{dt} n_\phi \\\end{split}\]</div>
 </section>
 <section id="bf-vec-a-leftrightarrow-vec-a">
 <h4><span class="math notranslate nohighlight">\(\bf{\vec{a} \leftrightarrow \vec{a'}}\)</span><a class="headerlink" href="#bf-vec-a-leftrightarrow-vec-a" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{a} = \vec{a'} + 2\vec{\omega} \times \vec{v} + \vec{\omega} \times (\vec{\omega} \times \vec{r})\\
-\end{split}\]</div>
+\[\begin{split}\vec{a} = \vec{a'} + 2\vec{\omega} \times \vec{v} + \vec{\omega} \times (\vec{\omega} \times \vec{r})\\\end{split}\]</div>
 <p>dla układu biegunowego</p>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}\begin{split}
-\vec{a} &amp;= a_r \hat{n_r} + a_\phi \hat{n_\phi} \\
+\[ \begin{align}\begin{aligned}\begin{split}\vec{a} &amp;= a_r \hat{n_r} + a_\phi \hat{n_\phi} \\
 a_r = \frac{dv_r}{dt} &amp;\quad a_\phi = \frac{dv_\phi}{dt}\\
 \vec{a} &amp;= \frac{dv_r}{dt} \hat{n_r} + \frac{dv_\phi}{dt} \hat{n_\phi} \\
 \vec{a} &amp;= \frac{d}{dt}\left(\frac{dr}{dt} \hat{n_r} + r\frac{d\phi}{dt} \hat{n_\phi}\right) \\\end{split}\\\begin{split}niech~x = \frac{d}{dt}\left(\frac{dr}{dt} \hat{n_r}\right) &amp;\land
@@ -565,11 +500,9 @@ y = \frac{dr}{dt}\frac{d\phi}{dt}\hat{n_\phi} + r \frac{d}{dt}\left(\frac{d\phi}
 \frac{dn_\phi}{dt} &amp;= \frac{d\phi}{dt}\left(-cos\phi\hat{n_x} - sin\phi\hat{n_y}\right) \\
 \frac{dn_\phi}{dt} &amp;= -\frac{d\phi}{dt}\bf{\left(cos\phi\hat{n_x} + sin\phi\hat{n_y}\right)} \\
 \frac{dn_\phi}{dt} &amp;= -\frac{d\phi}{dt}\hat{n_r} \\
-&amp;~y = \frac{dr}{dt}\frac{d\phi}{dt}\hat{n_\phi} + r \left(\frac{d^2\phi}{dt^2}\hat{n_\phi} - \frac{d^2\phi}{dt^2} \hat{n_r} \right)\\
-\end{split}\end{aligned}\end{align} \]</div>
+&amp;~y = \frac{dr}{dt}\frac{d\phi}{dt}\hat{n_\phi} + r \left(\frac{d^2\phi}{dt^2}\hat{n_\phi} - \frac{d^2\phi}{dt^2} \hat{n_r} \right)\\\end{split}\end{aligned}\end{align} \]</div>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}\begin{split}
-\vec{a} = 
+\[ \begin{align}\begin{aligned}\begin{split}\vec{a} = 
 \frac{d^2r}{dt^2} \hat{n_r} + \frac{dr}{dt}\frac{d\phi}{dt}\hat{n_\phi} + 
 \frac{dr}{dt}\frac{d\phi}{dt}\hat{n_\phi} + r \left(\frac{d^2\phi}{dt^2}\hat{n_\phi} - \frac{d^2\phi}{dt^2} \hat{n_r} \right) \\\end{split}\\\begin{split}\vec{a} = 
 \color{red}{\frac{d^2r}{dt^2} \hat{n_r}} + \color{green}{\frac{dr}{dt}\frac{d\phi}{dt}\hat{n_\phi}} + 
@@ -580,23 +513,18 @@ y = \frac{dr}{dt}\frac{d\phi}{dt}\hat{n_\phi} + r \frac{d}{dt}\left(\frac{d\phi}
 \left\{\begin{matrix}
 a_x = \hat{n_r}\left(\frac{d^2r}{dt^2} - r\frac{d^2\phi}{dt^2}\right) \\
 a_y = +\hat{n_\phi}\left(\frac{dr}{dt}\frac{d\phi}{dt} + \frac{dr}{dt}\frac{d\phi}{dt}+ r \frac{d^2\phi}{dt^2}\right)\\
-\end{matrix}\right.
-\end{split}\end{aligned}\end{align} \]</div>
+\end{matrix}\right.\end{split}\end{aligned}\end{align} \]</div>
 </section>
 <section id="przyspieszenie-styczne-i-normalne">
 <h4>Przyspieszenie styczne i normalne<a class="headerlink" href="#przyspieszenie-styczne-i-normalne" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-a_s = \frac{d\left|\vec{v}\right|}{dt} \\
+\[\begin{split}a_s = \frac{d\left|\vec{v}\right|}{dt} \\
 \vec{v} = \hat{n_s} v \\
 \vec{a} = \frac{d\vec{v}}{dt} \\
-\vec{a} = \frac{dv}{dt} \hat{n_s} + \frac{d\hat{n_s}}{dt} v \\
-\end{split}\]</div>
+\vec{a} = \frac{dv}{dt} \hat{n_s} + \frac{d\hat{n_s}}{dt} v \\\end{split}\]</div>
 <p>z <a class="reference internal" href="#bf-vec-v-leftrightarrow-vec-v"><span class="xref myst">tożsamości wersorów stycznego i transwersalnego</span></a></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{a} = \frac{dv}{dt} \hat{n_s} - \hat{n_n} v \\
-\end{split}\]</div>
+\[\begin{split}\vec{a} = \frac{dv}{dt} \hat{n_s} - \hat{n_n} v \\\end{split}\]</div>
 </section>
 </section>
 </section>
@@ -646,27 +574,21 @@ zjawisk grawitacyjnych do zwiększenia prędkości obiektu.</p>
 <div class="admonition-ii-zasada-dynamiki-newtona admonition">
 <p class="admonition-title">II Zasada Dynamiki Newtona</p>
 <div class="math notranslate nohighlight">
-\[
-\vec{F} = \frac{d\vec{p}}{dt}
-\]</div>
+\[\vec{F} = \frac{d\vec{p}}{dt}\]</div>
 </div>
 <div class="admonition-iii-zasada-dynamiki-newtona admonition">
 <p class="admonition-title">III Zasada Dynamiki Newtona</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\Delta p_1 &amp;= -\Delta p_2 \\
+\[\begin{split}\Delta p_1 &amp;= -\Delta p_2 \\
 \frac{d\vec{p_1}}{dt} &amp;= -\frac{d\vec{p_2}}{dt} \\
-\vec{F_1} &amp;= -\vec{F_2}
-\end{split}\]</div>
+\vec{F_1} &amp;= -\vec{F_2}\end{split}\]</div>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{F} &amp;= \frac{d\vec{p}}{dt} \\
+\[\begin{split}\vec{F} &amp;= \frac{d\vec{p}}{dt} \\
 \vec{F} &amp;= \frac{d}{dt}(m \vec{v}) \\
 \bf{dla~m=const} \\
 \vec{F} &amp;= m \frac{d\vec{v}}{dt} \\
-\vec{F} &amp;= m \vec{a} \\
-\end{split}\]</div>
+\vec{F} &amp;= m \vec{a} \\\end{split}\]</div>
 </section>
 <section id="uklady-nieinercjalne-i-sily-bezwladnosci">
 <h3>Układy nieinercjalne i siły bezwładności<a class="headerlink" href="#uklady-nieinercjalne-i-sily-bezwladnosci" title="Link to this heading">¶</a></h3>
@@ -705,14 +627,12 @@ siłę odśrodkową (czyli siłę bezwładności)</p></li>
 <section id="sily-dzialajace-na-ciala-na-powierzchni-ziemii">
 <h4>Siły działające na ciała na powierzchni ziemii<a class="headerlink" href="#sily-dzialajace-na-ciala-na-powierzchni-ziemii" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{a} = \vec{a'} + 2 \vec{\omega} \times \vec{v'} + \vec{\omega} \times (\vec{\omega} \times \vec{r'}) \\
+\[\begin{split}\vec{a} = \vec{a'} + 2 \vec{\omega} \times \vec{v'} + \vec{\omega} \times (\vec{\omega} \times \vec{r'}) \\
 \vec{a'} = \vec{a} - 2 \vec{\omega} \times \vec{v'} - \vec{\omega} \times (\vec{\omega} \times \vec{r'}) \\
 m \vec{a'} = m \vec{a} - 2m \vec{\omega} \times \vec{v'} - m \vec{\omega} \times (\vec{\omega} \times \vec{r'}) \\
 \vec{F'} = \vec{F} - \vec{F_c} - \vec{F_{od}} \\
 \vec{F_c} = -2m \vec{\omega} \times \vec{v} \\
-\vec{F_{od}} = -m \vec{\omega} \times (\vec{\omega} \times \vec{r'})
-\end{split}\]</div>
+\vec{F_{od}} = -m \vec{\omega} \times (\vec{\omega} \times \vec{r'})\end{split}\]</div>
 <div class="admonition-sila-coriolisa-vec-f-c admonition">
 <p class="admonition-title">Siła Coriolisa <span class="math notranslate nohighlight">\(\vec{F_c}\)</span></p>
 <ul class="simple">
@@ -755,8 +675,7 @@ Coriolisa</p>
 </div>
 <p>Jakie będzie przyspieszenie układu?</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\left\{ \begin{matrix}
+\[\begin{split}\left\{ \begin{matrix}
 m_1 * a_1 = m_1 * g - N \\
 m_2 * a_2 = N - m_2 * g \\
 a_1 = a_2
@@ -766,8 +685,7 @@ m_1 * a = m_1 * g - N \\
 m_2 * a = N - m_2 * g \\
 \end{matrix}\right. \\
 a* (m_1 + m_2) = m_1 * g - m_2 * g \\
-a = g * \frac{m_1 - m_2}{m_1+m_2}
-\end{split}\]</div>
+a = g * \frac{m_1 - m_2}{m_1+m_2}\end{split}\]</div>
 </section>
 <section id="sily-tarcia">
 <h4>Siły tarcia<a class="headerlink" href="#sily-tarcia" title="Link to this heading">¶</a></h4>
@@ -780,9 +698,7 @@ występuje siła dociskająca je do siebie.</p>
 </ul>
 </div>
 <div class="math notranslate nohighlight">
-\[
-T = \mu * N
-\]</div>
+\[T = \mu * N\]</div>
 <div class="admonition important">
 <p class="admonition-title">Ważne</p>
 <p>Współczynnik tarcia kinetycznego <span class="math notranslate nohighlight">\(\mu\)</span> - wartość tablicowa.</p>
@@ -804,9 +720,7 @@ T = \mu * N
 <section id="cialo-na-rowni-pochylej">
 <h4>Ciało na równi pochyłej<a class="headerlink" href="#cialo-na-rowni-pochylej" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-a = g * (sin~\alpha - k * cos~\alpha) \Leftrightarrow k * cos~\alpha &gt; sin~\alpha \\
-\end{split}\]</div>
+\[\begin{split}a = g * (sin~\alpha - k * cos~\alpha) \Leftrightarrow k * cos~\alpha &gt; sin~\alpha \\\end{split}\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>kąt graniczny przejścia tarcia kinetycznego na statyczne gdy <span class="math notranslate nohighlight">\(tg \alpha = k\)</span></p>
@@ -820,15 +734,13 @@ a = g * (sin~\alpha - k * cos~\alpha) \Leftrightarrow k * cos~\alpha &gt; sin~\a
 </div>
 <p>Równanie dynamiki dla oscylatora harmonicznego</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-F = -kx \\
+\[\begin{split}F = -kx \\
 am = -kx \\
 \frac{d^2 x}{dt^2} m = -k x \\
 m \frac{d^2x}{dt^2} + kx = 0 \\
 \bf{\frac{d^2x}{dt^2} + \frac{k}{m}x = 0} \\
 niech \frac{k}{m} = \omega^2 \\
-\frac{d^2x}{dt^2} + \omega^2x = 0 \\
-\end{split}\]</div>
+\frac{d^2x}{dt^2} + \omega^2x = 0 \\\end{split}\]</div>
 <div class="admonition important">
 <p class="admonition-title">Ważne</p>
 <p>Równania różniczkowe - równania, w których szukana zmienna znajduje się pod pochodną</p>
@@ -843,23 +755,18 @@ niech \frac{k}{m} = \omega^2 \\
 <li><p>jednorodne (po prawej stronie jest <code class="docutils literal notranslate"><span class="pre">0</span></code>)</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x(t) = C_1 * e^{\lambda_1 t} + C_2 * e^{\lambda_2 t} \\
-\end{split}\]</div>
+\[\begin{split}x(t) = C_1 * e^{\lambda_1 t} + C_2 * e^{\lambda_2 t} \\\end{split}\]</div>
 <p><span class="math notranslate nohighlight">\(C_1\)</span> i <span class="math notranslate nohighlight">\(C_2\)</span> otrzymujemy z warunków początkowych
 <span class="math notranslate nohighlight">\(\lambda\)</span> z technicznego podstawienia</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x = e^{\lambda t} \\
+\[\begin{split}x = e^{\lambda t} \\
 \frac{d x}{dt} = \lambda e^{\lambda t} \\
 \frac{d^2 x}{dt^2} = \lambda^2 e^{\lambda t} \\
 \\
 \lambda^2 e^{\lambda t} + \omega^2 e^{\lambda t} = 0 \\
-\lambda^2 = -\omega^2
-\end{split}\]</div>
+\lambda^2 = -\omega^2\end{split}\]</div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\lambda^2 = - \omega^2 \\
+\[\begin{split}\lambda^2 = - \omega^2 \\
 \lambda_1 = i \omega \\
 \lambda_2 = -i \omega \\
 x(t) = C_1 * e^{i \omega * t} + C_2 * e^{-i \omega * t} \\
@@ -868,20 +775,15 @@ x(t) = C * e^{i \omega * t} + C * e^{-i \omega * t} \\
 x(t) = C * (cos (\omega t) + i~sin(\omega t)) + C * (cos (\omega t) - i~sin(\omega t)) \\
 x(t) = 2C * cos (\omega t) \\
 niech~2C = A \\
-x(0) = A \\
-\end{split}\]</div>
+x(0) = A \\\end{split}\]</div>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-m \frac{dv}{dt} = \frac{dp}{dt} - v_g \frac{dm}{dt} \\
-\end{split}\]</div>
+\[\begin{split}m \frac{dv}{dt} = \frac{dp}{dt} - v_g \frac{dm}{dt} \\\end{split}\]</div>
 <div class="admonition important">
 <p class="admonition-title">Ważne</p>
 <p>Wzór Ciołkowskiego</p>
 <div class="math notranslate nohighlight">
-\[
-v_k = v_p ln \frac{m_p}{m_k}
-\]</div>
+\[v_k = v_p ln \frac{m_p}{m_k}\]</div>
 </div>
 </section>
 </section>
@@ -899,21 +801,17 @@ v_k = v_p ln \frac{m_p}{m_k}
 <h3>Moment Siły<a class="headerlink" href="#moment-sily" title="Link to this heading">¶</a></h3>
 <p>Moment Siły</p>
 <div class="math notranslate nohighlight">
-\[
-\vec{\tau} = \vec{F} \times \vec{r}
-\]</div>
+\[\vec{\tau} = \vec{F} \times \vec{r}\]</div>
 <p>Moment Pędu:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{L} = \vec{r} \times \vec{p}
+\[\begin{split}\vec{L} = \vec{r} \times \vec{p}
 \\
 \frac{dL}{dt} = \frac{dr}{dt} \times \vec{p} + \vec{r} \times \frac{d\vec{p}}{dt} \\
 \frac{dL}{dt} = \vec{v} \times \vec{p} + \vec{r} \times \vec{F} \\
 \frac{dL}{dt} = \vec{v} \times \vec{v} * m + \vec{r} \times \vec{F} \\
 \frac{dL}{dt} = \vec{r} \times \vec{F} \\
 \\
-\vec{L} = m * \vec{r} \times \left(\vec{\omega} \times \vec{r} \right) \\
-\end{split}\]</div>
+\vec{L} = m * \vec{r} \times \left(\vec{\omega} \times \vec{r} \right) \\\end{split}\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>Dla ruchu punktu materialnego na płaszczyźnie: <span class="math notranslate nohighlight">\(L = \omega m r^2\)</span></p>
@@ -936,46 +834,37 @@ pędu względem centrum siły jest stały</p>
 <section id="praca">
 <h3>Praca<a class="headerlink" href="#praca" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-W = \vec{F} * \vec{s} \\
+\[\begin{split}W = \vec{F} * \vec{s} \\
 W_{AB} = \int_A^B F * r \\
-\bf{W = \int_A^B \vec{F}(\vec{r}) * dr}
-\end{split}\]</div>
+\bf{W = \int_A^B \vec{F}(\vec{r}) * dr}\end{split}\]</div>
 <div class="admonition-przyklad admonition">
 <p class="admonition-title">Przykład</p>
 <p class="rubric" id="praca-sily-oscylatora-harmonicznego">Praca siły oscylatora harmonicznego</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\int_0^{x_0} kx dx = k \int_0^{x_0} x dx = \\
+\[\begin{split}\int_0^{x_0} kx dx = k \int_0^{x_0} x dx = \\
 = k \left[\frac{1}{2} x^2 \right]_0^{x_0} = \\
 \\ = k \left(\frac{x_0^2}{2} - \frac{0^2}{2}\right) = \\
-= \frac{1}{2} k x_0^2
-\end{split}\]</div>
+= \frac{1}{2} k x_0^2\end{split}\]</div>
 </div>
 </section>
 <section id="moc">
 <h3>Moc<a class="headerlink" href="#moc" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[
-P = \frac{dW}{dt} = \frac{\vec{F} * d\vec{r}}{dt} = \vec{F} * \vec{v}
-\]</div>
+\[P = \frac{dW}{dt} = \frac{\vec{F} * d\vec{r}}{dt} = \vec{F} * \vec{v}\]</div>
 </section>
 <section id="energia">
 <h3>Energia<a class="headerlink" href="#energia" title="Link to this heading">¶</a></h3>
 <section id="energia-kinetyczna">
 <h4>Energia Kinetyczna<a class="headerlink" href="#energia-kinetyczna" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-W = \int_A^B F ds = \int_A^B m \frac{dv}{dt} ds = m \int \frac{ds}{dt} dv = \\
+\[\begin{split}W = \int_A^B F ds = \int_A^B m \frac{dv}{dt} ds = m \int \frac{ds}{dt} dv = \\
 = m \int_A^B v dv = m \left[\frac{v^2}{2}\right]_A^B = \\
-= m (\frac{v_B^2}{2} - \frac{v_A^2}{2})
-\end{split}\]</div>
+= m (\frac{v_B^2}{2} - \frac{v_A^2}{2})\end{split}\]</div>
 </section>
 <section id="energia-potencjalna">
 <h4>Energia Potencjalna<a class="headerlink" href="#energia-potencjalna" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-niech F = const\\
+\[\begin{split}niech F = const\\
 \int_A^B F dr = F \int_A^B dr = F \left[r\right] \\\end{split}\]</div>
 </section>
 </section>
@@ -992,11 +881,9 @@ niech F = const\\
 <p>niech F będzie siłą zachowawczą
 <span class="math notranslate nohighlight">\(F \leftrightarrow E_p\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-dW = F * dr = F_s * ds = -dE_p \\
+\[\begin{split}dW = F * dr = F_s * ds = -dE_p \\
 \vec{F} = grad E_p \\
-F(\vec{r}) = - \frac{dE_p}{dr}
-\end{split}\]</div>
+F(\vec{r}) = - \frac{dE_p}{dr}\end{split}\]</div>
 <div class="admonition important">
 <p class="admonition-title">Ważne</p>
 <p><span class="math notranslate nohighlight">\(E_k + E_p = const\)</span></p>
@@ -1005,22 +892,18 @@ F(\vec{r}) = - \frac{dE_p}{dr}
 <p class="admonition-title">Informacja</p>
 <p><strong>Energia oscylatora harmonicznego</strong></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-E_k = \frac{mv^2}{2} = \frac{\frac{dx}{dt}^2 m}{2} \\
+\[\begin{split}E_k = \frac{mv^2}{2} = \frac{\frac{dx}{dt}^2 m}{2} \\
 E_k = \frac{m}{2} A^2 \omega^2 cos^2 \omega t \\
 \\
 E_p = \frac{kx^2}{2} = \frac{k}{2} A^2 cos^2 \omega t \\
-E_p + E_k = \frac{m \omega^2 A^2}{2}
-\end{split}\]</div>
+E_p + E_k = \frac{m \omega^2 A^2}{2}\end{split}\]</div>
 </div>
 </section>
 <section id="sila-oporu-w-osrodku-lepkim">
 <h3>Siła oporu w ośrodku lepkim<a class="headerlink" href="#sila-oporu-w-osrodku-lepkim" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-F_{op} \sim v \\
-F_{op} = -K \eta \vec{v}
-\end{split}\]</div>
+\[\begin{split}F_{op} \sim v \\
+F_{op} = -K \eta \vec{v}\end{split}\]</div>
 <p>gdzie:</p>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(\eta\)</span> - współczynnik lepkości</p></li>
@@ -1037,8 +920,7 @@ F_{op} = -K \eta \vec{v}
 <section id="spadek-w-powietrzu">
 <h4>Spadek w powietrzu<a class="headerlink" href="#spadek-w-powietrzu" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}\begin{split}
-v(t) = ? \\
+\[ \begin{align}\begin{aligned}\begin{split}v(t) = ? \\
 F_w = m * g - bv \\
 v_\infty= \frac{mg}{b} \\\end{split}\\\begin{split}m * \frac{dv}{dt} + bv = mg \\
 \frac{dv}{dt} + \frac{bv}{m} = g \\
@@ -1049,8 +931,7 @@ v' = C_2 * (\frac{-b}{m}) e ^{-\frac{b}{m}t} \\
 C_1 = \frac{mg}{b} \\
 v(t=0) = 0 \\
 C_2 = -\frac{mg}{b} \\
-v(t) = \frac{mg}{b} \left(1-e^{-\frac{m}{b}t}\right)
-\end{split}\end{aligned}\end{align} \]</div>
+v(t) = \frac{mg}{b} \left(1-e^{-\frac{m}{b}t}\right)\end{split}\end{aligned}\end{align} \]</div>
 <!-- co tu się dzieje??? -->
 </section>
 </section>
@@ -1062,8 +943,7 @@ v(t) = \frac{mg}{b} \left(1-e^{-\frac{m}{b}t}\right)
 <li><p>Na jadącej po poziomym torze platformie osadza się śnieg</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-M = m_0 + \mu * t \\
+\[\begin{split}M = m_0 + \mu * t \\
 \mu = \frac{d m}{dt} \\
 F = \frac{dp}{dt} \\
 dp = (m + dm) * (v + dv) -mv \\
@@ -1074,14 +954,12 @@ dp = d(mv) \\
 F = 0 \Rightarrow d(mv) = 0 \Rightarrow mv = const \\
 mv = m_0 v_0 \\
 v = \frac{m_0 v_0}{m} \\
-v = \frac{m_0 v_0}{\mu * t} \\
-\end{split}\]</div>
+v = \frac{m_0 v_0}{\mu * t} \\\end{split}\]</div>
 <ul class="simple">
 <li><p>Siła jest stała</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-niech~v_0 = 0\\
+\[\begin{split}niech~v_0 = 0\\
 v(t) = ? \\
 m = m_0 + \mu * t \\
 \mu = \frac{d \mu}{dt} \\
@@ -1097,14 +975,12 @@ d(mv) = F * dt \\
 mv = F * t + C  \\
 m * 0 = F * 0 + C \Rightarrow C = 0 \\
 v = \frac{F * t}{m} \\
-v = \frac{F * t}{m_0 + \mu t} \\
-\end{split}\]</div>
+v = \frac{F * t}{m_0 + \mu t} \\\end{split}\]</div>
 <ul class="simple">
 <li><p>Utrata masy</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}\begin{split}
-niech~F = const \\
+\[ \begin{align}\begin{aligned}\begin{split}niech~F = const \\
 v(t) = ? \\
 m = m_0 - \mu * t \\\end{split}\\\begin{split}F = \frac{dp}{dt} \\
 \text{Masa którą tracimy również ma prędkość v, z tąd należy uwzględnić jej pęd}\\
@@ -1112,8 +988,7 @@ dp = ((m - dm) * (v + dv) + dm * v) - mv \\
 dp = m * dv \\\end{split}\\\begin{split}F = \frac{dp}{dt} \\
 F = \frac{m * d(v)}{dt} \\
 m * dv = F * dt \\
-\int (m_0 - dm)dv = \int F * dt \\\end{split}\\\begin{split}v = - \frac{1}{\mu} ln(m_0 - \mu t) * F + C \\\end{split}\\\begin{split}v = \frac{F}{\mu} ln \frac{m_0}{m_0 + \mu t} \\
-\end{split}\end{aligned}\end{align} \]</div>
+\int (m_0 - dm)dv = \int F * dt \\\end{split}\\\begin{split}v = - \frac{1}{\mu} ln(m_0 - \mu t) * F + C \\\end{split}\\\begin{split}v = \frac{F}{\mu} ln \frac{m_0}{m_0 + \mu t} \\\end{split}\end{aligned}\end{align} \]</div>
 </section>
 <section id="dynamika-rakiety">
 <h4>Dynamika rakiety<a class="headerlink" href="#dynamika-rakiety" title="Link to this heading">¶</a></h4>
@@ -1122,33 +997,27 @@ m * dv = F * dt \\
 <span class="math notranslate nohighlight">\(v_g = v' - v\)</span></p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}\begin{split}
-niech~F = const \\
+\[ \begin{align}\begin{aligned}\begin{split}niech~F = const \\
 v(t) = ? \\
 m = m_0 - \mu * t \\\end{split}\\\begin{split}// dp = ((m + dm) * (v + dv) + (-dm) * v') - mv \\
 dp = m * dv - v_g dm \\\end{split}\\\begin{split}F = \frac{dp}{dt} \\
 F = \frac{d(mv)}{dt} \\
 m d(v) = F * dt \\
-\int (m_0 - dm)dv = \int F * dt \\\end{split}\\\begin{split}v = - \frac{1}{\mu} ln(m_0 - \mu t) * F + C \\\end{split}\\\begin{split}v = \frac{F}{\mu} ln \frac{m_0}{m_0 + \mu t} \\
-\end{split}\end{aligned}\end{align} \]</div>
+\int (m_0 - dm)dv = \int F * dt \\\end{split}\\\begin{split}v = - \frac{1}{\mu} ln(m_0 - \mu t) * F + C \\\end{split}\\\begin{split}v = \frac{F}{\mu} ln \frac{m_0}{m_0 + \mu t} \\\end{split}\end{aligned}\end{align} \]</div>
 </section>
 <section id="energia-w-plaskim-ruchu-krzywoliniowym">
 <h4>Energia w płaskim ruchu krzywoliniowym<a class="headerlink" href="#energia-w-plaskim-ruchu-krzywoliniowym" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-E = \frac{mv^2}{2} + E_p \\
+\[\begin{split}E = \frac{mv^2}{2} + E_p \\
 E = \frac{m}{2}((\frac{dr}{dt})^2 + (\frac{d \phi}{dt})^2 * r^2) +E_p \\
 \vec{L} = m r^2 * \vec{\omega} \\
 E = \frac{m}{2}\left(\left(\frac{dr}{dt}\right)^2 + \omega^2 * r^2\right) +E_p \\ 
 E = \frac{m}{2}\left(\left(\frac{dr}{dt}\right)^2 + (\frac{L}{mr})^2\right) +E_p \\ 
-E = \frac{m}{2}\left(\frac{dr}{dt}\right)^2 + \frac{L^2}{2mr^2} +E_p \\ 
-\end{split}\]</div>
+E = \frac{m}{2}\left(\frac{dr}{dt}\right)^2 + \frac{L^2}{2mr^2} +E_p \\ \end{split}\]</div>
 <p>niech siła będzie centralna</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\frac{L^2}{2m} = const = C \\
-E = \frac{m}{2}(\frac{dr}{dt})^2 + \frac{C}{r} +E_p \\ 
-\end{split}\]</div>
+\[\begin{split}\frac{L^2}{2m} = const = C \\
+E = \frac{m}{2}(\frac{dr}{dt})^2 + \frac{C}{r} +E_p \\ \end{split}\]</div>
 </section>
 </section>
 </section>
@@ -1157,12 +1026,10 @@ E = \frac{m}{2}(\frac{dr}{dt})^2 + \frac{C}{r} +E_p \\
 <section id="kinematyka-prostego-ruchu-harmonicznego">
 <h3>Kinematyka prostego ruchu harmonicznego<a class="headerlink" href="#kinematyka-prostego-ruchu-harmonicznego" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x(t) = A sin(\omega * t + \phi_0) \\
+\[\begin{split}x(t) = A sin(\omega * t + \phi_0) \\
 \omega = \frac{2 \pi}{T} \\
 \hat{x} = \hat{A} e^{i * \omega t} \\
-\hat{A} = e^{i \phi}
-\end{split}\]</div>
+\hat{A} = e^{i \phi}\end{split}\]</div>
 </section>
 <section id="wachadlo-matematyczne">
 <h3>Wachadło matematyczne<a class="headerlink" href="#wachadlo-matematyczne" title="Link to this heading">¶</a></h3>
@@ -1172,8 +1039,7 @@ x(t) = A sin(\omega * t + \phi_0) \\
 i nieskończenie cienkiej nici o dlugości <span class="math notranslate nohighlight">\(L\)</span></p>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-F = am \\
+\[\begin{split}F = am \\
 g sin \alpha = L \frac{d^2 x}{dt^2} \\
 \frac{g sin \alpha}{L} = \frac{d^2 x}{dt^2} \\
 \text{niech} sin \alpha \approx \alpha \\
@@ -1183,8 +1049,7 @@ g \alpha = L \frac{d^2 x}{dt^2} \\
 \omega = \frac{2\pi}{T} \\
 T = 2 \pi \sqrt{\frac{L}{g}}
 Jeżeli~sin \alpha \neq \alpha \\
-T' = T'_ 0 \sqrt{1+\frac{\alpha_0}{16} + ...}
-\end{split}\]</div>
+T' = T'_ 0 \sqrt{1+\frac{\alpha_0}{16} + ...}\end{split}\]</div>
 </section>
 <section id="superpozycja-drgan-prostych">
 <h3>Superpozycja drgań prostych<a class="headerlink" href="#superpozycja-drgan-prostych" title="Link to this heading">¶</a></h3>
@@ -1193,10 +1058,8 @@ T' = T'_ 0 \sqrt{1+\frac{\alpha_0}{16} + ...}
 <li><p>dla <span class="math notranslate nohighlight">\(\phi = \pi \quad \alpha = |A_1 - A_2| cos(\omega t)\)</span></p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\hat{x} = \hat{A} e^{i(\omega t+\phi)} \\
-\hat{x_1} + \hat{x_2} = e^{i \omega t}(\hat{A_1} + \hat{A_2} e^{i \phi}) \\
-\end{split}\]</div>
+\[\begin{split}\hat{x} = \hat{A} e^{i(\omega t+\phi)} \\
+\hat{x_1} + \hat{x_2} = e^{i \omega t}(\hat{A_1} + \hat{A_2} e^{i \phi}) \\\end{split}\]</div>
 <section id="omega-1-neq-omega-2">
 <h4><span class="math notranslate nohighlight">\(\omega_1 \neq \omega_2\)</span><a class="headerlink" href="#omega-1-neq-omega-2" title="Link to this heading">¶</a></h4>
 <p>Niech <span class="math notranslate nohighlight">\(\phi = 0\)</span></p>
@@ -1204,29 +1067,22 @@ T' = T'_ 0 \sqrt{1+\frac{\alpha_0}{16} + ...}
 <li><p>Niech <span class="math notranslate nohighlight">\(A_1 = A_2\)</span></p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-x_1 + x_2 = A cos \omega_1 t + A cos \omega_2 t
-x = 2A_1 cos \frac{\omega_1 t - \omega_2 t}{2} * cos \frac{\omega_1 t + \omega_2 t}{2}
-\]</div>
+\[x_1 + x_2 = A cos \omega_1 t + A cos \omega_2 t
+x = 2A_1 cos \frac{\omega_1 t - \omega_2 t}{2} * cos \frac{\omega_1 t + \omega_2 t}{2}\]</div>
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(x_1 \perp x_2\)</span></p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x_1 = A cos(\omega t) \\
-x_1 = B cos(\omega t) \\
-\end{split}\]</div>
+\[\begin{split}x_1 = A cos(\omega t) \\
+x_1 = B cos(\omega t) \\\end{split}\]</div>
 <div class="math notranslate nohighlight">
-\[
-E_p = C + \frac{1}{2}k (x-x_0)^2
-\]</div>
+\[E_p = C + \frac{1}{2}k (x-x_0)^2\]</div>
 </section>
 </section>
 <section id="drgania-harmoniczne-tlumione">
 <h3>Drgania Harmoniczne tłumione<a class="headerlink" href="#drgania-harmoniczne-tlumione" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{F} = b \vec{v} \\
+\[\begin{split}\vec{F} = b \vec{v} \\
 \\
 m \frac{d^2x}{dt^2} + b \frac{dx}{dt} + kx = 0 \\
 \frac{d^2x}{dt^2} + \frac{b}{m} \frac{dx}{dt} + \frac{k}{m} x = 0 \\
@@ -1237,15 +1093,13 @@ m \frac{d^2x}{dt^2} + b \frac{dx}{dt} + kx = 0 \\
 x = e^{\lambda t} \\
 \lambda^2 + 2 \beta \lambda + \omega_0^2 = 0 \\
 \Delta = 4 \beta^2 - 4 \omega_0^2 \\
-\Delta = -4 (\omega_0^2 - \beta^2) \\
-\end{split}\]</div>
+\Delta = -4 (\omega_0^2 - \beta^2) \\\end{split}\]</div>
 <p>Występują 3 przypadki:</p>
 <ul class="simple">
 <li><p>przypadek słabego tłumienia: <span class="math notranslate nohighlight">\(\beta &lt; \omega_0 \Rightarrow \Delta &lt; 0\)</span></p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\sqrt{\Delta} = 2i \sqrt{\omega_0^2 - \beta^2} \\
+\[\begin{split}\sqrt{\Delta} = 2i \sqrt{\omega_0^2 - \beta^2} \\
 niech~\omega' =  \sqrt{\omega_0^2 - \beta^2} \\
 \sqrt{\Delta} = 2i \omega' \\
 \\
@@ -1258,8 +1112,7 @@ x = Ce^{-\beta t}( e^{i \omega' * t} + e^{-i \omega' * t}) \\
 \text{z eulera} \\
 x = Ce^{-\beta t} 2 cos \omega' t \\
 niech~2C=A \\
-x = A * e^{-\beta t} 2 cos \omega' t \\
-\end{split}\]</div>
+x = A * e^{-\beta t} 2 cos \omega' t \\\end{split}\]</div>
 <iframe src="https://www.desmos.com/calculator/fppkbqfmvz" width="100%" style="min-height:200px"></iframe>
 <ul class="simple">
 <li><p>silne tłumienie</p></li>
@@ -1274,8 +1127,7 @@ się drgania. Występuje pęzanie</p>
 <section id="drgania-wymuszone-i-rezonans">
 <h3>Drgania wymuszone i rezonans<a class="headerlink" href="#drgania-wymuszone-i-rezonans" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-F_w(t) = F_0 * sin(\omega t) \\
+\[\begin{split}F_w(t) = F_0 * sin(\omega t) \\
 am = -kx - bv + F_w \\
 \frac{d^2x}{dt^2} + 2\beta \frac{dx}{dt} + \omega_0^2 x = \frac{F_0}{m} sin(\omega t) \\
 x(t) = A sin(\omega t + \delta) \\
@@ -1285,13 +1137,10 @@ x(t) = A sin(\omega t + \delta) \\
 ... \\
 \\
 \hat{A} (\omega_0^2 - \omega^2 + 2 \beta \omega i) = \frac{F_0}{m} \\
-\bf{\hat{A} = \frac{\frac{F_0}{m}}{\omega_0^2 - \omega^2 + 2 i \beta \omega}}
-\end{split}\]</div>
+\bf{\hat{A} = \frac{\frac{F_0}{m}}{\omega_0^2 - \omega^2 + 2 i \beta \omega}}\end{split}\]</div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-A = |\hat{A}| = \frac{\frac{F_0}{m}}{\sqrt{(\omega_0^2 - \omega^2)^2 - 4 \beta^2 \omega^2}} \\
-tg \delta = - \frac{2 \beta \omega}{\omega_0^2 - \omega^2}
-\end{split}\]</div>
+\[\begin{split}A = |\hat{A}| = \frac{\frac{F_0}{m}}{\sqrt{(\omega_0^2 - \omega^2)^2 - 4 \beta^2 \omega^2}} \\
+tg \delta = - \frac{2 \beta \omega}{\omega_0^2 - \omega^2}\end{split}\]</div>
 <iframe src="https://www.desmos.com/calculator/7ta79ggit4" width="100%" style="min-height:200px"></iframe>
 </section>
 <section id="analiza-furiera-ruchu-harmonicznego">
@@ -1301,18 +1150,14 @@ tg \delta = - \frac{2 \beta \omega}{\omega_0^2 - \omega^2}
 <p>funkcja jest okresowa jeżeli <span class="math notranslate nohighlight">\(x(t+T) = x(t)\)</span>, wtedy <span class="math notranslate nohighlight">\(T\)</span> nazywamy okresem.</p>
 </div>
 <div class="math notranslate nohighlight">
-\[
-niech~x(t) = C_1 cos(\omega t) + C_2 sin(\omega t)
-\]</div>
+\[niech~x(t) = C_1 cos(\omega t) + C_2 sin(\omega t)\]</div>
 <div class="admonition-twierdzenie-furiera admonition">
 <p class="admonition-title">Twierdzenie Furiera</p>
 <p>Każda funkcja okresowa o okresie <code class="docutils literal notranslate"><span class="pre">T</span></code> może być przedstawiona jako
 suma funkcji sinusoidalnych w następującej postaci:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x(t) = a_0 + a_1 cos (\omega t) + a_2 cos (2 \omega t) + ... + a_n cos (n \omega t) + \\
-+ b_1 sin (\omega t) + b_2 sin (2 \omega t) + ... + b_n sin( n \omega t)
-\end{split}\]</div>
+\[\begin{split}x(t) = a_0 + a_1 cos (\omega t) + a_2 cos (2 \omega t) + ... + a_n cos (n \omega t) + \\
++ b_1 sin (\omega t) + b_2 sin (2 \omega t) + ... + b_n sin( n \omega t)\end{split}\]</div>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
@@ -1330,11 +1175,9 @@ Wymiar przestrzeni fazowej wynosi dla 3-wymiarowego ruchu <code class="docutils 
 <p>Niech:</p>
 <p>ruch 1-wymiarowy,</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x = A cos \omega t \\
+\[\begin{split}x = A cos \omega t \\
 v = A \omega sin \omega t \\
-\frac{x^2}{A^2} + \frac{v^2}{A^2 \omega^2} = 1
-\end{split}\]</div>
+\frac{x^2}{A^2} + \frac{v^2}{A^2 \omega^2} = 1\end{split}\]</div>
 <iframe src="https://www.desmos.com/calculator/uz2vput5xj" width="100%" style="min-height:200px"></iframe>
 <p><em>Wykres <span class="math notranslate nohighlight">\(V(x)\)</span></em></p>
 <div class="admonition tip">
@@ -1342,10 +1185,8 @@ v = A \omega sin \omega t \\
 <p>załóżmy wachadło matematyczne skłądająće się z nieważkiego sztywnego pręta
 oraz masywnej kulki.</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-E_p = mgh \\
-E_p = mg \left(L - L cos \alpha \right) \\
-\end{split}\]</div>
+\[\begin{split}E_p = mgh \\
+E_p = mg \left(L - L cos \alpha \right) \\\end{split}\]</div>
 <p>Szukamy wykresu ruchu w przestrzenii fazowej</p>
 <p>dla dużych amplitud pręta elipsa opisująca drgania
 (patrz wykres powyżej) staje się coraz bardziej krzywą
@@ -1380,10 +1221,8 @@ nie wiadomo w którą stronę rozpocznie się ruch</p>
 <section id="chaos">
 <h3>Chaos<a class="headerlink" href="#chaos" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-F_s = -kx \\
-F_w-bv
-\end{split}\]</div>
+\[\begin{split}F_s = -kx \\
+F_w-bv\end{split}\]</div>
 <ul class="simple">
 <li><p>nieliniowość</p></li>
 <li><p>czułość na warunki początkowe</p></li>
@@ -1417,9 +1256,7 @@ jeżeli istotne jest <strong>niedokładne</strong> określenie <strong>warunków
 <p class="admonition-title">III Prawo Kepplera</p>
 <p>Kwadraty okresów obiegóœ planet są proporcjonalne do sześcianów i ch średnich odległości od Słońca.</p>
 <div class="math notranslate nohighlight">
-\[
-\bf{\frac{T_1^2}{T_2^2} = \frac{a_1^3}{a_2^3}} \Rightarrow \frac{T^2}{a^3} = const
-\]</div>
+\[\bf{\frac{T_1^2}{T_2^2} = \frac{a_1^3}{a_2^3}} \Rightarrow \frac{T^2}{a^3} = const\]</div>
 </div>
 </section>
 <section id="dynamika-planet-wedlug-newtona">
@@ -1427,28 +1264,22 @@ jeżeli istotne jest <strong>niedokładne</strong> określenie <strong>warunków
 <p>Rozważmy pojedynczy wycinek trajektorii planety.
 Po przypliżeniu fragmentu łuku do prostej:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-s = \frac{1}{2} R h \\
+\[\begin{split}s = \frac{1}{2} R h \\
 \alpha = \frac{h}{r} \\
 \alpha = \omega * \Delta t \\
 L = mr^2 \omega \Delta t \\
-\vec{L} = const\\
-\end{split}\]</div>
+\vec{L} = const\\\end{split}\]</div>
 <div class="admonition important">
 <p class="admonition-title">Ważne</p>
 <p>Siła odpowiadająca za ruch planety jest centralna</p>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-F(R) \sim \frac{1}{R^2} \\
-F(R) = G \frac{m M}{r^2} \\
-\end{split}\]</div>
+\[\begin{split}F(R) \sim \frac{1}{R^2} \\
+F(R) = G \frac{m M}{r^2} \\\end{split}\]</div>
 <div class="admonition-masa-ziemii admonition">
 <p class="admonition-title">Masa Ziemii</p>
 <div class="math notranslate nohighlight">
-\[
-M_z = \frac{g R_z^2}{G}
-\]</div>
+\[M_z = \frac{g R_z^2}{G}\]</div>
 </div>
 </section>
 <section id="oddzialywanie-grawitacjyne">
@@ -1462,9 +1293,7 @@ między nimi.</p>
 <li><p>natężenie pola grawitacyjnego oznaczamy jako <span class="math notranslate nohighlight">\(\vec{\gamma}\)</span></p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-\vec{\gamma} = \frac{\vec{F}}{m} \quad \left[\gamma\right] = \frac{m}{s^2}
-\]</div>
+\[\vec{\gamma} = \frac{\vec{F}}{m} \quad \left[\gamma\right] = \frac{m}{s^2}\]</div>
 </div>
 <div class="admonition-zasada-superpozycji-pol admonition">
 <p class="admonition-title">Zasada superpozycji pól</p>
@@ -1474,15 +1303,11 @@ jest równe sumie wektorowej pól wytworzonych przez poszczególne składniki.</
 <div class="admonition-potencjal admonition">
 <p class="admonition-title">Potencjał</p>
 <div class="math notranslate nohighlight">
-\[
-\Phi = \frac{E_p}{m}
-\]</div>
+\[\Phi = \frac{E_p}{m}\]</div>
 </div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-F(R) = -G \frac{Mm}{r^2} \\
-E_P = \int G \frac{Mm}{R^2} = G M m \frac{-1}{R} + C
-\end{split}\]</div>
+\[\begin{split}F(R) = -G \frac{Mm}{r^2} \\
+E_P = \int G \frac{Mm}{R^2} = G M m \frac{-1}{R} + C\end{split}\]</div>
 <section id="id2">
 <h4>Energia Potencjalna<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h4>
 </section>
@@ -1501,17 +1326,13 @@ E_P = \int G \frac{Mm}{R^2} = G M m \frac{-1}{R} + C
 </ul>
 <p>zbiór wszystkich punktów równo odległych od bieguna i kierownicy tworzy parabolę.</p>
 <div class="math notranslate nohighlight">
-\[
-\frac{r}{d-r cos \phi} = 1
-\]</div>
+\[\frac{r}{d-r cos \phi} = 1\]</div>
 <p>Niech:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\frac{r}{d-r cos \phi} = \epsilon = const \\
+\[\begin{split}\frac{r}{d-r cos \phi} = \epsilon = const \\
 r = \frac{\epsilon d}{1+ \epsilon cos \phi} \\
 niech~p = \epsilon d \\
-\bf{r = \frac{p}{1+\epsilon cos \phi}}
-\end{split}\]</div>
+\bf{r = \frac{p}{1+\epsilon cos \phi}}\end{split}\]</div>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <p><span class="math notranslate nohighlight">\(\epsilon\)</span> nazywamy mimośrodem.</p>
@@ -1533,8 +1354,7 @@ niech~p = \epsilon d \\
 <section id="twierdzenie-o-krzywych-stozkowych">
 <h4>twierdzenie o krzywych stożkowych<a class="headerlink" href="#twierdzenie-o-krzywych-stozkowych" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-E_k = \frac{mv^2}{2} =  \\
+\[\begin{split}E_k = \frac{mv^2}{2} =  \\
 E_p = G \frac{mM}R \\
 \\
 E_C = \frac{m}{2} * \left(\frac{dr}{dt}\right)^2 + \frac{L^2}{2mr^2}-G\frac{Mm}{R} \\
@@ -1552,8 +1372,7 @@ cos \phi = \frac{\frac{L}{r} - G \frac{m^2 M}{L} }{\sqrt{2mE + G^2 \frac{m^4 M^2
 cos \phi = \frac{\frac{L^2}{G m^2 M } - 1}{\sqrt{\frac{2EL^2}{G^2 m^3 M^2} + 1}} \\
 ok~niech~cos \phi = \frac{\frac{p}{r}-1}{\epsilon} \\
 cos \phi = r = \frac{p}{1+\epsilon cos \phi} \\
-E=\frac{G^2 M^2 m^3}{2L^2} (\epsilon^2 -1) \\
-\end{split}\]</div>
+E=\frac{G^2 M^2 m^3}{2L^2} (\epsilon^2 -1) \\\end{split}\]</div>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <ul class="simple">
@@ -1566,9 +1385,7 @@ E=\frac{G^2 M^2 m^3}{2L^2} (\epsilon^2 -1) \\
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-b = \frac{L}{\sqrt{2m|E|}} \\
-\end{split}\]</div>
+\[\begin{split}b = \frac{L}{\sqrt{2m|E|}} \\\end{split}\]</div>
 </div>
 </section>
 </section>
@@ -1580,16 +1397,14 @@ b = \frac{L}{\sqrt{2m|E|}} \\
 <p>z zasady wuperpozycji</p>
 <p>rozważmy punkt na osi pręta</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-d \gamma = - \frac{G dM}{x^2} \\
+\[\begin{split}d \gamma = - \frac{G dM}{x^2} \\
 \gamma = \int - \frac{G dM}{x^2}dx \\
 \\
 dM = \frac{M}{L}
 \\
 \gamma =-G \frac{M}{L} \int x^{-2} dx \\
 \\
-\gamma = G M * \frac{1}{(a)(a+L)}
-\end{split}\]</div>
+\gamma = G M * \frac{1}{(a)(a+L)}\end{split}\]</div>
 <p>Z tego wynika ze w przypadku pręta nie można założyć że cała masa
 jest skupiona w środku pręta</p>
 </section>
@@ -1598,35 +1413,27 @@ jest skupiona w środku pręta</p>
 <p>podzielmy sferę na małe paski o kształcie pierścienia
 o powierzchni ds.</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-ds = 2\pi R d \phi * R sin d\phi = R^2 d\phi sin d \phi \\
+\[\begin{split}ds = 2\pi R d \phi * R sin d\phi = R^2 d\phi sin d \phi \\
 P = \int_0^{\pi} 2 \pi R d \phi * R sin d\phi = R^2 d\phi sin d \phi d \phi \\
-P = R^2 2 \pi (1+1) = 4 pi R^2
-\end{split}\]</div>
+P = R^2 2 \pi (1+1) = 4 pi R^2\end{split}\]</div>
 </section>
 <section id="objetosc-kuli">
 <h4>Objętość kuli<a class="headerlink" href="#objetosc-kuli" title="Link to this heading">¶</a></h4>
 <p>dzielimy kulę na warstwy sferyczne.</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-dV = 4 \pi r^2 * dr \\
+\[\begin{split}dV = 4 \pi r^2 * dr \\
 V = \int_0^R 4 \pi r^2 * dr \\
-V = \frac{4}{3} \pi R^3
-\end{split}\]</div>
+V = \frac{4}{3} \pi R^3\end{split}\]</div>
 </section>
 <section id="pole-grawitacyjne-wytworzone-przez-sfere">
 <h4>Pole grawitacyjne wytworzone przez sferę<a class="headerlink" href="#pole-grawitacyjne-wytworzone-przez-sfere" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[
-\frac{dE_P}{dr} = -F
-\frac{d\Phi}{dr} = \gamma
-\]</div>
+\[\frac{dE_P}{dr} = -F
+\frac{d\Phi}{dr} = \gamma\]</div>
 <p>kula o masie M i promieniu R</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-d \Phi = -G \frac{dm}{a} \\
-\Phi = -G \frac{m}{a}\\
-\end{split}\]</div>
+\[\begin{split}d \Phi = -G \frac{dm}{a} \\
+\Phi = -G \frac{m}{a}\\\end{split}\]</div>
 <p>a to odległość od punktów na pierścieniu</p>
 <ul class="simple">
 <li><p>Wzór na potencjał od całęj sfery: <span class="math notranslate nohighlight">\(\Phi = -G * \frac{M}{r}\)</span></p></li>
@@ -1639,11 +1446,9 @@ d \Phi = -G \frac{dm}{a} \\
 <section id="podstawy-eksploracji-przestrzeni-kosmicznej">
 <h3>Podstawy eksploracji przestrzeni kosmicznej<a class="headerlink" href="#podstawy-eksploracji-przestrzeni-kosmicznej" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-v = \sqrt{\frac{GM}{R_z+h}} \\
+\[\begin{split}v = \sqrt{\frac{GM}{R_z+h}} \\
 T = \frac{2 \pi R_z}{v_I} \\
-T = \sqrt{\frac{4 \pi^2 R_z}{G M_z}}
-\end{split}\]</div>
+T = \sqrt{\frac{4 \pi^2 R_z}{G M_z}}\end{split}\]</div>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <p>Okres przelotu z I Prędkością kosmiczną wokół ziemii jest równy okresowi
@@ -1652,10 +1457,8 @@ przelotu przez tunel wywiercony przez środek ziemi.</p>
 <section id="eksploracja-ukladu-slonecznego">
 <h4>Eksploracja układu słonecznego<a class="headerlink" href="#eksploracja-ukladu-slonecznego" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\frac{mv_{II}^2}{2} - \frac{GM_z}{R_z} \\
-v_{II} = \sqrt{\frac{2GM_z}{R_z}} = v_I \sqrt{2}
-\end{split}\]</div>
+\[\begin{split}\frac{mv_{II}^2}{2} - \frac{GM_z}{R_z} \\
+v_{II} = \sqrt{\frac{2GM_z}{R_z}} = v_I \sqrt{2}\end{split}\]</div>
 </section>
 </section>
 </section>
@@ -1665,17 +1468,11 @@ v_{II} = \sqrt{\frac{2GM_z}{R_z}} = v_I \sqrt{2}
 <h3>Środek masy<a class="headerlink" href="#srodek-masy" title="Link to this heading">¶</a></h3>
 <p>W układzie punktów znajduje się punkt reprezentujący układ mas okreśłony wektorem $\vec{r_{Cm}}</p>
 <div class="math notranslate nohighlight">
-\[
-r_{Cm} = \frac{m_1 \vec{r_1} + m_2 \vec{r_2} + ... + m_n \vec{r_n}}{m_1 + m_2 + ... + m_n} = \frac{1}{M} * \Sigma_{i = 0}^n m_i \vec{r_i}
-\]</div>
+\[r_{Cm} = \frac{m_1 \vec{r_1} + m_2 \vec{r_2} + ... + m_n \vec{r_n}}{m_1 + m_2 + ... + m_n} = \frac{1}{M} * \Sigma_{i = 0}^n m_i \vec{r_i}\]</div>
 <div class="math notranslate nohighlight">
-\[
-v_{Cm} = \frac{1}{M} * \Sigma_{i=0}^n p_i
-\]</div>
+\[v_{Cm} = \frac{1}{M} * \Sigma_{i=0}^n p_i\]</div>
 <div class="math notranslate nohighlight">
-\[
-a_{Cm} = \frac{1}{M} \Sigma_{i=0}^n F_i
-\]</div>
+\[a_{Cm} = \frac{1}{M} \Sigma_{i=0}^n F_i\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>Środek masy ukłądu cząstek porusza się w taki sposób, jakby cała masa była skupiona w środku masy
@@ -1694,18 +1491,14 @@ działaniu siły równej wzajemnemu oddziaływaniu.</p>
 <p><span class="math notranslate nohighlight">\(L = m * \vec{r} \times \vec{v}\)</span></p>
 </div>
 <div class="math notranslate nohighlight">
-\[
-L = \Sigma_{i=0}^n L_i
-\]</div>
+\[L = \Sigma_{i=0}^n L_i\]</div>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <p>szybkość zmian momentu siły dowolnego ukłądu cząsteg Jest róna sumie momentów sił zewnętrznych (względem tego samego punktu działających na ten układ.)</p>
 </div>
 <p>Gdy nie ma sił zewnętrznych lub ukłądu z zerowym zewnętrznymmomentem sił moment układu jest stały co do kierunku i wartości.</p>
 <div class="math notranslate nohighlight">
-\[
-\frac{dL}{dt} = 0
-\]</div>
+\[\frac{dL}{dt} = 0\]</div>
 <section id="wewnetrzny-i-orbitalny-moment-pedu">
 <h4>Wewnętrzny i orbitalny moment pędu<a class="headerlink" href="#wewnetrzny-i-orbitalny-moment-pedu" title="Link to this heading">¶</a></h4>
 <p><span class="math notranslate nohighlight">\(L_w\)</span> to wewnętrzny moment pędu - suma całkowitego momentu pędu względem środka masy. <br />
@@ -1742,24 +1535,20 @@ Orbitalny moment pędu to pęd względem ukłądu laboratoryjnego</p>
 <li><p>płaska płyta obraca się wokół osi przechodzącej przez środek masy i prostopadłej do płyty.</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{L} = ? \\
+\[\begin{split}\vec{L} = ? \\
 \vec{L_i} = r_i \times p_i \\
 \vec{L_i} = r_i \times m_i v_i \\
 \vec{L_i} = r_i \times m_i r_i \times \omega \\
 \vec{L} = \vec{r} \times m \times \vec{r} \times \vec{\omega} \\
 \vec{L} = \omega \Sigma m \vec{r^2}  \\
-\vec{L} = I \omega
-\end{split}\]</div>
+\vec{L} = I \omega\end{split}\]</div>
 <ul class="simple">
 <li><p>Hantle obracająće się w stosunku do osi przechodzącej przez środek pręta gdy oś nie jest prostpoadła</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{L_1} = r_1 \times m_1 \vec{v_1} \\
+\[\begin{split}\vec{L_1} = r_1 \times m_1 \vec{v_1} \\
 \vec{L_2} = r_2 \times m_2 \vec{v_2} \\
-\vec{L} \nparallel \vec{\omega} \Rightarrow \vec{L} \neq I \omega
-\end{split}\]</div>
+\vec{L} \nparallel \vec{\omega} \Rightarrow \vec{L} \neq I \omega\end{split}\]</div>
 <div class="admonition-tensor admonition">
 <p class="admonition-title">Tensor</p>
 <p>Moment bezwłądności <span class="math notranslate nohighlight">\(i\)</span> nazywamy tensorem.</p>
@@ -1776,26 +1565,21 @@ I_{zx} &amp;&amp; I_{zy} &amp;&amp; I_{zz} \\
 r to odległość od osi obrotu</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-I = \int dI = \int r^2 dm
-\]</div>
+\[I = \int dI = \int r^2 dm\]</div>
 <ul class="simple">
 <li><p>dla pręta</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\frac{dr}{dm} = \frac{M}{L} \\
+\[\begin{split}\frac{dr}{dm} = \frac{M}{L} \\
 I = \int r^2 \frac{M}{L} dr \\
 I = \frac{M}{L} \int_{\frac{-R}{2}}^{\frac{R}{2}} r^2 dr \\
 I = \frac{M}{L} \left[ \frac{1}{3} r^3 \right ]_{\frac{-R}{2}}^{\frac{R}{2}}\\
-I = \frac{1}{12} mR^2 \\
-\end{split}\]</div>
+I = \frac{1}{12} mR^2 \\\end{split}\]</div>
 <ul class="simple">
 <li><p>walec</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-I = \int dm x^2 \\
+\[\begin{split}I = \int dm x^2 \\
 dm = \frac{M}{\pi R^2 L} 2 \pi x L dx \\
 I = \int 2 \frac{M}{R} x^3 dx \\
 I = 2 \frac{M}{R} \int x^3 dx \\
@@ -1815,20 +1599,16 @@ jako skalar.</p>
 <div class="admonition-ii-zasada-dynamiki-dla-ruchu-obrotowego admonition">
 <p class="admonition-title">II zasada dynamiki dla ruchu obrotowego</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\frac{dL}{dt} = I \frac{\omega}{dt} \\
-M = I \epsilon
-\end{split}\]</div>
+\[\begin{split}\frac{dL}{dt} = I \frac{\omega}{dt} \\
+M = I \epsilon\end{split}\]</div>
 </div>
 <section id="staczanie-walca-z-rooeni-pochylej">
 <h4>Staczanie walca z róœni pochyłej<a class="headerlink" href="#staczanie-walca-z-rooeni-pochylej" title="Link to this heading">¶</a></h4>
 <p>Gdy nie ma poślizgu:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-Ma = M g sin \alpha - T_s
+\[\begin{split}Ma = M g sin \alpha - T_s
  I* \epsilon = \tau = T_s * R \\
- a = \epsilon R \\
- \end{split}\]</div>
+ a = \epsilon R \\\end{split}\]</div>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <p>założywszy dwa dowolne ruchy obrotowy i postępowy
@@ -1837,11 +1617,9 @@ Ma = M g sin \alpha - T_s
 </div>
 <p>Rozważmy przypadek, w którym występuje poślizg:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-Ma = M g sin \alpha - T_k
+\[\begin{split}Ma = M g sin \alpha - T_k
 I* \epsilon = \tau = T_k * R \\
-T_k = k * mg cos \alpha
-\end{split}\]</div>
+T_k = k * mg cos \alpha\end{split}\]</div>
 </section>
 <section id="twierdzenie-steinera">
 <h4>Twierdzenie Steinera<a class="headerlink" href="#twierdzenie-steinera" title="Link to this heading">¶</a></h4>
@@ -1851,17 +1629,13 @@ T_k = k * mg cos \alpha
 <p>przykłądowo pręt obracająćy się względem swojego końca</p>
 </div>
 <div class="math notranslate nohighlight">
-\[
-I_d = I_0 + m d^2
-\]</div>
+\[I_d = I_0 + m d^2\]</div>
 <section id="wachadlo-fizyczne">
 <h5>Wachadło Fizyczne<a class="headerlink" href="#wachadlo-fizyczne" title="Link to this heading">¶</a></h5>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-I \frac{d^2 \phi}{dt^2} + M g d sin \phi = 0 \\
+\[\begin{split}I \frac{d^2 \phi}{dt^2} + M g d sin \phi = 0 \\
 niech~sin\phi \approx \phi \\
-T = 2 \pi \sqrt{\frac{I}{Mgd}}
-\end{split}\]</div>
+T = 2 \pi \sqrt{\frac{I}{Mgd}}\end{split}\]</div>
 </section>
 <section id="wachadlo-torsyjne">
 <h5>Wachadło Torsyjne<a class="headerlink" href="#wachadlo-torsyjne" title="Link to this heading">¶</a></h5>
@@ -1870,9 +1644,7 @@ T = 2 \pi \sqrt{\frac{I}{Mgd}}
 <p>Oscylator torsyjny</p>
 </div>
 <div class="math notranslate nohighlight">
-\[
-T = 2 \pi \sqrt{\frac{I}{k}}
-\]</div>
+\[T = 2 \pi \sqrt{\frac{I}{k}}\]</div>
 </section>
 </section>
 <section id="energia-kinetyczna-bryly-sztywnej">
@@ -1880,11 +1652,9 @@ T = 2 \pi \sqrt{\frac{I}{k}}
 <p>Wokół osi w układzie inercjalnym.
 Każda cząstka bryły ma energię kinetyczną <span class="math notranslate nohighlight">\(\Rightarrow\)</span> <span class="math notranslate nohighlight">\(E_k = \Sigma E_{K_i}\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-E_k = \frac{1}{2} \Sigma m_i \omega^2 r_i^2 \\
+\[\begin{split}E_k = \frac{1}{2} \Sigma m_i \omega^2 r_i^2 \\
 E_k = \frac{1}{2} \omega^2 \Sigma m_i r_i^2 \\
-E_k = \frac{1}{2} \omega^2 I = \frac{I \omega^2}{2} \\
-\end{split}\]</div>
+E_k = \frac{1}{2} \omega^2 I = \frac{I \omega^2}{2} \\\end{split}\]</div>
 </section>
 <section id="tarcie-toczne">
 <h4>Tarcie toczne<a class="headerlink" href="#tarcie-toczne" title="Link to this heading">¶</a></h4>
@@ -1892,9 +1662,7 @@ E_k = \frac{1}{2} \omega^2 I = \frac{I \omega^2}{2} \\
 podłoża. Gdy bryła się toczy, musi ona cały czas wtaczać się na “pochyłość wgniecenia”.</p>
 <p>Moment siły tarcia oznaczamy jako <span class="math notranslate nohighlight">\(\tau\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\tau = k * N \\
-\end{split}\]</div>
+\[\begin{split}\tau = k * N \\\end{split}\]</div>
 </section>
 <section id="elipsoida-bezwladnosci">
 <h4>Elipsoida bezwładności<a class="headerlink" href="#elipsoida-bezwladnosci" title="Link to this heading">¶</a></h4>
@@ -1914,21 +1682,17 @@ odległość <span class="math notranslate nohighlight">\(r_i = \frac{1}{I_i}\)<
 <p>rozważmy ruch bąka.</p>
 <p>Moment pędu leży na pionowej osi głównej.</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec{L} = \frac{d\tau}{dt} \\
+\[\begin{split}\vec{L} = \frac{d\tau}{dt} \\
 \vec{\tau} = M~g~b~sin~\phi \\
-\vec{L} \perp \vec{\tau}
-\end{split}\]</div>
+\vec{L} \perp \vec{\tau}\end{split}\]</div>
 <p>Moment siły <span class="math notranslate nohighlight">\(\tau\)</span> wymusza zmainę momentu pędu (nie zmieniając prędkości kołowej).</p>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <p>Częstość precesji</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\omega = \frac{d \theta}{dt} \\
+\[\begin{split}\omega = \frac{d \theta}{dt} \\
 \frac{dL}{L sin \phi} * \frac{1}{dt} =\\
-= \frac{M~g~b sin\phi}{I \omega sin \phi} = \frac{M~g~b}{I~]\omega}
-\end{split}\]</div>
+= \frac{M~g~b sin\phi}{I \omega sin \phi} = \frac{M~g~b}{I~]\omega}\end{split}\]</div>
 </div>
 </section>
 </section>
@@ -1936,12 +1700,10 @@ odległość <span class="math notranslate nohighlight">\(r_i = \frac{1}{I_i}\)<
 <h3>Statyka Bryły Sztywnej<a class="headerlink" href="#statyka-bryly-sztywnej" title="Link to this heading">¶</a></h3>
 <p>Rozważmy sytuację drabiny opartej o ścianę. Tarcie drabiny o ścianę pomijamy.</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-T=R_x\\
+\[\begin{split}T=R_x\\
 Mg = R_y \\
 Mg \frac{L}{2} sin \left(\frac{\pi}{2}-\alpha\right) = R_y L sin\alpha \\
-\alpha_gr &lt; ctg 2k
-\end{split}\]</div>
+\alpha_gr &lt; ctg 2k\end{split}\]</div>
 <div class="admonition warning">
 <p class="admonition-title">Ostrzeżenie</p>
 <p class="rubric" id="egzamin-z-mechaniki">Egzamin z mechaniki</p>
@@ -2006,10 +1768,8 @@ wtedy <span class="math notranslate nohighlight">\(\vec{dF} = p * \vec{dS}\)</sp
 <p>Ciśnienie zewnętrzne wywierane na zamknięty <strong>płyn</strong> jest przekezywane
 niezmienione na każdą część płynu i na ścianki naczynia.</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\frac{F_1}{S_1} = \frac{F_2}{S_2} \\
-F_1 = F_2 \frac{S_1}{S_2}
-\end{split}\]</div>
+\[\begin{split}\frac{F_1}{S_1} = \frac{F_2}{S_2} \\
+F_1 = F_2 \frac{S_1}{S_2}\end{split}\]</div>
 </div>
 <div class="admonition-paradoks-hydrostatyczny admonition">
 <p class="admonition-title">Paradoks hydrostatyczny</p>
@@ -2028,20 +1788,16 @@ jedno w kształćie stożka, a drugie w kształcie odwróconego stożka.</p>
 <li><p>h to odległość od górnej powierzchni ciała do powierzchni cieczy</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-F_w = F_2 - F_1
+\[F_w = F_2 - F_1
 F_w = S(P_2 - P_1)
-F_w = \rho * g * V
-\]</div>
+F_w = \rho * g * V\]</div>
 <p>Na każde ciało zanużone w płynie działą sila wyporu skierowana do góry
 i równa ciężarowi wypartej cieczy</p>
 </div>
 <section id="barometr-torrichellego">
 <h4>Barometr Torrichellego<a class="headerlink" href="#barometr-torrichellego" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[
-\rho * g * h = p_0
-\]</div>
+\[\rho * g * h = p_0\]</div>
 <div class="admonition note">
 <p class="admonition-title">Informacja</p>
 <p>normalne ciśnienie wynosi około 760 mmHg</p>
@@ -2076,14 +1832,12 @@ turbulentny (nieustalony) - zmienia się w czasie</p></li>
 <p>rozpatrujemy strugę z <span class="math notranslate nohighlight">\(S_1\)</span> i <span class="math notranslate nohighlight">\(S_2\)</span>
 Przepływ nielepki,</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-W = F_1 * v_1 \Delta t - F_2 v_2 \Delta t \\
+\[\begin{split}W = F_1 * v_1 \Delta t - F_2 v_2 \Delta t \\
 W = \Delta v (p_1 - p_2) \\
 \\
 \\
 P + \rho g h + \frac{\rho v^2}{2} = const \\
-\it{p * V + m * g * h + \frac{m v^2}{2} = const}
-\end{split}\]</div>
+\it{p * V + m * g * h + \frac{m v^2}{2} = const}\end{split}\]</div>
 <p><strong>Z tego wynika, że im większa prędkość tym mniejsze ciśnienie.</strong></p>
 <div class="admonition-sila-nosna-dzialajaca-na-skrzydlo admonition">
 <p class="admonition-title">Siła nośna działająca na skrzydło</p>
@@ -2096,21 +1850,16 @@ Powietrze kumuluje się nad skrzydłem tworząc siłę nośną.</p>
 przy ściankach w praktyce się nie poruszają.</p>
 <p><span class="math notranslate nohighlight">\(v(r) = ?\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\Delta p \pi r^2 = \eta 2 \pi r l \frac{dv}{dr} \\\end{split}\]</div>
+\[\begin{split}\Delta p \pi r^2 = \eta 2 \pi r l \frac{dv}{dr} \\\end{split}\]</div>
 <div class="admonition-prawo-hagena-poisseli admonition">
 <p class="admonition-title">Prawo Hagena Poisseli</p>
 <p>Objętość cieczy jaka przepłynie przez rurę o promieniu R przy danej różnicy ciśnień i długośći.</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-V = \frac{\pi * \Delta p * t}{8 \eta L} * R^4 \\
-\end{split}\]</div>
+\[\begin{split}V = \frac{\pi * \Delta p * t}{8 \eta L} * R^4 \\\end{split}\]</div>
 </div>
 <p>Siła oporu:</p>
 <div class="math notranslate nohighlight">
-\[
-K = C * S * \frac{\rho v^2}{2}
-\]</div>
+\[K = C * S * \frac{\rho v^2}{2}\]</div>
 </section>
 <section id="podobienstwo-hydrodynamiczne-i-liczba-raynoldsa">
 <h3>Podobieńśtwo hydrodynamiczne i liczba Raynoldsa<a class="headerlink" href="#podobienstwo-hydrodynamiczne-i-liczba-raynoldsa" title="Link to this heading">¶</a></h3>
@@ -2118,10 +1867,8 @@ K = C * S * \frac{\rho v^2}{2}
 (linie prąðu są podobne) jeżeli <strong>stosunek oporu ciśnienia do oporu
 tarcia jest stały</strong></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-Re = \frac{K}{F} = C * \frac{d^2 \rho v^2}{\eta v d} = C \frac{d \rho v}{\eta} = const \\
-\left[Re\right] = 1
-\end{split}\]</div>
+\[\begin{split}Re = \frac{K}{F} = C * \frac{d^2 \rho v^2}{\eta v d} = C \frac{d \rho v}{\eta} = const \\
+\left[Re\right] = 1\end{split}\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>jeżeli dla przepływu cylindrycznego <span class="math notranslate nohighlight">\(Re &lt; 2000\)</span> przepływ jest laminarny, dla <span class="math notranslate nohighlight">\(Re&gt;4000\)</span> przepływ turbulentny</p>
@@ -2133,19 +1880,15 @@ Re = \frac{K}{F} = C * \frac{d^2 \rho v^2}{\eta v d} = C \frac{d \rho v}{\eta} =
 <section id="prawo-hookea-dla-1-wymiarowego-rozciagania">
 <h3>Prawo Hooke’a dla 1-wymiarowego rozciągania<a class="headerlink" href="#prawo-hookea-dla-1-wymiarowego-rozciagania" title="Link to this heading">¶</a></h3>
 <div class="math notranslate nohighlight">
-\[
-\Delta L = k * \frac{F * l}{S}
-\Delta l ~ F 
-\]</div>
+\[\Delta L = k * \frac{F * l}{S}
+\Delta l ~ F \]</div>
 <p>po pozbyciu się F, ciało wraca do pierwotnego kształtu (pamięć kształtu).</p>
 <p>Niech <span class="math notranslate nohighlight">\(p\)</span> - naprężenie (wewnętrzne) (<span class="math notranslate nohighlight">\(\frac{F}{S} = P\)</span>)</p>
 <p><span class="math notranslate nohighlight">\(\frac{\Delta l}{l} = k * p\)</span> To tak zwane odkształcenie (wzglęðne).
 Oznaczane <span class="math notranslate nohighlight">\(\alpha \quad \left[\alpha\right] = 1\)</span></p>
 <div class="math notranslate nohighlight">
-\[
-\alpha = k * p
-p = \frac{1}{k} * \alpha
-\]</div>
+\[\alpha = k * p
+p = \frac{1}{k} * \alpha\]</div>
 <p><span class="math notranslate nohighlight">\(\frac{1}{k} = E\)</span> to moduł Yanga.</p>
 </section>
 <section id="odksztalcenia-sprezyste">
@@ -2425,7 +2168,7 @@ Kształt wyboczonej belki to <span class="math notranslate nohighlight">\(y = k 
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

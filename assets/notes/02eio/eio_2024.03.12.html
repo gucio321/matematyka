@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Niezmienniczość interwału czasoprzestrznennego &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -74,47 +74,37 @@
 <div class="admonition-interwal-czasoprzestrzenny admonition">
 <p class="admonition-title">Interwał czasoprzestrzenny</p>
 <div class="math notranslate nohighlight">
-\[
-S_{AB}^2 = c^2(t_B-t_A)^2 - (x_b-x_A)^2 - (y_B-y_A)^2 - (z_B-z_A)^2
-\]</div>
+\[S_{AB}^2 = c^2(t_B-t_A)^2 - (x_b-x_A)^2 - (y_B-y_A)^2 - (z_B-z_A)^2\]</div>
 </div>
 <section id="niezmienniczosc-interwalu-czasoprzestrznennego">
 <h1>Niezmienniczość interwału czasoprzestrznennego<a class="headerlink" href="#niezmienniczosc-interwalu-czasoprzestrznennego" title="Link to this heading">¶</a></h1>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-S_{AB}^2 = c^2 (\Delta t)^2 - (\Delta x)^2 \\
+\[\begin{split}S_{AB}^2 = c^2 (\Delta t)^2 - (\Delta x)^2 \\
 {S'_ {AB}}^2 = c^2 (\Delta t')^2 - (\Delta x')^2 \\
 {S'_ {AB}}^2 = c^2 (t_B' - t_A')^2 - (x_B' - x_A')^2 \\
 {S'_ {AB}}^2 = c^2 \left(\gamma(t_B - \frac{ux_B}{c^2} - t_A + \frac{ux_A}{c^2})\right)^2 - (x_B - ut_B - x_A + ut_A)^2 \\
 {S'_ {AB}}^2 = c^2 (\gamma(t_B - \frac{ux_B}{c^2} - t_A + \frac{ux_A}{c^2}))^2 - \gamma^2(x_B - ut_B - x_A + ut_A)^2 \\
 {S'_ {AB}}^2 = \gamma((c \Delta t - \frac{u}{c^2} \Delta x)^2 - (\Delta x - u \Delta t)^2) \\
 \text{wyliczenie ze wzoróœ skruconego mnożenia} \\
-\text{gamma się skruci} \\
-\end{split}\]</div>
+\text{gamma się skruci} \\\end{split}\]</div>
 </section>
 <section id="konsekwencje-transformacji-lorentza">
 <h1>Konsekwencje transformacji Lorentza<a class="headerlink" href="#konsekwencje-transformacji-lorentza" title="Link to this heading">¶</a></h1>
 <section id="relatywistyczne-dodawanie-predkosci">
 <h2>Relatywistyczne dodawanie prędkośći<a class="headerlink" href="#relatywistyczne-dodawanie-predkosci" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\frac{dx}{dt} = v_x \land v_x' = \frac{dx'}{dt'} \\
+\[\begin{split}\frac{dx}{dt} = v_x \land v_x' = \frac{dx'}{dt'} \\
 \frac{dx'}{dt'} = \frac{\gamma(dx - udt)}{\gamma(dt - \frac{udx}{c^2})} \\
 ...\\
-v_x' = \frac{v_x + u}{1+\left(\frac{v_x}{c}\right)^2}
-\end{split}\]</div>
+v_x' = \frac{v_x + u}{1+\left(\frac{v_x}{c}\right)^2}\end{split}\]</div>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-v_y' = \frac{dy'}{dt'} \\
-v_y' = \frac{dy}{\gamma(dt - \frac{u dx}{c^2})} \\
-\end{split}\]</div>
+\[\begin{split}v_y' = \frac{dy'}{dt'} \\
+v_y' = \frac{dy}{\gamma(dt - \frac{u dx}{c^2})} \\\end{split}\]</div>
 </section>
 <section id="relatywistyczna-transformacja-przyspieszenia">
 <h2>Relatywistyczna transformacja przyspieszenia<a class="headerlink" href="#relatywistyczna-transformacja-przyspieszenia" title="Link to this heading">¶</a></h2>
 <div class="math notranslate nohighlight">
-\[
-a_x' = \frac{dv_x'}{dt'}
-\]</div>
+\[a_x' = \frac{dv_x'}{dt'}\]</div>
 </section>
 <section id="relatywistyczne-skrocenie-dlugosci">
 <h2>Relatywistyczne skrócenie długości<a class="headerlink" href="#relatywistyczne-skrocenie-dlugosci" title="Link to this heading">¶</a></h2>
@@ -124,12 +114,10 @@ a_x' = \frac{dv_x'}{dt'}
 </ul>
 <p>W układzie, w którym spoczywa (s’)</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-l' = x_b' - x_A'\\
+\[\begin{split}l' = x_b' - x_A'\\
 x = x_b - x_a\\
 ...\\
-l' = \gamma * l\\
-\end{split}\]</div>
+l' = \gamma * l\\\end{split}\]</div>
 </section>
 <section id="relatywistyczne-wydluzenie-czasu">
 <h2>Relatywistyczne wydłużenie czasu<a class="headerlink" href="#relatywistyczne-wydluzenie-czasu" title="Link to this heading">¶</a></h2>
@@ -137,9 +125,7 @@ l' = \gamma * l\\
 <li><p>dwa zdarzenia zachodzą w tym samym miejscu w <span class="math notranslate nohighlight">\(S'\)</span>.</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-\Delta t = \gamma * \Delta t'
-\]</div>
+\[\Delta t = \gamma * \Delta t'\]</div>
 <p><em>zegar w S chodzi szybciej niż w S’ dla obserwatora w S</em></p>
 </section>
 <section id="czas-wlasny-procesu">
@@ -219,7 +205,7 @@ l' = \gamma * l\\
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

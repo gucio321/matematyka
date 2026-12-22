@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Matematyka 1 - ćwiczenia &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -89,9 +89,7 @@
 <p>Przy wistępowaniu nioznaconości typu <span class="math notranslate nohighlight">\([0 * \infty]\)</span> wystarczy iloczyn zapisać
 w postaci ilorazu na przykład</p>
 <div class="math notranslate nohighlight">
-\[
-\lim_{x \to 0} x * \left(\frac{1}{x}+1\right) = \frac{\frac{1}{x} + 1}{\frac{1}{x}}
-\]</div>
+\[\lim_{x \to 0} x * \left(\frac{1}{x}+1\right) = \frac{\frac{1}{x} + 1}{\frac{1}{x}}\]</div>
 <p>W ten sposób otrzymamy nieoznaczoność typu <span class="math notranslate nohighlight">\(\left[\frac{\infty}{\infty}\right]\)</span> więc możemy skorzystać z reguły
 de l’Hospital’a</p>
 </div>
@@ -155,20 +153,14 @@ de l’Hospital’a</p>
 <p class="admonition-title">Ważne</p>
 <p>Równość:</p>
 <div class="math notranslate nohighlight">
-\[
-\root{3} \of {x} = x^{\frac{1}{3}}
-\]</div>
+\[\root{3} \of {x} = x^{\frac{1}{3}}\]</div>
 <p>jest prawdziwa tylko dla <span class="math notranslate nohighlight">\(x \geq 0\)</span> ponieważ:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\root {3} \of {x} = x^{\frac{1}{3}} = x^{\frac{2}{6}} = \root {6} \of {x^2} \\
-\end{split}\]</div>
+\[\begin{split}\root {3} \of {x} = x^{\frac{1}{3}} = x^{\frac{2}{6}} = \root {6} \of {x^2} \\\end{split}\]</div>
 <p>Przykładowo dla <span class="math notranslate nohighlight">\(x = -1\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\root{3} \of {-1} = -1 \\
-\root{6} \of {(-1)^2} = 1
-\end{split}\]</div>
+\[\begin{split}\root{3} \of {-1} = -1 \\
+\root{6} \of {(-1)^2} = 1\end{split}\]</div>
 </div>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/01matematyka1_cw/matematyka_cw_2024.01.03.md</span></code></em></p>
@@ -179,13 +171,10 @@ de l’Hospital’a</p>
 <li><p>Wzór redukcyjny (na <span class="math notranslate nohighlight">\(sin^nx\)</span>)</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-\int sin^n x = -\frac{sin^{n-1}x * cos~x}{n} + \frac{n-1}{n} \int sin^{n-2}x dx
-\]</div>
+\[\int sin^n x = -\frac{sin^{n-1}x * cos~x}{n} + \frac{n-1}{n} \int sin^{n-2}x dx\]</div>
 <details><summary>Wyprowadzenie</summary>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\int sin^nx = \\
+\[\begin{split}\int sin^nx = \\
 = \int sin^{n-1}x* sin~x = \\
 \left|\begin{matrix}
 u = sin^{n-1}x &amp;&amp; v' = sin~x \\
@@ -196,8 +185,7 @@ u' = (n-1)sin^{n-2}x cos~x &amp;&amp; v = -cos~x \\
 = - sin^{n-1}x * cos~x + (n-1)\int sin^{n-2}x - (n-1) \int sin^nx \\
 \\
 n \int sin^n x dx = - sin^{n-1}x * cos~x + (n-1)\int sin^{n-2}x dx \\
-\int sin^n x dx = -\frac{ sin^{n-1}x * cos~x}{n} + \frac{n-1}{n}\int sin^{n-2}x dx \\
-\end{split}\]</div>
+\int sin^n x dx = -\frac{ sin^{n-1}x * cos~x}{n} + \frac{n-1}{n}\int sin^{n-2}x dx \\\end{split}\]</div>
 </details>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/01matematyka1_cw/matematyka_cw_2024.01.04.md</span></code></em></p>
@@ -226,14 +214,12 @@ n \int sin^n x dx = - sin^{n-1}x * cos~x + (n-1)\int sin^{n-2}x dx \\
 <p class="admonition-title">Wskazówka</p>
 <p>Najważniejsze wzory dla funkcji cyklometrycznych</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-sinh~x = \frac{e^x - e^{-x}}{2} \\
+\[\begin{split}sinh~x = \frac{e^x - e^{-x}}{2} \\
 cosh~x = \frac{e^x + e^{-x}}{2} \\
 \\
 sinh~2x = 2*sinh~x * cosh~x \\
 cosh~2x = sinh^2 x + cosh^2x \\
-1 = cosh~x - sinh~1
-\end{split}\]</div>
+1 = cosh~x - sinh~1\end{split}\]</div>
 </div>
 <ul class="simple">
 <li><p>Podstawienia uniwersalne dla funkcji trygonometrycznych:</p></li>
@@ -274,9 +260,7 @@ cosh~2x = sinh^2 x + cosh^2x \\
 <li><p>Wzór obniżający potęgę <span class="math notranslate nohighlight">\(sin^2x\)</span></p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-sin^2x = \frac{1 - cos2x}{2}
-\]</div>
+\[sin^2x = \frac{1 - cos2x}{2}\]</div>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/01matematyka1_cw/matematyka_cw_2024.01.17.md</span></code></em></p>
 </section>
@@ -284,9 +268,7 @@ sin^2x = \frac{1 - cos2x}{2}
 <h2>Całki Rimmana - tricki / przydatne wzory<a class="headerlink" href="#calki-rimmana-tricki-przydatne-wzory" title="Link to this heading">¶</a></h2>
 <p>Oto definicja całki oznaczonej:</p>
 <div class="math notranslate nohighlight">
-\[
-\int_a^b = \lim_{n \to \infty} \left[\frac{b-a}{n} * \sum_{i=1}^n f(a + i\frac{b-a}{n})\right]
-\]</div>
+\[\int_a^b = \lim_{n \to \infty} \left[\frac{b-a}{n} * \sum_{i=1}^n f(a + i\frac{b-a}{n})\right]\]</div>
 <div class="admonition tip">
 <p class="admonition-title">Wskazówka</p>
 <p>Ta funkcja oznacza po prostu pocięcie “pola figury” ograniczonej funkcją <code class="docutils literal notranslate"><span class="pre">f</span></code> na małe prostokąty, zbudowanie z nich “wieży” o podstawie <span class="math notranslate nohighlight">\(\frac{b-a}{n}\)</span> i wysokości <span class="math notranslate nohighlight">\(\sum...\)</span> i obliczenie jej pola jako
@@ -306,27 +288,21 @@ pola prostokąta</p>
 <section id="infty">
 <h4><span class="math notranslate nohighlight">\(0 * \infty\)</span><a class="headerlink" href="#infty" title="Link to this heading">¶</a></h4>
 <div class="math notranslate nohighlight">
-\[
-\left[0 * \infty\right] =
+\[\left[0 * \infty\right] =
 \left[\frac{0}{\frac{1}{\infty}}\right] =
-\left[\frac{0}{0}\right]
-\]</div>
+\left[\frac{0}{0}\right]\]</div>
 <p>Teraz można użyć twierdzenia de l’Hospital.</p>
 <p>Dowód:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\lim_{n \to \infty} n \frac{1}{n^2} \stackrel{\left[0 * \infty\right]}{=} 0 \\
-\lim_{n \to \infty} n^2 \frac{1}{n} \stackrel{\left[0 * \infty\right]}{=} \infty \\
-\end{split}\]</div>
+\[\begin{split}\lim_{n \to \infty} n \frac{1}{n^2} \stackrel{\left[0 * \infty\right]}{=} 0 \\
+\lim_{n \to \infty} n^2 \frac{1}{n} \stackrel{\left[0 * \infty\right]}{=} \infty \\\end{split}\]</div>
 </section>
 <section id="infty-infty">
 <h4><span class="math notranslate nohighlight">\(\infty - \infty\)</span><a class="headerlink" href="#infty-infty" title="Link to this heading">¶</a></h4>
 <p>Dowód:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\lim_{n \to \infty} n - n^2 \stackrel{\left[\infty - \infty\right]}{=} \lim_{n\to \infty} n^2(\frac{1}{n} - 1) = - \infty \\
-\lim_{n \to \infty} n^2 - n \stackrel{\left[\infty - \infty\right]}{=} \lim_{n\to \infty} n^2(1-\frac{1}{n}) = \infty \\
-\end{split}\]</div>
+\[\begin{split}\lim_{n \to \infty} n - n^2 \stackrel{\left[\infty - \infty\right]}{=} \lim_{n\to \infty} n^2(\frac{1}{n} - 1) = - \infty \\
+\lim_{n \to \infty} n^2 - n \stackrel{\left[\infty - \infty\right]}{=} \lim_{n\to \infty} n^2(1-\frac{1}{n}) = \infty \\\end{split}\]</div>
 </section>
 <section id="frac-infty-infty-i-frac-0-0">
 <h4><span class="math notranslate nohighlight">\(\frac{\infty}{\infty}\)</span> i <span class="math notranslate nohighlight">\(\frac{0}{0}\)</span><a class="headerlink" href="#frac-infty-infty-i-frac-0-0" title="Link to this heading">¶</a></h4>
@@ -431,7 +407,7 @@ pola prostokąta</p>
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>

@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Wstęp do Fizyki Teoretycznej &#8212; Matematyka  - dokumentacja</title>
-    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=fa44fd50" />
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../../_static/cloud.css?v=f9ae72be" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=7de1373a" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noticia+Text:400,i,b,bi|Open+Sans:400,i,b,bi|Roboto+Mono:400,i,b,bi&amp;display=swap" type="text/css" />
@@ -121,35 +121,25 @@ Wyróżniamy:</p>
 <p class="admonition-title">działanie</p>
 <p>to funkcjonał (czyli przyjmuje funkcje i zwraca liczbe) opisujący zmiane lagranżjanu (czyli bilansu energii) wzdłuż trajektorii</p>
 <div class="math notranslate nohighlight">
-\[
-S \equiv \int_{t_1}^{t_2} L dt
-\]</div>
+\[S \equiv \int_{t_1}^{t_2} L dt\]</div>
 </div>
 <p>Zasada najmniejszego działania mówi, że wszechświat jest leniwy: $\frac{\delta S}{\delta q(t)}</p>
 <p>Równanie Eulera-Lagrange’a:</p>
 <div class="math notranslate nohighlight">
-\[
-\delta S = S[q(t) + \delta q(t)] - S[q(t)]
-\]</div>
+\[\delta S = S[q(t) + \delta q(t)] - S[q(t)]\]</div>
 <p>Korzystająć z rozwinięcia Teylora <span class="math notranslate nohighlight">\(f(x + \delta x,y + \delta y) = f(x,y) + \frac{\partial f}{\partial x} \delta x + \frac {\partial f}{\partial y} \delta y\)</span>:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\delta S &amp;= \int_{t_1}^{t_2} dt \left(L + \frac{\partial L}{\partial q} \delta q + \frac{\partial L}{\partial \dot{q}} \delta \dot q \right) - \int_{t_1}^{t_2} dt L \\
+\[\begin{split}\delta S &amp;= \int_{t_1}^{t_2} dt \left(L + \frac{\partial L}{\partial q} \delta q + \frac{\partial L}{\partial \dot{q}} \delta \dot q \right) - \int_{t_1}^{t_2} dt L \\
 \delta S &amp;= \int_{t_1}^{t_2} dt \left(\cancel L + \frac{\partial L}{\partial q} \delta q + \frac{\partial L}{\partial \dot{q}} \delta \dot q \right) - \cancel{\int_{t_1}^{t_2} dt L} \\
 \frac{d}{dt} \left(\frac{\partial L}{\partial \dot q} \delta q\right) &amp;= \delta q \frac{d}{dt} \frac{\partial L}{\partial \dot q} + \frac{\partial L}{\partial \dot q} \frac{d}{dt} \delta q \\
 \delta S &amp;= \int_{t_1}^{t_2} dt \left(\frac{\partial L}{\partial q} \delta q + \frac{d}{dt}\left(\frac{\partial L}{\partial \dot{q}} \delta q\right) - \delta q \frac{d}{dt} \frac{\partial L}{\partial \dot q} \right) \\
-\delta S &amp;= \int_{t_1}^{t_2} dt \delta q \left(\frac{\partial L}{\partial q} \delta q - \delta q \frac{d}{dt} \frac{\partial L}{\partial \dot q} \right) + \left. \frac{\partial L}{\partial \dot q} \delta q \right|_{t_1}^{t_2} \\
-\end{split}\]</div>
+\delta S &amp;= \int_{t_1}^{t_2} dt \delta q \left(\frac{\partial L}{\partial q} \delta q - \delta q \frac{d}{dt} \frac{\partial L}{\partial \dot q} \right) + \left. \frac{\partial L}{\partial \dot q} \delta q \right|_{t_1}^{t_2} \\\end{split}\]</div>
 <p>Zakłada się, że na krańcach trajektorii, system jest w stanie ustalonym, więc warjacja <span class="math notranslate nohighlight">\(q\)</span> zmierza do zera, dlatego:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\delta S = \int_{t_1}^{t_2} dt \delta q \left(\frac{\partial L}{\partial q} - \frac{d}{dt} \frac{\partial L}{\partial \dot q} \right) \\
-\end{split}\]</div>
+\[\begin{split}\delta S = \int_{t_1}^{t_2} dt \delta q \left(\frac{\partial L}{\partial q} - \frac{d}{dt} \frac{\partial L}{\partial \dot q} \right) \\\end{split}\]</div>
 <p>Zgodnie z zasadą najmniejszego działąnia, <span class="math notranslate nohighlight">\(\delta S\)</span> musi znikać. Ponieważ <span class="math notranslate nohighlight">\(\delta q\)</span> nie może zanikać:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\delta S = 0 \Leftrightarrow \frac{\partial L}{\partial q} - \frac{d}{dt} \frac{\partial L}{\partial \dot q} = 0 \\
-\end{split}\]</div>
+\[\begin{split}\delta S = 0 \Leftrightarrow \frac{\partial L}{\partial q} - \frac{d}{dt} \frac{\partial L}{\partial \dot q} = 0 \\\end{split}\]</div>
 <p>Własnośći lagranżjanu:</p>
 <ul class="simple">
 <li><p>Można bezkarnie doać pochodną dowolnej funkcji po czasie <span class="math notranslate nohighlight">\(L + \frac{d f(q, \dot q, t)}{dt} \Leftrightarrow L\)</span></p></li>
@@ -163,10 +153,8 @@ S \equiv \int_{t_1}^{t_2} L dt
 <p>Transformacja galileusza:</p>
 <p>Niech <span class="math notranslate nohighlight">\(\vec r^*\)</span> oznacza położenie układu odniesienia względem ukłądu inercjalnego (obserwatora)</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\vec r^*(t) &amp;=  \vec r(t) + \vec R_0 \vec v t \\
-\dot{\vec r^*}(t) &amp;= \dot{\vec r}(t) + \vec v
-\end{split}\]</div>
+\[\begin{split}\vec r^*(t) &amp;=  \vec r(t) + \vec R_0 \vec v t \\
+\dot{\vec r^*}(t) &amp;= \dot{\vec r}(t) + \vec v\end{split}\]</div>
 <div class="admonition important">
 <p class="admonition-title">Ważne</p>
 <p>czas płynie tak samo we wszystkich układach odniesienia (jest uniwersalny)</p>
@@ -179,16 +167,12 @@ S \equiv \int_{t_1}^{t_2} L dt
 <p>Jeżeli występuje symetria to coś jest zachowane.
 Formalnie:</p>
 <div class="math notranslate nohighlight">
-\[
-\delta L(q(t, \epsilon), \dot q(t, \epsilon), t)|_{\epsilon \to 0} = \frac{d}{dt} f(q, t)
-\]</div>
+\[\delta L(q(t, \epsilon), \dot q(t, \epsilon), t)|_{\epsilon \to 0} = \frac{d}{dt} f(q, t)\]</div>
 <p>Chodzi o to, że czasem nie da się znaleźć takiego <span class="math notranslate nohighlight">\(F\)</span> żeby spełniało równanie.</p>
 </div>
 <p>Jeżeli ukłąd spełnia równanie E-L, to istnieje całka ruchu:</p>
 <div class="math notranslate nohighlight">
-\[
-I = \sum_i \frac{\partial L}{\partial \dot q_I} \frac{\partial q_i}{\partial \epsilon} |_{\epsilon \to 0} - f(q,t) = const
-\]</div>
+\[I = \sum_i \frac{\partial L}{\partial \dot q_I} \frac{\partial q_i}{\partial \epsilon} |_{\epsilon \to 0} - f(q,t) = const\]</div>
 <p>Prawo zachowania energii: <span class="math notranslate nohighlight">\(\frac{d}{dt} \left(\sum_i \dot q_i \frac{\partial L}{\partial \dot q_i} - L\right) = 0\)</span></p>
 <p>Translacja lagrangianu o wektor w przestrzeni nie zmienia praw fizyki.</p>
 <p>No i tak można iść dalej (pęd, obrót o kąt)</p>
@@ -196,14 +180,10 @@ I = \sum_i \frac{\partial L}{\partial \dot q_I} \frac{\partial q_i}{\partial \ep
 Normalnie lagrangian jest dla ukłądów tzw. zachowawczych, czyli nie tracących energii.
 W prawdziwym świecie jednak nie ma takich systuacji.</p>
 <div class="math notranslate nohighlight">
-\[
-R(\vec v) = \frac{1}{2} \sum_{j \in xyz}  \sum_i \lambda_i^j (\vec v _i^j)^2
-\]</div>
+\[R(\vec v) = \frac{1}{2} \sum_{j \in xyz}  \sum_i \lambda_i^j (\vec v _i^j)^2\]</div>
 <p>Róœnanie ruchu z uwzględnieniem funkcji Rayligha</p>
 <div class="math notranslate nohighlight">
-\[
-\frac{d}{dt} \left(\frac{\partial L}{\partial \dot q_j}\right) - \frac{\partial L}{\partial q_j} + \frac{\partial R}{\partial \dot q_J} = Q_j
-\]</div>
+\[\frac{d}{dt} \left(\frac{\partial L}{\partial \dot q_j}\right) - \frac{\partial L}{\partial q_j} + \frac{\partial R}{\partial \dot q_J} = Q_j\]</div>
 <p>Twierdzenie o dysypacji:</p>
 <p>Funkcja Rayligha odpowiada za połowę mocy traconej <span class="math notranslate nohighlight">\(\frac{dE}{dt} = -2R\)</span> (z tw. Eulera o fukncjach jednorodnych)</p>
 <p>Możńa reozważyć rzeczywisty oscylator z tłumieniem rayleigha + po dodaniu wymuszenia można szukać rezonansu.</p>
@@ -217,20 +197,14 @@ R(\vec v) = \frac{1}{2} \sum_{j \in xyz}  \sum_i \lambda_i^j (\vec v _i^j)^2
 </ul>
 <p>Zasada d’Alamberta: Praca wszystkich sił w ukłądzie (zewnętrznych i wewnętrznych) musi być równa zeru:</p>
 <div class="math notranslate nohighlight">
-\[
-\sum_i \left(F_i^{(ext)} - m \ddot r \right) = 0
-\]</div>
+\[\sum_i \left(F_i^{(ext)} - m \ddot r \right) = 0\]</div>
 <p>Tensor Momentu bezwłądności definiuje się jako macierz 3x3 opisująca bezwładność bryły (rozkłąd masy) wzdłuż każdej osi:</p>
 <div class="math notranslate nohighlight">
-\[
-I_{ij} = \int_\Omega d^3r \rho(\vec r) (r^2\delta^{ij} - r^i r^j)
-\]</div>
+\[I_{ij} = \int_\Omega d^3r \rho(\vec r) (r^2\delta^{ij} - r^i r^j)\]</div>
 <p>Uogulnione twierdzenie Steinera (to dla momentu bezwładności):</p>
 <p>Przesuwanie osi obrotu o wektor <span class="math notranslate nohighlight">\(\vec a\)</span> od środka masy:</p>
 <div class="math notranslate nohighlight">
-\[
-I_{jk} \to I_{jk}^{(CM)} + M(|a|^2 \delta^{jk} - a^j a^k)
-\]</div>
+\[I_{jk} \to I_{jk}^{(CM)} + M(|a|^2 \delta^{jk} - a^j a^k)\]</div>
 <hr class="docutils" />
 <p><em>Notatki z pliku <code class="docutils literal notranslate"><span class="pre">notes/kondziu/kondziu_2026.06.28.md</span></code></em></p>
 </section>
@@ -239,46 +213,37 @@ I_{jk} \to I_{jk}^{(CM)} + M(|a|^2 \delta^{jk} - a^j a^k)
 <h2>Dygresja - wyprowadzenie transformacji lorentza<a class="headerlink" href="#dygresja-wyprowadzenie-transformacji-lorentza" title="Link to this heading">¶</a></h2>
 <p>Transformacja typu:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\left\{\begin{matrix}
+\[\begin{split}\left\{\begin{matrix}
 x' = ax + bt \\
 t' = Cx + dt
-\end{matrix}\right.
-\end{split}\]</div>
+\end{matrix}\right.\end{split}\]</div>
 <ol class="arabic simple">
 <li><p>początek ukłądu współrzędnych <span class="math notranslate nohighlight">\(s'\)</span> porusza się w ukłądzie odniesienia z prędkością <span class="math notranslate nohighlight">\(v\)</span> czyli dla <span class="math notranslate nohighlight">\(x'=0\)</span>, <span class="math notranslate nohighlight">\(x=vtt\)</span></p></li>
 </ol>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-0 &amp;= a v t + bt \\
+\[\begin{split}0 &amp;= a v t + bt \\
 0 &amp;= t (av + b) \Leftrightarrow b = -a v \\
 \\
 \left\{\begin{matrix}
 x' = ax - av t \\
 t' = cx + dt
-\end{matrix}\right.
-\end{split}\]</div>
+\end{matrix}\right.\end{split}\]</div>
 <p>Niech <span class="math notranslate nohighlight">\(a = \gamma\)</span></p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\left\{\begin{matrix}
+\[\begin{split}\left\{\begin{matrix}
 x' = \gamma x - \gamma v t \\
 t' = Cx + dt
-\end{matrix}\right.
-\end{split}\]</div>
+\end{matrix}\right.\end{split}\]</div>
 <ol class="arabic simple" start="2">
 <li><p>1 postulat einstaina - zasada względności - transformacja do <span class="math notranslate nohighlight">\(s'\)</span> musi mieć analogiczną transformacje z powrotem do <span class="math notranslate nohighlight">\(s\)</span>:</p></li>
 </ol>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x = \gamma x' + \gamma v t' \\
-\end{split}\]</div>
+\[\begin{split}x = \gamma x' + \gamma v t' \\\end{split}\]</div>
 <ol class="arabic simple" start="3">
 <li><p>2 postulat Einsteina - prędkość światła w każdym układzie wynosi <span class="math notranslate nohighlight">\(c\)</span>. Zakładamy błysk światłą wyemitowany w chwili <span class="math notranslate nohighlight">\(t = t' = 0\)</span>, więc pzycja tych błyskóœ będzie opisana przez <span class="math notranslate nohighlight">\(x=ct\)</span>.</p></li>
 </ol>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\left\{\begin{matrix}
+\[\begin{split}\left\{\begin{matrix}
 c t' = \gamma c t - \gamma v t \\
 c t = \gamma c t' + \gamma v t' \\
 \end{matrix}\right. \\
@@ -287,15 +252,13 @@ c^2 t t' = \gamma^2 t t' (c - v)(c + v) \\
 c^2 = \gamma^2 (c - v)(c+v) \\
 \gamma^2 = \frac{c^2}{c^2 - v^2} \\
 \gamma^2 = \frac{1}{1 - \frac{v^2}{c^2}} \\
-\gamma = \sqrt \frac{1}{1 - \frac{v^2}{c^2}} \\
-\end{split}\]</div>
+\gamma = \sqrt \frac{1}{1 - \frac{v^2}{c^2}} \\\end{split}\]</div>
 <p>mamy zatem postać <span class="math notranslate nohighlight">\(\gamma\)</span></p>
 <ol class="arabic simple" start="4">
 <li><p>Należy znaleźć postać <span class="math notranslate nohighlight">\(t'\)</span></p></li>
 </ol>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-x = \gamma x' + \gamma v t' \\
+\[\begin{split}x = \gamma x' + \gamma v t' \\
 t' = \frac{x - \gamma x'}{\gamma v} \\
 t' = \frac{x - \gamma (\gamma x - \gamma v t)}{\gamma v} \\
 t' = \frac{(1-\gamma^2) x + \gamma^2 v t}{\gamma v} \\
@@ -305,32 +268,25 @@ t' = \frac{(1-\gamma^2) x}{\gamma v} + \gamma t \\
 &amp;= \frac{\frac{- \frac{v^2}{c^2}}{1-\frac{v^2}{c^2}}}{\gamma} \\
 &amp;= \frac{- \frac{v^2}{c^2} \gamma^2}{\gamma} \\
 &amp;= - \frac{v^2}{c^2} \gamma \\
-t' = -\frac{v}{c^2}\gamma x + \gamma t \\
-\end{split}\]</div>
+t' = -\frac{v}{c^2}\gamma x + \gamma t \\\end{split}\]</div>
 <p>Więc:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\left\{\begin{matrix}
+\[\begin{split}\left\{\begin{matrix}
 C &amp;= -\frac{v}{c^2}\gamma \\
 d &amp;= \gamma
-\end{matrix}\right.
-\end{split}\]</div>
+\end{matrix}\right.\end{split}\]</div>
 <p>Ostatecznie:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\left\{\begin{matrix}
+\[\begin{split}\left\{\begin{matrix}
 x' &amp;=&amp; \gamma x - \gamma v t \\
 t' &amp;=&amp; \gamma t - \frac{v}{c^2} \gamma x \\
-\end{matrix}\right.
-\end{split}\]</div>
+\end{matrix}\right.\end{split}\]</div>
 <p>W jednostkach naturalnych (<span class="math notranslate nohighlight">\(c=1\)</span>)</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\left\{\begin{matrix}
+\[\begin{split}\left\{\begin{matrix}
 x' &amp;=&amp; \gamma (x - v t) \\
 t' &amp;=&amp; \gamma (t - v x) \\
-\end{matrix}\right.
-\end{split}\]</div>
+\end{matrix}\right.\end{split}\]</div>
 </section>
 <section id="wyklad-5">
 <h2>Wykład 5<a class="headerlink" href="#wyklad-5" title="Link to this heading">¶</a></h2>
@@ -342,12 +298,10 @@ t' &amp;=&amp; \gamma (t - v x) \\
 <p>Jeżeli nawias poissona z hamiltonem <span class="math notranslate nohighlight">\(\{f,H\} = 0\)</span>  to <span class="math notranslate nohighlight">\(f\)</span> jest całką ruchu.</p>
 <p>Równania Hamiltona</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\left\{\begin{matrix}
+\[\begin{split}\left\{\begin{matrix}
 \dot q_i &amp;=&amp; \frac{\partial H}{\partial p_i} \\
 \dot p_i &amp;=&amp; \frac{\partial H}{\partial q_i}
-\end{matrix}\right.
-\end{split}\]</div>
+\end{matrix}\right.\end{split}\]</div>
 </section>
 <section id="wyklad-7">
 <h2>Wykłąd 7<a class="headerlink" href="#wyklad-7" title="Link to this heading">¶</a></h2>
@@ -358,18 +312,14 @@ t' &amp;=&amp; \gamma (t - v x) \\
 </ul>
 <p>Iloczyn skalarny <span class="math notranslate nohighlight">\(g\)</span>:</p>
 <div class="math notranslate nohighlight">
-\[
-g(x,y) = x \cdot y = \braket{x|y} = g_{ij} x^i y^j = x_i y^i
-\]</div>
+\[g(x,y) = x \cdot y = \braket{x|y} = g_{ij} x^i y^j = x_i y^i\]</div>
 <p>Dla ukłądu euklidesowego (czyli chyba tak normalnie) <span class="math notranslate nohighlight">\(g_ij \equiv \delta_{ij}\)</span></p>
 <p>Ale w OTW: <span class="math notranslate nohighlight">\(g \equiv g_{ij} (M, \vec{x})\)</span> cokolwiek to znaczy.</p>
 <p>Tensor metryczny (metryka) <span class="math notranslate nohighlight">\(g_{ij} g^{ij} = \delta_i^j\)</span></p>
 <p>Podnoszenie i opuszczanie wskaźników:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-v_i = g_{ij}v^j \\
-v^i = g^{ij} v_j
-\end{split}\]</div>
+\[\begin{split}v_i = g_{ij}v^j \\
+v^i = g^{ij} v_j\end{split}\]</div>
 <p>konstrukty:</p>
 <ul class="simple">
 <li><p>prosta: <span class="math notranslate nohighlight">\(x^i(t) = x_0^i + tv^i\)</span></p></li>
@@ -506,7 +456,7 @@ v^i = g^{ij} v_j
 © Copyright 2023, <a href="https://github.com/gucio321/">Maciej Szeptuch</a>.
 Created using <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> 4.2.0.<br>
 Ewentualne błędy proszę zgłąszać w <a href="github.com/gucio321/matematyka">Repozytorium GitHub</a><br><br>
-<a href=https://github.com/gucio321/matematyka/commit/7d13b71285069f0497d1eed0f84a79bb0bf1d188>Wed Oct 28 06:18:45 2026 +0100 Merge pull request  (7d13b71285069f0497d1eed0f84a79bb0bf1d188)</a>
+<a href=https://github.com/gucio321/matematyka/commit/618e8dfe689c91af5737c8f334169e5538244826>Tue Dec 22 10:01:17 2026 +0100 Merge pull request  (618e8dfe689c91af5737c8f334169e5538244826)</a>
 </font>
 
   </body>
